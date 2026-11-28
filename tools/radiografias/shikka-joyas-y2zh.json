@@ -1,0 +1,100 @@
+{
+  "slug": "shikka-joyas-y2zh",
+  "marca": "Shikka Joyas",
+  "nombre": "Marina",
+  "fecha": "2026-11-28",
+  "tipo": "completa",
+  "intro": [
+    "Hola Marina. Como te prometí, miré **tu tienda, tu Instagram y los anuncios que tenés activos hoy**, tal como los ve cualquier persona desde afuera. No entré a tu cuenta de anuncios.",
+    "Abajo está cada fuga con la captura de dónde se ve, por qué te cuesta plata y qué haría yo. Dos las podés resolver vos misma esta semana."
+  ],
+  "fugas": [
+    {
+      "area": "Medición",
+      "titulo": "Tus 3 anuncios mandan a WhatsApp y ninguno a la tienda",
+      "imagenes": [
+        { "url": "fuga-anuncio-whatsapp-1.png", "ancho": 387, "alto": 586, "alt": "Anuncio de Shikka Joyas en la Biblioteca de Anuncios de Meta: collares personalizados para regalar", "pie": "Anuncio «Collares personalizados para regalar»",
+          "marcas": [ { "x": 3, "y": 10.8, "ancho": 56, "alto": 4.2, "numero": 1 }, { "x": 66, "y": 91.4, "ancho": 31.5, "alto": 6.8, "numero": 2 } ] },
+        { "url": "fuga-anuncio-whatsapp-2.png", "ancho": 387, "alto": 586, "alt": "Anuncio de Shikka Joyas: collar con inicial a $22.000", "pie": "Anuncio «Collar con inicial a $22.000»",
+          "marcas": [ { "x": 66, "y": 91.4, "ancho": 31.5, "alto": 6.8, "numero": 2 } ] },
+        { "url": "fuga-anuncio-whatsapp-3.png", "ancho": 387, "alto": 586, "alt": "Anuncio de Shikka Joyas: encontrá el regalo ideal", "pie": "Anuncio «Encontrá el regalo ideal»",
+          "marcas": [ { "x": 66, "y": 91.4, "ancho": 31.5, "alto": 6.8, "numero": 2 } ] }
+      ],
+      "que_vi": [
+        { "numero": 1, "texto": "Tenés **3 anuncios activos**, los tres en video y los tres publicados el mismo día: 23 de noviembre." },
+        { "numero": 2, "texto": "Los tres terminan en el botón **«Enviar mensaje»** y llevan a WhatsApp. Ninguno lleva a tu tienda." }
+      ],
+      "que_vi_extra": [ "Mientras tanto, tu tienda está lista para vender sola: tiene **328 productos** con precio, cuotas y carrito, y el píxel de Meta instalado y funcionando (lo comprobé: registra las visitas, los productos vistos y lo que se agrega al carrito)." ],
+      "por_que": [
+        "Lo que vendés por chat **no le queda registrado a Meta**. Entonces el sistema no puede aprender quién te compra: solo ve quién te escribe. Y escribir no es comprar.",
+        "Además, cada venta depende de que alguien conteste rápido, una por una, con productos que valen alrededor de $6.000. La tienda, que vende a cualquier hora sin que nadie atienda, queda afuera de la publicidad."
+      ],
+      "que_hacer": [
+        "Armar al menos una campaña de ventas que lleve a la tienda (al producto o a una categoría de regalos), para que Meta optimice a compras.",
+        "Dejar WhatsApp para lo que de verdad necesita charla, como los personalizados.",
+        "En el chat, mandar siempre el link del producto, así la compra se cierra en la tienda y queda medida."
+      ],
+      "necesita_cuenta": true,
+      "nota": "Desde afuera no puedo ver con qué objetivo están armadas tus campañas ni si a Meta le están llegando las compras. Eso se mira en 15 minutos."
+    },
+    {
+      "area": "Tienda",
+      "titulo": "El envío gratis queda a 10 productos de distancia",
+      "imagenes": [
+        { "url": "fuga-carrito-1.png", "ancho": 390, "alto": 844, "alt": "Carrito de Shikka Joyas con un producto de $5.950 y la barra de envío gratis casi vacía", "pie": "Tu carrito en el celular, con un producto de $5.950 (lo agregué para ver esta pantalla y después lo quité).", "angosta": true,
+          "marcas": [ { "x": 3, "y": 21.2, "ancho": 90.5, "alto": 5, "numero": 1 }, { "x": 58, "y": 51.6, "ancho": 36, "alto": 3, "numero": 2 } ] }
+      ],
+      "que_vi": [
+        { "numero": 1, "texto": "El envío gratis arranca en **$60.000**. Con un producto en el carrito, la barra casi no se mueve." },
+        { "numero": 2, "texto": "El costo del envío no se ve hasta que la persona carga su código postal." }
+      ],
+      "que_vi_extra": [ "Miré los 328 productos de la tienda: el precio típico es **$6.000** y el más caro cuesta $19.500. Para llegar al envío gratis hacen falta unos **10 productos**." ],
+      "por_que": [
+        "Un beneficio que queda tan lejos no empuja a nadie a sumar un producto más: para tu clienta es como si no existiera.",
+        "Y cuando el costo del envío aparece recién al final, en una compra chica pesa mucho sobre el total. Es uno de los motivos más comunes para dejar el carrito sin terminar."
+      ],
+      "que_hacer": [
+        "Probar un monto alcanzable, del orden de 3 o 4 productos, y medir si la gente empieza a llevar más por compra. Se cambia en Tiendanube, en Configuración > Medios de envío.",
+        "Armar sets o combos de regalo que lleguen solos a ese monto.",
+        "Mostrar un costo de envío de referencia antes del carrito, por ejemplo «a sucursal desde $…»."
+      ],
+      "necesita_cuenta": false,
+      "nota": "Esta la podés resolver vos. Para elegir bien el monto conviene mirar cuánto gasta hoy cada clienta por compra: ese dato está en tu panel de Tiendanube."
+    },
+    {
+      "area": "Anuncios y tienda",
+      "titulo": "El collar de $22.000 del anuncio no está en la tienda",
+      "imagenes": [
+        { "url": "fuga-anuncio-whatsapp-2.png", "ancho": 387, "alto": 586, "alt": "Anuncio de Shikka Joyas que ofrece un collar con inicial a $22.000", "pie": "Tu anuncio: «Collar con inicial a $22.000».",
+          "marcas": [ { "x": 3.5, "y": 52.4, "ancho": 94, "alto": 7.6, "numero": 1 }, { "x": 1.5, "y": 92.8, "ancho": 50, "alto": 3.6, "numero": 1 } ] },
+        { "url": "fuga-anuncio-precio-1.png", "ancho": 390, "alto": 844, "alt": "Búsqueda de la palabra inicial en la tienda de Shikka Joyas: dos cadenas a $6.500", "pie": "Tu tienda, al buscar «inicial».",
+          "marcas": [ { "x": 7, "y": 27.8, "ancho": 86, "alto": 3.6, "numero": 2 }, { "x": 7, "y": 66.3, "ancho": 83, "alto": 5.6, "numero": 3 } ] }
+      ],
+      "que_vi": [
+        { "numero": 1, "texto": "Uno de tus anuncios ofrece un **collar con inicial a $22.000**." },
+        { "numero": 2, "texto": "En la tienda busqué «inicial» y aparecen solo **2 productos**: cadenas con las letras D y C." },
+        { "numero": 3, "texto": "Las dos cuestan **$6.500**. No encontré ningún producto de $22.000; el más caro de la tienda vale $19.500." }
+      ],
+      "por_que": [
+        "Hay gente que ve el anuncio y, en vez de escribir, entra a tu perfil y a la tienda. Ahí no encuentra lo que le mostraste, o encuentra algo parecido a un tercio del precio, y duda.",
+        "El producto que elegiste empujar con plata es justo el que no se puede comprar solo."
+      ],
+      "que_hacer": [
+        "Publicar ese collar como producto, con todas las iniciales como opciones y sus propias fotos.",
+        "Crear una categoría «Regalos de Navidad» con lo que mostrás en los 3 videos.",
+        "Usar ese link como destino del anuncio."
+      ],
+      "necesita_cuenta": false,
+      "nota": "**Una pregunta para vos:** ¿ese collar de $22.000 es un modelo que hoy vendés solo por WhatsApp? Si es así, con más razón conviene subirlo."
+    }
+  ],
+  "primero": { "titulo": "Subir el collar del anuncio a la tienda y apuntar un anuncio ahí", "texto": "Resuelve la fuga 3 y es el primer paso de la fuga 1: por primera vez la publicidad le manda gente a tu tienda, y Meta empieza a ver compras. Estamos a semanas de Navidad y tus tres anuncios ya hablan de regalos, así que es el momento en que más se nota." },
+  "bien": [
+    { "titulo": "El píxel de Meta está instalado", "texto": "y registra visitas, productos vistos y agregados al carrito." },
+    { "titulo": "Tus anuncios son todos en video", "texto": "y muestran el producto de cerca." },
+    { "titulo": "3 cuotas sin interés y 10% por transferencia", "texto": "a la vista en la tienda." },
+    { "titulo": "Botón de WhatsApp en todas las páginas", "texto": "para quien necesita consultar." }
+  ],
+  "cierre": { "titulo": "¿Lo vemos juntos 15 minutos?", "texto": "La fuga 1 necesita mirar tu administrador de anuncios para confirmarla. Si querés, lo abrimos juntos y te muestro cómo lo arreglaría en tu cuenta." },
+  "fuentes": "Datos relevados el 28 de noviembre de 2026 en shikkajoyas2.mitiendanube.com, @shikkajoyas y la Biblioteca de Anuncios de Meta. Solo información pública. No vi tus ventas ni tu cuenta de anuncios, así que no hay números de resultados: lo que marco son cosas que se ven desde afuera."
+}

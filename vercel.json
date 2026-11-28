@@ -21,6 +21,15 @@
   ],
   "headers": [
     {
+      "source": "/radiografia/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
       "source": "/propuestas/(.*)",
       "headers": [
         {
