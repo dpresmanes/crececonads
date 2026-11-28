@@ -127,6 +127,8 @@ figcaption{font-size:13.5px;color:var(--soft);margin-top:8px;line-height:1.45}
 .extra{padding:40px 0;border-top:1px solid var(--edge)}
 .cierre{padding:56px 0 72px;border-top:1px solid var(--edge);text-align:center}
 .cierre p{max-width:56ch;margin:0 auto 22px;color:var(--soft)}
+.cierre .aclara{max-width:60ch;margin:28px auto 0;text-align:left;background:var(--night-2);border:1px solid var(--edge);border-radius:14px;padding:16px 18px;font-size:15.5px;color:var(--soft)}
+.cierre .aclara strong{color:var(--text)}
 .btn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:12px;min-height:48px}
 .btn:focus-visible{outline:2px solid var(--blue-2);outline-offset:3px}
 footer{border-top:1px solid var(--edge);padding:22px 0 40px;color:var(--soft);font-size:13.5px}
@@ -173,6 +175,7 @@ ${(d.bien || []).length ? `<section class="bien"><div class="wrap">
   <h2>${txt((d.cierre && d.cierre.titulo) || "¿Lo vemos juntos 15 minutos?")}</h2>
   <p>${txt((d.cierre && d.cierre.texto) || (cuenta >= 0 ? `La fuga ${cuenta + 1} necesita mirar tu administrador de anuncios para confirmarla. Si querés, lo abrimos juntos y te muestro cómo lo arreglaría en tu cuenta.` : "Si querés, lo vemos juntos y te muestro cómo lo resolvería en tu caso."))}</p>
   <a class="btn" id="agendar" href="https://crececonads.site/agendar">Agendar los 15 minutos</a>
+  <p class="aclara"><strong>Para que quede claro:</strong> esta radiografía es gratis y te la quedás, la uses conmigo o no. Yo trabajo ayudando a tiendas como la tuya con sus anuncios: si después de la llamada querés que lo hagamos juntos, te cuento cómo y cuánto sale. Y si preferís resolverlo vos, con lo que está acá ya tenés por dónde empezar.</p>
 </div></section>
 
 ${d.lectura ? `<section class="extra"><div class="wrap">
