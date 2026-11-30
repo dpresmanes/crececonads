@@ -45,8 +45,34 @@ function fuga(f, i, src) {
 </div></section>`;
 }
 
+
+// Acepta el formato del pedido del CEO (que_vi / por_que / que_hacer como texto, imagen_url, marcas con texto,
+// primero como número o texto) y lo lleva al formato de la plantilla.
+function normalizar(d) {
+  const lista = (v) => (Array.isArray(v) ? v : v ? String(v).split(/\n+/) : []).map((x) => (typeof x === "string" ? x.trim() : x)).filter(Boolean);
+  const fugas = (d.fugas || []).slice(0, 5).map((f) => {
+    const imagenes = (Array.isArray(f.imagenes) ? f.imagenes : f.imagen_url ? [{ url: f.imagen_url }] : []).map((im) => ({ ...im, marcas: Array.isArray(im.marcas) ? im.marcas : [] }));
+    let queVi = Array.isArray(f.que_vi) ? f.que_vi : [];
+    const extra = Array.isArray(f.que_vi_extra) ? f.que_vi_extra : [];
+    if (!Array.isArray(f.que_vi) && f.que_vi) extra.unshift(String(f.que_vi));
+    if (!queVi.length) {
+      const vistos = new Map();
+      imagenes.forEach((im) => im.marcas.forEach((m) => { if (m.texto && !vistos.has(String(m.numero))) vistos.set(String(m.numero), { numero: m.numero, texto: m.texto }); }));
+      queVi = [...vistos.values()].sort((a, b) => Number(a.numero) - Number(b.numero));
+    }
+    return { ...f, imagenes, que_vi: queVi, que_vi_extra: extra, por_que: lista(f.por_que), que_hacer: lista(f.que_hacer) };
+  });
+  let primero = d.primero;
+  if (typeof primero === "number" || /^\d+$/.test(String(primero || ""))) {
+    const n = Number(primero), f = fugas[n - 1];
+    primero = f ? { titulo: `Empezar por la fuga ${n}: ${f.titulo}`, texto: d.primero_texto || "" } : null;
+  } else if (typeof primero === "string") primero = { titulo: primero, texto: d.primero_texto || "" };
+  return { ...d, fugas, primero, intro: lista(d.intro).length ? lista(d.intro) : [`Hola ${d.nombre || ""}. Como te prometí, miré **tu tienda, tu Instagram y los anuncios que tenés activos hoy**, tal como los ve cualquier persona desde afuera. No entré a tu cuenta de anuncios.`, "Abajo está cada fuga con la captura de dónde se ve, por qué te cuesta plata y qué haría yo."] };
+}
+
 /** d: datos de la radiografía. opts.src(url) -> URL final de cada imagen. */
 function radiografiaHtml(d, opts = {}) {
+  d = normalizar(d);
   const src = opts.src || ((u) => u);
   const fugas = d.fugas || [];
   const n = fugas.length;
@@ -212,4 +238,4 @@ ${d.lectura ? `<section class="extra"><div class="wrap">
 `;
 }
 
-module.exports = { radiografiaHtml, esc };
+module.exports = { radiografiaHtml, normalizar, esc };

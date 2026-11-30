@@ -84,5 +84,15 @@
     "api/crm.js": {
       "maxDuration": 30
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/api/radiografia/imagen",
+      "destination": "/api/radiografia-imagen"
+    },
+    {
+      "source": "/radiografia/:slug([a-z0-9-]+-[a-z0-9]{4})",
+      "destination": "/api/radiografia-ver?slug=:slug"
+    }
+  ]
 }

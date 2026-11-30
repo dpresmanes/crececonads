@@ -1,16 +1,11 @@
 // API privada del CRM. Clave en la variable de entorno CRM_CLAVE (la carga Damián en Vercel); se manda en el header x-crm-clave.
 // GET: todos los contactos. POST: crear (o importar con {importar:[...]}). PATCH: actualizar {id, ...campos, nota}. Campos de texto largo: notas y mensaje (texto listo para enviar), asunto para mail.
 // DELETE: borrar {id} (baja definitiva).
-const crypto = require("crypto");
+
 const { crear, leer, guardar, borrar, todos, limpiar, leerCuerpo, txt, ahora } = require("./_crm");
 const RECORRIDO = require("../assets/recorrido.js");
+const { autorizado } = require("./_clave");
 
-function autorizado(req) {
-  const clave = String(process.env.CRM_CLAVE || "");
-  const dada = String(req.headers["x-crm-clave"] || "");
-  if (clave.length < 8 || dada.length !== clave.length) return false;
-  return crypto.timingSafeEqual(Buffer.from(dada), Buffer.from(clave));
-}
 
 // Paso de entrega sin mensaje (o con datos sin completar): si ya hay link de la radiografía, arma el mensaje solo.
 function completarEntrega(c) {
