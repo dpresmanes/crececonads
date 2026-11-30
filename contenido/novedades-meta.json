@@ -2,6 +2,37 @@
   "_como_se_usa": "Una entrada por cambio confirmado en una fuente oficial de Meta (✅ en el documento del Vigía). Lo que está 'en observación' no entra. Las más nuevas arriba. Después de editar: python3 tools/build_contenido.py.",
   "novedades": [
     {
+      "fecha": "2026-11-30",
+      "titulo": "Ya podés ver cómo rinde cada imagen, video y texto dentro de un mismo anuncio",
+      "que_cambio": "Cuando un anuncio tiene varias imágenes, varios videos o varios textos, el Administrador de anuncios ahora puede mostrarte los resultados de cada pieza por separado. Entrás a Desglose, elegís Creativo y después Contenido multimedia, y ves una fila por cada imagen o video que subiste. Los textos se ven en el desglose de elementos del contenido dinámico, y las imágenes o videos que sacaste del anuncio, en el desglose de entrega del anuncio. No incluye lo que Meta mostró como carrusel o colección, ni las conversiones personalizadas, ni algunos eventos como Contactar, Suscribirse o Programar. Meta aclara que todavía puede no aparecer en todas las cuentas.",
+      "que_hacer": "Si cargás varias fotos o videos en un mismo anuncio, mirá cuál se lleva el gasto y cuál trae las ventas antes de preparar la tanda siguiente. No lo tomes como una prueba pareja: Meta no reparte las impresiones en partes iguales, así que una pieza con una o dos ventas todavía no es la ganadora. Mirá cuánto gastó cada una y cuántos resultados juntó.",
+      "nota": "Según la prensa especializada, este desglose empezó a aparecer a fines de octubre de 2026. Meta no publicó una fecha: verificalo en tu cuenta.",
+      "fuentes": [
+        [
+          "Centro de ayuda de Meta: ver el rendimiento de cada pieza de contenido multimedia de tu anuncio",
+          "https://www.facebook.com/business/help/1822387965412520"
+        ]
+      ],
+      "slug": "ya-podes-ver-como-rinde-cada-imagen-video-y-texto-dentro-de-un-mismo"
+    },
+    {
+      "fecha": "2026-11-30",
+      "titulo": "Públicos de personas que vieron tus videos: ahora hay 3 opciones en lugar de 7",
+      "que_cambio": "Desde octubre de 2026, cuando armás un público personalizado con la gente que vio tus videos, Meta te deja elegir una sola de tres opciones: todas las personas que vieron al menos 3 segundos, las que vieron al menos 10 segundos, o las que vieron al menos la mitad del video. Antes había siete cortes (3 segundos, 10 segundos, 15 segundos, 25 %, 50 %, 75 % y 95 %). La opción que elegís vale para todos los videos que sumes a ese público, y las más amplias incluyen a las más exigentes.",
+      "que_hacer": "Si hacés anuncios para volver a mostrarle tus productos a quien ya vio tus videos, usá la opción de 10 segundos o la de la mitad del video: son las personas que mostraron más interés. Si querés separar niveles, armá un público por cada opción. Ya no vas a encontrar los cortes de 25 %, 75 % o 95 % por separado al crear un público nuevo.",
+      "fuentes": [
+        [
+          "Centro de ayuda de Meta: cómo crear un público personalizado de interacción con video",
+          "https://www.facebook.com/business/help/1099865760056389"
+        ],
+        [
+          "Centro de ayuda de Meta: solucionar problemas de los públicos de interacción con video",
+          "https://www.facebook.com/business/help/288658087296355"
+        ]
+      ],
+      "slug": "publicos-de-personas-que-vieron-tus-videos-ahora-hay-3-opciones-en"
+    },
+    {
       "fecha": "2026-11-23",
       "titulo": "Anuncios que llevan a WhatsApp: el período para responder gratis puede durar hasta 7 días",
       "que_cambio": "Cuando alguien te escribe desde un anuncio que abre WhatsApp (desde la app del celular, Android o iPhone) y le respondés a tiempo, se abre un período en el que Meta no cobra los mensajes que mandás: ni los de marketing, ni los de utilidad, ni los de autenticación, ni los de servicio. Antes ese período duraba 72 horas; ahora puede quedar abierto hasta 7 días. Empieza cuando respondés, no cuando te escribe el cliente. Aplica a la plataforma de WhatsApp Business (la API), y los mensajes que manda el agente de IA de Meta se siguen cobrando. Meta aclara que puede no estar disponible todavía para todas las cuentas, y algunos artículos de su centro de ayuda todavía dicen 72 horas.",
