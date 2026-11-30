@@ -1,5 +1,6 @@
 // Radiografías por lead. Privada (clave del CRM en x-crm-clave).
 // POST: crea { id del contacto, marca, nombre, fecha, tipo: "completa"|"breve", fugas: [...], primero, ... } y responde el link.
+//       Opcionales: modo "fugas"|"ideas", trato "vos"|"ustedes", titulo (con **marca** en color), para, bien_titulo; en cada fuga, que_vi_extra_antes.
 //       Si viene `id`, guarda el link en el contacto (radiografia_url) y, si el lead está en el paso de entrega, le arma el mensaje.
 // PUT:  corrige { slug, ...mismos campos }. GET ?slug=: devuelve el contenido guardado.
 const { autorizado } = require("./_clave");
@@ -8,7 +9,8 @@ const R = require("./_radiografias");
 const RECORRIDO = require("../assets/recorrido.js");
 
 const BASE = "https://crececonads.site/radiografia/";
-const CAMPOS = ["marca", "nombre", "fecha", "tipo", "intro", "fugas", "primero", "primero_texto", "bien", "cierre", "lectura", "fuentes"];
+const CAMPOS = ["marca", "nombre", "fecha", "tipo", "intro", "fugas", "primero", "primero_texto", "bien", "cierre", "lectura", "fuentes",
+  "modo", "trato", "titulo", "para", "bien_titulo"]; // todos los nuevos son opcionales: si faltan, la página se ve como siempre
 const limpiar = (b) => Object.fromEntries(CAMPOS.filter((k) => k in b).map((k) => [k, b[k]]));
 
 function validar(d) {

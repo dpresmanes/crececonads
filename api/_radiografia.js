@@ -8,6 +8,26 @@ const MESES = ["ene.", "feb.", "mar.", "abr.", "may.", "jun.", "jul.", "ago.", "
 const fechaCorta = (f) => { const [a, m, d] = String(f || "").split("-"); return a && m && d ? `${+d} ${MESES[+m - 1]} ${a}` : esc(f); };
 const pct = (v) => Math.max(0, Math.min(100, Number(v) || 0));
 
+// Textos fijos según el modo ("fugas" por defecto, o "ideas" para prospectos) y el trato ("vos" por defecto, o "ustedes").
+function textos(d) {
+  const ideas = d.modo === "ideas", ustedes = d.trato === "ustedes";
+  return {
+    ideas, ustedes,
+    item: ideas ? "idea" : "fuga", Item: ideas ? "Idea" : "Fuga", ITEM: ideas ? "IDEA" : "FUGA",
+    queVi: "Qué vi", porQue: ideas ? "Por qué importa" : "Por qué te cuesta plata", queHacer: ideas ? "Qué probaría" : "Qué hacer",
+    primero: ideas ? "Lo que probaría primero" : "Lo que haría primero",
+    bien: ustedes ? "Lo que ya tienen bien" : "Lo que ya tenés bien",
+    cuenta: ustedes ? "Para confirmarla hay que ver su administrador de anuncios." : "Para confirmarla hay que ver tu administrador de anuncios.",
+    aclara: ideas
+      ? (ustedes
+        ? "estas ideas son gratis y se las quedan, las usen conmigo o no. Yo trabajo ayudando a marcas de moda con sus anuncios: si después de la llamada quieren que lo hagamos juntos, les cuento cómo y cuánto sale. Y si prefieren resolverlo con su equipo, con lo que está acá ya tienen por dónde empezar."
+        : "estas ideas son gratis y te las quedás, las uses conmigo o no. Yo trabajo ayudando a tiendas como la tuya con sus anuncios: si después de la llamada querés que lo hagamos juntos, te cuento cómo y cuánto sale. Y si preferís resolverlo vos, con lo que está acá ya tenés por dónde empezar.")
+      : (ustedes
+        ? "esta radiografía es gratis y se la quedan, la usen conmigo o no. Yo trabajo ayudando a marcas de moda con sus anuncios: si después de la llamada quieren que lo hagamos juntos, les cuento cómo y cuánto sale. Y si prefieren resolverlo con su equipo, con lo que está acá ya tienen por dónde empezar."
+        : "esta radiografía es gratis y te la quedás, la uses conmigo o no. Yo trabajo ayudando a tiendas como la tuya con sus anuncios: si después de la llamada querés que lo hagamos juntos, te cuento cómo y cuánto sale. Y si preferís resolverlo vos, con lo que está acá ya tenés por dónde empezar."),
+  };
+}
+
 function imagen(im, src, iFuga, iImg) {
   const marcas = (im.marcas || []).map((m) => {
     const der = m.lado === "izq" ? "" : " der"; // número arriba a la derecha (como en la versión aprobada), salvo que se pida a la izquierda
@@ -20,26 +40,27 @@ function imagen(im, src, iFuga, iImg) {
       </figure>`;
 }
 
-function fuga(f, i, src) {
+function fuga(f, i, src, T) {
   const imgs = f.imagenes || [];
   const clase = imgs.length >= 3 ? " tres" : imgs.length === 2 ? " dos" : "";
   const queVi = (f.que_vi || []).map((q) => typeof q === "string"
     ? `<li class="sin"><span>${txt(q)}</span></li>`
     : `<li><b>${esc(q.numero)}</b><span>${txt(q.texto)}</span></li>`).join("");
+  const extraHtml = (f.que_vi_extra || []).map((p) => `<p>${txt(p)}</p>`).join("");
   return `<section class="fuga" id="f${i + 1}"><div class="wrap">
-  <span class="label">Fuga ${i + 1}${f.area ? " · " + esc(f.area) : ""}</span>
+  <span class="label">${T.Item} ${i + 1}${f.area ? " · " + esc(f.area) : ""}</span>
   <h2>${txt(f.titulo)}</h2>
   <div class="cuerpo${imgs.length ? "" : " solo"}">
     ${imgs.length ? `<div class="evidencia${clase}">${imgs.map((im, j) => imagen(im, src, i, j)).join("")}</div>` : ""}
     <div class="texto">
-      <h3>Qué vi</h3>
-      ${queVi ? `<ul class="marcas">${queVi}</ul>` : ""}
-      ${(f.que_vi_extra || []).map((p) => `<p>${txt(p)}</p>`).join("")}
-      <h3>Por qué te cuesta plata</h3>
+      <h3>${T.queVi}</h3>
+      ${f.que_vi_extra_antes ? extraHtml : ""}${queVi ? `<ul class="marcas">${queVi}</ul>` : ""}
+      ${f.que_vi_extra_antes ? "" : extraHtml}
+      <h3>${T.porQue}</h3>
       ${[].concat(f.por_que || []).map((p) => `<p>${txt(p)}</p>`).join("")}
-      <h3>Qué hacer</h3>
+      <h3>${T.queHacer}</h3>
       <ul class="hacer">${[].concat(f.que_hacer || []).map((p, k) => `<li><b>${k + 1}.</b> ${txt(p)}</li>`).join("")}</ul>
-      ${f.necesita_cuenta || f.nota ? `<p class="nota">${f.necesita_cuenta ? "<strong>Para confirmarla hay que ver tu administrador de anuncios.</strong> " : ""}${txt(f.nota || "")}</p>` : ""}
+      ${f.necesita_cuenta || f.nota ? `<p class="nota">${f.necesita_cuenta ? "<strong>" + T.cuenta + "</strong> " : ""}${txt(f.nota || "")}</p>` : ""}
     </div>
   </div>
 </div></section>`;
@@ -49,6 +70,7 @@ function fuga(f, i, src) {
 // Acepta el formato del pedido del CEO (que_vi / por_que / que_hacer como texto, imagen_url, marcas con texto,
 // primero como número o texto) y lo lleva al formato de la plantilla.
 function normalizar(d) {
+  const T = textos(d);
   const lista = (v) => (Array.isArray(v) ? v : v ? String(v).split(/\n+/) : []).map((x) => (typeof x === "string" ? x.trim() : x)).filter(Boolean);
   const fugas = (d.fugas || []).slice(0, 5).map((f) => {
     const imagenes = (Array.isArray(f.imagenes) ? f.imagenes : f.imagen_url ? [{ url: f.imagen_url }] : []).map((im) => ({ ...im, marcas: Array.isArray(im.marcas) ? im.marcas : [] }));
@@ -65,21 +87,25 @@ function normalizar(d) {
   let primero = d.primero;
   if (typeof primero === "number" || /^\d+$/.test(String(primero || ""))) {
     const n = Number(primero), f = fugas[n - 1];
-    primero = f ? { titulo: `Empezar por la fuga ${n}: ${f.titulo}`, texto: d.primero_texto || "" } : null;
+    primero = f ? { titulo: `Empezar por la ${T.item} ${n}: ${f.titulo}`, texto: d.primero_texto || "" } : null;
   } else if (typeof primero === "string") primero = { titulo: primero, texto: d.primero_texto || "" };
-  return { ...d, fugas, primero, intro: lista(d.intro).length ? lista(d.intro) : [`Hola ${d.nombre || ""}. Como te prometí, miré **tu tienda, tu Instagram y los anuncios que tenés activos hoy**, tal como los ve cualquier persona desde afuera. No entré a tu cuenta de anuncios.`, "Abajo está cada fuga con la captura de dónde se ve, por qué te cuesta plata y qué haría yo."] };
+  return { ...d, fugas, primero, intro: lista(d.intro).length || T.ideas ? lista(d.intro) : [`Hola ${d.nombre || ""}. Como te prometí, miré **tu tienda, tu Instagram y los anuncios que tenés activos hoy**, tal como los ve cualquier persona desde afuera. No entré a tu cuenta de anuncios.`, "Abajo está cada fuga con la captura de dónde se ve, por qué te cuesta plata y qué haría yo."] };
 }
 
 /** d: datos de la radiografía. opts.src(url) -> URL final de cada imagen. */
 function radiografiaHtml(d, opts = {}) {
   d = normalizar(d);
+  const T = textos(d);
   const src = opts.src || ((u) => u);
   const fugas = d.fugas || [];
   const n = fugas.length;
-  const titulo = n === 1 ? `La fuga de plata que encontré en <span>${esc(d.marca)}</span>`
+  const marcaSpan = `<span>${esc(d.marca)}</span>`;
+  const titulo = d.titulo ? esc(d.titulo).replace(/\*\*(.+?)\*\*/g, "<span>$1</span>")
+    : T.ideas ? `${n} ideas para los anuncios de ${marcaSpan}`
+    : n === 1 ? `La fuga de plata que encontré en <span>${esc(d.marca)}</span>`
     : `Las ${n} fugas de plata que encontré en <span>${esc(d.marca)}</span>`;
-  const tituloDoc = `Radiografía de ${esc(d.marca)} · CreceConAds`;
-  const resumen = n > 1 ? `<nav class="resumen" aria-label="Las fugas">${fugas.map((f, i) => `<a href="#f${i + 1}"><b>FUGA ${i + 1}</b><span>${txt(f.titulo)}</span></a>`).join("")}</nav>` : "";
+  const tituloDoc = T.ideas ? `${n} ideas para los anuncios de ${esc(d.marca)} · CreceConAds` : `Radiografía de ${esc(d.marca)} · CreceConAds`;
+  const resumen = n > 1 ? `<nav class="resumen" aria-label="Las ${T.item}s">${fugas.map((f, i) => `<a href="#f${i + 1}"><b>${T.ITEM} ${i + 1}</b><span>${txt(f.resumen || f.titulo)}</span></a>`).join("")}</nav>` : "";
   const cuenta = fugas.findIndex((f) => f.necesita_cuenta);
   return `<!doctype html>
 <html lang="es-AR">
@@ -171,37 +197,37 @@ dialog.grande form button{width:48px;height:48px;border-radius:50%;border:1px so
 <body>
 <header class="top"><div class="wrap">
   <a class="logo" href="https://crececonads.site/">Crece<b>Con</b>Ads</a>
-  <small>Radiografía · ${fechaCorta(d.fecha)}</small>
+  <small>${T.ideas ? `${n} ideas` : "Radiografía"} · ${fechaCorta(d.fecha)}</small>
 </div></header>
 
 <main>
 <section class="hero"><div class="wrap">
-  <span class="label">Para ${esc(d.nombre)} · ${esc(d.marca)}</span>
+  <span class="label">${d.para ? txt(d.para) : `Para ${esc(d.nombre)} · ${esc(d.marca)}`}</span>
   <h1>${titulo}</h1>
   ${(d.intro || []).map((p) => `<p>${txt(p)}</p>`).join("\n  ")}
   ${resumen}
 </div></section>
 
-${fugas.map((f, i) => fuga(f, i, src)).join("\n\n")}
+${fugas.map((f, i) => fuga(f, i, src, T)).join("\n\n")}
 
 ${d.primero ? `<section class="primero"><div class="wrap"><div class="caja">
-  <span class="label">Lo que haría primero</span>
+  <span class="label">${T.primero}</span>
   <h2>${txt(d.primero.titulo)}</h2>
   <p>${txt(d.primero.texto)}</p>
 </div></div></section>` : ""}
 
 ${(d.bien || []).length ? `<section class="bien"><div class="wrap">
-  <span class="label">Lo que ya tenés bien</span>
-  <h2>No todo son fugas</h2>
+  <span class="label">${T.bien}</span>
+  <h2>${txt(d.bien_titulo || "No todo son fugas")}</h2>
   <ul>${d.bien.map((b) => `<li><b>${txt(b.titulo)}</b>${txt(b.texto)}</li>`).join("")}</ul>
 </div></section>` : ""}
 
 <section class="cierre"><div class="wrap">
   <span class="label">Próximo paso</span>
   <h2>${txt((d.cierre && d.cierre.titulo) || "¿Lo vemos juntos 15 minutos?")}</h2>
-  <p>${txt((d.cierre && d.cierre.texto) || (cuenta >= 0 ? `La fuga ${cuenta + 1} necesita mirar tu administrador de anuncios para confirmarla. Si querés, lo abrimos juntos y te muestro cómo lo arreglaría en tu cuenta.` : "Si querés, lo vemos juntos y te muestro cómo lo resolvería en tu caso."))}</p>
+  ${T.ideas && !(d.cierre && d.cierre.texto) ? "" : `<p>${txt((d.cierre && d.cierre.texto) || (cuenta >= 0 ? `La fuga ${cuenta + 1} necesita mirar tu administrador de anuncios para confirmarla. Si querés, lo abrimos juntos y te muestro cómo lo arreglaría en tu cuenta.` : "Si querés, lo vemos juntos y te muestro cómo lo resolvería en tu caso."))}</p>`}
   <a class="btn" id="agendar" href="https://crececonads.site/agendar">Agendar los 15 minutos</a>
-  <p class="aclara"><strong>Para que quede claro:</strong> esta radiografía es gratis y te la quedás, la uses conmigo o no. Yo trabajo ayudando a tiendas como la tuya con sus anuncios: si después de la llamada querés que lo hagamos juntos, te cuento cómo y cuánto sale. Y si preferís resolverlo vos, con lo que está acá ya tenés por dónde empezar.</p>
+  <p class="aclara"><strong>Para que quede claro:</strong> ${T.aclara}</p>
 </div></section>
 
 ${d.lectura ? `<section class="extra"><div class="wrap">
@@ -238,4 +264,4 @@ ${d.lectura ? `<section class="extra"><div class="wrap">
 `;
 }
 
-module.exports = { radiografiaHtml, normalizar, esc };
+module.exports = { radiografiaHtml, normalizar, textos, esc };
