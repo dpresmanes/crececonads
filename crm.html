@@ -331,6 +331,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
       if (b.dataset.acc === "abrir") abrir(c, b);
       else if (b.dataset.acc === "copiar") copiarMensaje(c, b);
       else if (b.dataset.acc === "enviado") enviado(c, b);
+      else if (b.dataset.acc === "cierre") cerrarSinRespuesta(c, b);
       else if (b.dataset.acc === "conversacion") { if (b.getAttribute("aria-disabled") === "true") ev.preventDefault(); }
       else rapida(b.dataset.acc, c, b);
     });
@@ -364,6 +365,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
   }
   const accionesHtml = (c) => `<div class="acciones">${linksHtml(c)}
       <button type="button" class="hecho" data-acc="hecho" data-id="${c.id}">Hecho</button>
+      ${c.espera === "cierre" ? `<button type="button" class="perdido" data-acc="cierre" data-id="${c.id}">Cerrar sin respuesta</button>` : ""}
       <button type="button" data-acc="respondio" data-id="${c.id}">Respondió</button>
       <button type="button" data-acc="mover" data-id="${c.id}">Mover</button>
       ${c.etapa !== "Perdido" ? `<button type="button" class="perdido" data-acc="perdido" data-id="${c.id}">Perdido</button>` : ""}</div>`;
@@ -423,7 +425,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
   async function enviado(c, b) {
     if (R.falta(c.mensaje)) return abrir(c, b);
     const antes = { mensaje: c.mensaje || "", asunto: c.asunto || "", etapa: c.etapa, proximo_paso: c.proximo_paso || "", proximo_fecha: c.proximo_fecha || "",
-      paso: c.paso || "", entregada: c.entregada || "", motivo_perdida: c.motivo_perdida || "" };
+      paso: c.paso || "", entregada: c.entregada || "", motivo_perdida: c.motivo_perdida || "", espera: c.espera || "" };
     // Con recorrido activo, "Enviado" arma solo el paso siguiente (assets/recorrido.js). Sin recorrido: esperar respuesta 3 días.
     const p = R.paso(c), pasoSig = p ? R.siguiente(c) : null;
     const cambios = pasoSig || { mensaje: "", asunto: "", etapa: c.etapa === "Nuevo" ? "Contactado" : c.etapa, proximo_paso: "Esperar respuesta", proximo_fecha: sumar(3) };
@@ -435,6 +437,19 @@ label input,label select,label textarea{background:var(--night);border:1px solid
         catch (e) { avisar("No se pudo deshacer. Abrí la ficha y corregilo.", "err"); }
       });
       const sig = document.querySelector(".msj [data-acc=copiar]"); if (sig) sig.focus();
+    } catch (e) { b.disabled = false; avisar("No se pudo guardar. Revisá la conexión y probá de nuevo.", "err"); }
+  }
+
+  // Recorrido A: pasaron los 5 días después del cierre amable sin respuesta.
+  async function cerrarSinRespuesta(c, b) {
+    const antes = { paso: c.paso || "", espera: c.espera || "", etapa: c.etapa, motivo_perdida: c.motivo_perdida || "", proximo_paso: c.proximo_paso || "", proximo_fecha: c.proximo_fecha || "" };
+    b.disabled = true;
+    try {
+      await guardarCambios(c.id, { ...R.cerrarSinRespuesta(c), nota: "Sin respuesta al cierre: pasa a Perdido y se vuelve a escribir en 90 días" }, "", true);
+      avisar("Cerrado sin respuesta · " + nombre(c), "ok", async () => {
+        try { await guardarCambios(c.id, { ...antes, nota: "Deshecho: el cierre sin respuesta" }, "Deshecho"); }
+        catch (e) { avisar("No se pudo deshacer. Abrí la ficha y corregilo.", "err"); }
+      });
     } catch (e) { b.disabled = false; avisar("No se pudo guardar. Revisá la conexión y probá de nuevo.", "err"); }
   }
 
@@ -464,7 +479,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
     const { tipo, c } = rapidaCtx; let cambios = {}, texto = "Guardado";
     if (tipo === "hecho") { const n = $("#r-nota").value.trim(); cambios = { nota: "Hecho" + (n ? ": " + n : ""), proximo_paso: $("#r-paso").value.trim(), proximo_fecha: $("#r-fecha").value }; texto = "Registrado"; }
     if (tipo === "mover") { cambios = { etapa: $("#r-etapa").value, nota: $("#r-nota").value.trim() }; texto = "Movido a " + cambios.etapa; }
-    if (tipo === "respondio") { const r = $("#r-resp").value.trim(); if (!r) return $("#r-resp").focus(); cambios = { nota: "Respondió:\n" + r + (R.paso(c) ? "\n(Se cortó el recorrido automático en el paso " + c.paso + ")" : ""), proximo_paso: "Respondió: preparar contestación", proximo_fecha: hoy(), paso: "" }; texto = "Respuesta guardada"; }
+    if (tipo === "respondio") { const r = $("#r-resp").value.trim(); if (!r) return $("#r-resp").focus(); cambios = { nota: "Respondió:\n" + r + (R.paso(c) ? "\n(Se cortó el recorrido automático en el paso " + c.paso + ")" : ""), proximo_paso: "Respondió: preparar contestación", proximo_fecha: hoy(), paso: "", espera: "" }; texto = "Respuesta guardada"; }
     if (tipo === "perdido") { const m = $("#r-motivo").value.trim(); if (!m) return $("#r-motivo").focus(); cambios = { etapa: "Perdido", motivo_perdida: m, proximo_fecha: "", nota: "Perdido: " + m }; texto = "Marcado como perdido"; }
     $("#rapida-ok").disabled = true;
     try { await guardarCambios(c.id, cambios, texto); $("#rapida").close(); }

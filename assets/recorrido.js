@@ -25,7 +25,8 @@
       { n: 3, nombre: "Seguimiento 1", plantilla: "A3", dias: 2, etapa: "Ideas enviadas" },
       { n: 4, nombre: "Seguimiento 2", plantilla: "", dias: 4, etapa: "Ideas enviadas", sin_plantilla: "Seguimiento 2: escribir una observación nueva (la prepara el CEO)" },
       { n: 5, nombre: "Seguimiento 3", plantilla: "A5", dias: 7, etapa: "Ideas enviadas" },
-      { n: 6, nombre: "Cierre amable", plantilla: "A6", dias: 14, etapa: "Perdido" },
+      // Al mandar el cierre no se pierde todavía: se espera 5 días la respuesta (ver siguiente y cerrarSinRespuesta).
+      { n: 6, nombre: "Cierre amable", plantilla: "A6", dias: 14, etapa: "Ideas enviadas" },
     ],
     B: [
       { n: 1, nombre: "Confirmación", plantilla: "B1", etapa: "Contactado" },
@@ -34,13 +35,20 @@
     ],
   };
 
-  // Feriados nacionales de fecha fija (Argentina). Los trasladables no están: revisar la fecha a mano en esas semanas.
+  // Feriados nacionales de Argentina. Fijos (mes-día) y los que cambian de fecha cada año (fecha completa).
   var FERIADOS = ["01-01", "03-24", "04-02", "05-01", "05-25", "06-20", "07-09", "12-08", "12-25"];
+  var FERIADOS_MOVILES = [
+    // 2026 (calendario oficial, Resolución 164/2025): Carnaval, Viernes Santo y trasladables ya movidos.
+    "2026-02-16", "2026-02-17", "2026-04-03", "2026-06-15", "2026-08-17", "2026-10-12", "2026-11-23",
+    // 2027: Carnaval y Viernes Santo por la fecha de Pascua (28/3); trasladables según la ley 27.399
+    // (martes y miércoles al lunes anterior; jueves y viernes al lunes siguiente). Revisar cuando salga el decreto 2027.
+    "2027-02-08", "2027-02-09", "2027-03-26", "2027-06-21", "2027-08-16", "2027-10-11",
+  ];
   var DIAS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
 
   function hoy() { return new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10); } // fecha de Argentina
   function sumar(f, n) { var d = new Date(f + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
-  function habil(f) { var d = new Date(f + "T12:00:00Z").getUTCDay(); return d !== 0 && d !== 6 && FERIADOS.indexOf(f.slice(5)) < 0; }
+  function habil(f) { var d = new Date(f + "T12:00:00Z").getUTCDay(); return d !== 0 && d !== 6 && FERIADOS.indexOf(f.slice(5)) < 0 && FERIADOS_MOVILES.indexOf(f) < 0; }
   function sumarHabiles(f, n) { var x = f; while (n > 0) { x = sumar(x, 1); if (habil(x)) n--; } return x; }
   function diaTexto(f) { return "el " + DIAS[new Date(f + "T12:00:00Z").getUTCDay()]; }
   function nombreCorto(c) { return String(c.nombre || c.marca || "").trim().split(/\s+/)[0] || ""; }
@@ -67,7 +75,7 @@
   }
   function textoPaso(c) {
     var p = paso(c); if (!p) return "";
-    return "Paso " + p.n + " de " + PASOS[c.recorrido].length + " · " + p.nombre + " (recorrido " + (c.recorrido === "A" ? "A · califica" : "B · no califica") + ")";
+    return "Paso " + p.n + " de " + PASOS[c.recorrido].length + " · " + p.nombre + (c.espera === "cierre" ? ", esperando respuesta" : "") + " (recorrido " + (c.recorrido === "A" ? "A · califica" : "B · no califica") + ")";
   }
 
   // Estado inicial de un lead nuevo (al entrar por el formulario).
@@ -92,6 +100,8 @@
     var r = PASOS[c.recorrido], n = Number(c.paso) || 0, p = paso(c);
     if (!r || !p) return null;
     var f = hoy(), cambios = { mensaje: "", asunto: "" };
+    // Esperando respuesta al cierre: avanzar = cerrar sin respuesta.
+    if (c.espera === "cierre") return cerrarSinRespuesta(c);
     if (p.etapa && ["Ganado", "Perdido"].indexOf(c.etapa) < 0) cambios.etapa = p.etapa;
     if (n === 2) cambios.entregada = f;
     var entregada = n === 2 ? f : (c.entregada || f);
@@ -101,8 +111,8 @@
       return Object.assign(cambios, { paso: "2", proximo_fecha: c.entrega_prevista && c.entrega_prevista > f ? c.entrega_prevista : f }, e);
     }
     if (!sig) {
-      // Fin del recorrido.
-      if (c.recorrido === "A") return Object.assign(cambios, { paso: "", etapa: "Perdido", motivo_perdida: "sin respuesta", proximo_paso: "Volver a escribir (sin respuesta al cierre)", proximo_fecha: sumar(f, 90) });
+      // Fin del recorrido. A: después del cierre amable se esperan 5 días la respuesta, sin pasar a Perdido todavía.
+      if (c.recorrido === "A") return Object.assign(cambios, { etapa: "Ideas enviadas", espera: "cierre", proximo_paso: "Esperar respuesta al cierre", proximo_fecha: sumar(f, 5) });
       return Object.assign(cambios, { paso: "", etapa: "Contactado", proximo_paso: "Volver a escribir", proximo_fecha: sumar(f, 90) });
     }
     var fecha = sumar(entregada, sig.dias || 0);
@@ -116,5 +126,10 @@
     });
   }
 
-  return { PLANTILLAS: PLANTILLAS, PASOS: PASOS, armar: armar, falta: falta, paso: paso, textoPaso: textoPaso, inicio: inicio, mensajeEntrega: mensajeEntrega, siguiente: siguiente, sumarHabiles: sumarHabiles, diaTexto: diaTexto, hoy: hoy };
+  // Pasaron los 5 días después del cierre y no respondió: Perdido por "sin respuesta" y volver a escribir en 90 días.
+  function cerrarSinRespuesta(c) {
+    return { paso: "", espera: "", mensaje: "", etapa: "Perdido", motivo_perdida: "sin respuesta", proximo_paso: "Volver a escribir", proximo_fecha: sumar(hoy(), 90) };
+  }
+
+  return { cerrarSinRespuesta: cerrarSinRespuesta, PLANTILLAS: PLANTILLAS, PASOS: PASOS, armar: armar, falta: falta, paso: paso, textoPaso: textoPaso, inicio: inicio, mensajeEntrega: mensajeEntrega, siguiente: siguiente, sumarHabiles: sumarHabiles, diaTexto: diaTexto, hoy: hoy };
 });
