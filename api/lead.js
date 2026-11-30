@@ -1,6 +1,7 @@
 // Formulario público de la oferta (página /oferta): crea el contacto en el CRM con origen "pauta" (o "web" sin UTM de anuncio).
 const { crear, leerCuerpo, txt } = require("./_crm");
 const avisos = require("./_avisos");
+const RECORRIDO = require("../assets/recorrido.js");
 
 module.exports = async (req, res) => {
   if (req.method !== "POST") return res.status(405).json({ ok: false });
@@ -16,11 +17,13 @@ module.exports = async (req, res) => {
   const calificado = ["$ 2.000.000 a $ 5.000.000", "Más de $ 5.000.000"].includes(txt(b.inversion));
   const notas = ["Oferta: " + (txt(b.oferta, 60) || "radiografía de 3 fugas"), "Calificado: " + (calificado ? "SÍ" : "no"),
     b.invierte && "¿Invierte en Meta?: " + txt(b.invierte, 40), b.mensaje && "Comentario: " + txt(b.mensaje, 600)].filter(Boolean).join("\n");
-  const proximo = calificado
-    ? { proximo_paso: "Confirmar por WhatsApp y mandar la radiografía (48 h hábiles)", proximo_fecha: new Date(Date.now() + 2 * 86400000).toISOString().slice(0, 10) }
-    : { proximo_paso: "No califica por inversión: mandar guía y seguir en 3 meses", proximo_fecha: "" };
+  // Recorrido A (califica) o B (no califica): próximo paso "Enviar confirmación" hoy y el mensaje ya escrito.
+  const canal = whatsapp.replace(/\D/g, "").length >= 8 ? "whatsapp" : "mail";
+  const proximo = { canal, ...RECORRIDO.inicio({ nombre: txt(b.nombre), marca: txt(b.marca), web: txt(b.web) }, calificado) };
   try {
-    await crear({ ...b, email, whatsapp, utm, notas, ...proximo }, deAnuncio ? "pauta" : "web", "Pidió la radiografía desde la web" + (utm.campaign ? " (campaña " + txt(utm.campaign, 80) + ")" : "") + (calificado ? " · CALIFICADO" : ""));
+    // Solo los campos del formulario (el formulario es público: nada de link, paso ni mensaje desde afuera).
+    const form = { nombre: b.nombre, web: b.web, instagram: b.instagram, vende: b.vende, inversion: b.inversion };
+    await crear({ ...form, email, whatsapp, utm, notas, ...proximo }, deAnuncio ? "pauta" : "web", "Pidió la radiografía desde la web" + (utm.campaign ? " (campaña " + txt(utm.campaign, 80) + ")" : "") + (calificado ? " · CALIFICADO" : ""));
   } catch (e) {
     console.error("CRM: no se pudo guardar el lead", e && e.message);
     return res.status(502).json({ ok: false });

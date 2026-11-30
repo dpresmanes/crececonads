@@ -3,12 +3,20 @@
 // DELETE: borrar {id} (baja definitiva).
 const crypto = require("crypto");
 const { crear, leer, guardar, borrar, todos, limpiar, leerCuerpo, txt, ahora } = require("./_crm");
+const RECORRIDO = require("../assets/recorrido.js");
 
 function autorizado(req) {
   const clave = String(process.env.CRM_CLAVE || "");
   const dada = String(req.headers["x-crm-clave"] || "");
   if (clave.length < 8 || dada.length !== clave.length) return false;
   return crypto.timingSafeEqual(Buffer.from(dada), Buffer.from(clave));
+}
+
+// Paso de entrega sin mensaje (o con datos sin completar): si ya hay link de la radiografía, arma el mensaje solo.
+function completarEntrega(c) {
+  if (String(c.paso) !== "2" || !c.radiografia_url) return;
+  if (c.mensaje && !RECORRIDO.falta(c.mensaje)) return;
+  Object.assign(c, RECORRIDO.mensajeEntrega(c));
 }
 
 module.exports = async (req, res) => {
@@ -48,6 +56,7 @@ module.exports = async (req, res) => {
       nuevo.historial = Array.isArray(c.historial) ? c.historial : [];
       if (nuevo.etapa !== antes) nuevo.historial.push({ fecha: ahora(), texto: "Etapa: " + antes + " → " + nuevo.etapa });
       if (txt(b.nota)) nuevo.historial.push({ fecha: ahora(), texto: txt(b.nota, 4000) });
+      completarEntrega(nuevo);
       return res.status(200).json({ ok: true, contacto: await guardar(nuevo) });
     }
     if (req.method === "DELETE") {

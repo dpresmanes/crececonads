@@ -7,7 +7,8 @@ const ETAPAS = ["Nuevo", "Contactado", "Ideas enviadas", "Llamada", "Propuesta",
 const ORIGENES = ["pauta", "prospeccion", "web", "referido", "otro"];
 const CANALES = ["instagram", "linkedin", "mail", "whatsapp", "web", "otro"];
 const CAMPOS = ["nombre", "marca", "web", "instagram", "email", "whatsapp", "vende", "inversion", "notas",
-  "proximo_paso", "proximo_fecha", "valor", "motivo_perdida", "linkedin", "mensaje", "asunto", "radiografia_url"];
+  "proximo_paso", "proximo_fecha", "valor", "motivo_perdida", "linkedin", "mensaje", "asunto", "radiografia_url",
+  "recorrido", "paso", "entrega_prevista", "entregada", "fuga_primero"];
 
 const txt = (v, max = 400) => String(v == null ? "" : v).trim().slice(0, max);
 const ahora = () => new Date().toISOString();
@@ -18,6 +19,8 @@ function limpiar(d, base = {}) {
   for (const k of CAMPOS) if (k in d) c[k] = txt(d[k], k === "notas" || k === "mensaje" ? 4000 : 400);
   if ("etapa" in d && ETAPAS.includes(d.etapa)) c.etapa = d.etapa;
   if ("origen" in d && ORIGENES.includes(d.origen)) c.origen = d.origen;
+  if ("calificado" in d) c.calificado = ["si", "no"].includes(String(d.calificado).toLowerCase().replace("í", "i")) ? String(d.calificado).toLowerCase().replace("í", "i") : "";
+  if ("recorrido" in d) c.recorrido = ["A", "B"].includes(d.recorrido) ? d.recorrido : "";
   if ("canal" in d) c.canal = CANALES.includes(String(d.canal).toLowerCase()) ? String(d.canal).toLowerCase() : "";
   if (d.utm && typeof d.utm === "object") c.utm = Object.fromEntries(Object.entries(d.utm).slice(0, 6).map(([k, v]) => [txt(k, 30), txt(v, 120)]));
   return c;

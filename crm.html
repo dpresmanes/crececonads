@@ -38,6 +38,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .filtros input,.filtros select{background:var(--night-2);border:1px solid var(--edge);border-radius:10px;padding:8px 10px;min-height:44px}
 .filtros input{flex:1;min-width:200px}
 .aviso{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;width:min(560px,calc(100vw - 32px));border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center;border:1px solid var(--edge);box-shadow:0 10px 30px rgba(0,0,0,.55)}
+.aviso[hidden]{display:none}
 .aviso.ok{background:linear-gradient(var(--green-bg),var(--green-bg)),var(--night-2);border-color:rgba(47,208,143,.45);color:var(--green)}
 .aviso.err{background:linear-gradient(var(--bad-bg),var(--bad-bg)),var(--night-2);border-color:rgba(255,122,112,.45);color:var(--bad)}
 .aviso button{background:none;border:0;cursor:pointer;color:inherit;font-weight:700;min-height:44px;min-width:44px}
@@ -66,6 +67,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .c-mail{background:var(--night-3);color:var(--text)}
 .c-whatsapp{background:var(--green-bg);color:var(--green)}
 .c-web{background:rgba(242,193,78,.14);color:var(--warn)}
+.tag.cal-si{background:var(--green-bg);color:var(--green)}
+.tag.cal-no{background:var(--night-3);color:var(--soft)}
+.falta{color:var(--warn);font-size:13px;margin:0}
 .tag.vence{background:var(--bad-bg);color:var(--bad)}
 /* Tablero */
 .tablero{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,1fr);gap:10px;overflow-x:auto;padding-bottom:8px;align-items:start}
@@ -102,6 +106,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--soft)}
 label input,label select,label textarea{background:var(--night);border:1px solid var(--edge);border-radius:10px;padding:8px 10px;color:var(--text);min-height:44px}
+.paso-rec{font:500 13px var(--mono);color:var(--green);background:var(--green-bg);border-radius:8px;padding:6px 10px;margin:0 0 10px;display:inline-block}
 .enlaces{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
 .hist{max-height:300px;overflow:auto;border-top:1px solid var(--edge);margin-top:12px;padding-top:8px;font-size:13px}
 .hist p{margin:0 0 6px;white-space:pre-wrap;overflow-wrap:anywhere}.hist time{color:var(--soft);font-family:var(--mono);font-size:12px}
@@ -131,6 +136,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
 <dialog id="ficha" aria-labelledby="ficha-tit">
   <form method="dialog" id="ficha-form">
     <h2 id="ficha-tit">Contacto</h2>
+    <p class="paso-rec" id="ficha-paso" hidden></p>
     <div class="enlaces" id="ficha-enlaces"></div>
     <div class="grid2">
       <label>Nombre<input id="f-nombre"></label>
@@ -149,6 +155,9 @@ label input,label select,label textarea{background:var(--night);border:1px solid
       <label>Fecha del próximo paso<input id="f-proximo_fecha" type="date"></label>
       <label>Valor mensual de la propuesta<input id="f-valor" placeholder="Solo si hay propuesta"></label>
       <label>Motivo si se perdió<input id="f-motivo_perdida"></label>
+      <label>Califica (invierte $ 2.000.000 o más)<select id="f-calificado"><option value="">Sin dato</option><option value="si">Sí</option><option value="no">No</option></select></label>
+      <label>Link de la radiografía<input id="f-radiografia_url" placeholder="https://crececonads.site/radiografia/…"></label>
+      <label>Fuga que atacaría primero (número)<input id="f-fuga_primero" inputmode="numeric" placeholder="Ej.: 1"></label>
     </div>
     <label style="margin-top:10px">Mensaje para enviar hoy<textarea id="f-mensaje" rows="5" placeholder="El texto listo para copiar y mandar"></textarea></label>
     <label style="margin-top:10px">Asunto (solo si va por mail)<input id="f-asunto"></label>
@@ -168,6 +177,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
   </form>
 </dialog>
 
+<script src="/assets/recorrido.js"></script>
 <script>
 (() => {
   const ETAPAS = ["Nuevo", "Contactado", "Ideas enviadas", "Llamada", "Propuesta", "Ganado", "Perdido"];
@@ -179,7 +189,8 @@ label input,label select,label textarea{background:var(--night);border:1px solid
   const hoy = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10); // fecha de Argentina
   const sumar = (dias) => new Date(Date.now() - 3 * 3600e3 + dias * 86400e3).toISOString().slice(0, 10);
   let clave = "", contactos = [], actual = null, sucio = false;
-  const estado = { vista: "hoy", q: "", origen: "", canal: "", plegadas: { Ganado: true, Perdido: true } };
+  const R = window.RECORRIDO;
+  const estado = { vista: "hoy", q: "", origen: "", canal: "", califica: "", plegadas: { Ganado: true, Perdido: true } };
   try { clave = sessionStorage.getItem("crm-clave") || ""; } catch (e) {}
 
   // ---------- datos derivados ----------
@@ -192,6 +203,12 @@ label input,label select,label textarea{background:var(--night);border:1px solid
     if (c.origen === "pauta" || c.origen === "web") return "web";
     if (c.instagram) return "instagram";
     return "";
+  }
+  // Califica: invierte $ 2.000.000 o más por mes en Meta. Campo propio; en los leads viejos está escrito en las notas.
+  function calificadoDe(c) {
+    if (c.calificado === "si" || c.calificado === "no") return c.calificado;
+    const m = String(c.notas || "").match(/calificado:\s*(s[ií]|no)/i);
+    return m ? (/^s/i.test(m[1]) ? "si" : "no") : "";
   }
   const linkedinDe = (c) => c.linkedin || (/linkedin\.com/i.test(c.web || "") ? c.web : "");
   function tamano(c) {
@@ -293,6 +310,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
       <div class="filtros">
         <label class="sr" for="q">Buscar</label><input id="q" type="search" placeholder="Buscar marca, web, Instagram…">
         <label class="sr" for="orig">Origen</label><select id="orig"><option value="">Todos los orígenes</option>${Object.entries(ORIGEN_TXT).map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select>
+        <label class="sr" for="cal">Califica</label><select id="cal"><option value="">Califica: todos</option><option value="si">Califica</option><option value="no">No califica</option></select>
         <label class="sr" for="can">Canal</label><select id="can"><option value="">Todos los canales</option>${Object.entries(CANAL_TXT).map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select>
       </div>
       <div id="contenido"></div>`;
@@ -301,6 +319,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
     $("#q").oninput = (e) => { estado.q = e.target.value; pintar(); };
     $("#orig").onchange = (e) => { estado.origen = e.target.value; pintar(); };
     $("#can").onchange = (e) => { estado.canal = e.target.value; pintar(); };
+    $("#cal").onchange = (e) => { estado.califica = e.target.value; pintar(); };
     document.querySelectorAll("[data-vista]").forEach((b) => (b.onclick = () => { estado.vista = b.dataset.vista; pintar(); }));
     $("#csv").onchange = importar;
     // Un solo manejador para todo el contenido (filas, tarjetas, acciones).
@@ -319,7 +338,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
 
   function visibles() {
     const q = estado.q.toLowerCase().trim();
-    return contactos.filter((c) => (!estado.origen || c.origen === estado.origen) && (!estado.canal || canalDe(c) === estado.canal) &&
+    return contactos.filter((c) => (!estado.origen || c.origen === estado.origen) && (!estado.canal || canalDe(c) === estado.canal) && (!estado.califica || calificadoDe(c) === estado.califica) &&
       (!q || [c.nombre, c.marca, c.web, c.instagram, c.linkedin, c.vende, c.notas, c.proximo_paso, c.mensaje].join(" ").toLowerCase().includes(q)));
   }
 
@@ -339,7 +358,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
 
   function metaHtml(c) {
     const canal = canalDe(c), dias = ultimoContacto(c), vence = c.proximo_fecha && c.proximo_fecha < hoy() && ABIERTAS.includes(c.etapa);
-    return `<span class="meta">${canal ? `<span class="tag c-${canal}">${CANAL_TXT[canal]}</span>` : ""}<span class="tag">${esc(c.etapa)}</span>
+    return `<span class="meta">${canal ? `<span class="tag c-${canal}">${CANAL_TXT[canal]}</span>` : ""}<span class="tag">${esc(c.etapa)}</span>${calificadoDe(c) ? `<span class="tag ${calificadoDe(c) === "si" ? "cal-si" : "cal-no"}">${calificadoDe(c) === "si" ? "Califica" : "No califica"}</span>` : ""}${R && R.paso(c) ? `<span class="tag">Paso ${esc(c.paso)}/${R.PASOS[c.recorrido].length}</span>` : ""}
       ${c.proximo_fecha ? `<span class="tag ${vence ? "vence" : ""}">${vence ? "venció " : ""}${esc(c.proximo_fecha.split("-").reverse().slice(0, 2).join("/"))}</span>` : ""}
       ${dias != null ? `<span>hace ${dias} ${dias === 1 ? "día" : "días"}</span>` : ""}${tamano(c) ? `<span>${tamano(c)} anuncios</span>` : ""}</span>`;
   }
@@ -361,12 +380,12 @@ label input,label select,label textarea{background:var(--night);border:1px solid
     return `<section class="tanda" aria-label="Tanda del día">${cab}<h2>Mensajes para enviar <span class="n">${conMsj.length}</span></h2>${conMsj.map((c) => {
       const conv = conversacion(c), canal = canalDe(c);
       return `<article class="msj" aria-label="${esc(nombre(c))}">${abrirHtml(c)}
-        ${c.asunto ? `<p class="asunto"><b>Asunto:</b> ${esc(c.asunto)}</p>` : ""}<p class="texto">${esc(c.mensaje)}</p>
+        ${c.asunto ? `<p class="asunto"><b>Asunto:</b> ${esc(c.asunto)}</p>` : ""}<p class="texto">${esc(c.mensaje)}</p>${R.falta(c.mensaje) ? `<p class="falta">Falta un dato entre [corchetes]: completalo en la ficha antes de mandarlo.</p>` : ""}
         <div class="tres">
-          <button type="button" class="copiar" data-acc="copiar" data-id="${c.id}">Copiar mensaje</button>
+          ${R.falta(c.mensaje) ? `<button type="button" class="copiar" data-acc="abrir" data-id="${c.id}">Completar mensaje</button>` : `<button type="button" class="copiar" data-acc="copiar" data-id="${c.id}">Copiar mensaje</button>`}
           ${conv ? `<a href="${esc(conv[1])}" target="_blank" rel="noopener" data-acc="conversacion" data-id="${c.id}">${conv[0] === "Mail" ? "Buscar el hilo en Gmail" : `Abrir conversación<span class="sr"> en ${conv[0]}</span>`}</a>`
                  : `<a role="link" aria-disabled="true" data-acc="conversacion" data-id="${c.id}" title="Falta el usuario o el contacto del canal">Sin enlace${canal ? " de " + CANAL_TXT[canal] : ""}</a>`}
-          <button type="button" class="enviado" data-acc="enviado" data-id="${c.id}">Enviado</button>
+          <button type="button" class="enviado" data-acc="enviado" data-id="${c.id}"${R.falta(c.mensaje) ? ' aria-disabled="true" disabled' : ""}>Enviado</button>
         </div>
         <div class="secund"><button type="button" data-acc="respondio" data-id="${c.id}">Respondió</button><button type="button" data-acc="abrir" data-id="${c.id}">Ficha</button></div></article>`;
     }).join("")}</section>`;
@@ -402,12 +421,16 @@ label input,label select,label textarea{background:var(--night);border:1px solid
     setTimeout(() => { if (document.contains(b)) { b.textContent = "Copiar mensaje"; b.classList.remove("ok"); } }, 2500);
   }
   async function enviado(c, b) {
-    const antes = { mensaje: c.mensaje || "", asunto: c.asunto || "", etapa: c.etapa, proximo_paso: c.proximo_paso || "", proximo_fecha: c.proximo_fecha || "" };
+    if (R.falta(c.mensaje)) return abrir(c, b);
+    const antes = { mensaje: c.mensaje || "", asunto: c.asunto || "", etapa: c.etapa, proximo_paso: c.proximo_paso || "", proximo_fecha: c.proximo_fecha || "",
+      paso: c.paso || "", entregada: c.entregada || "", motivo_perdida: c.motivo_perdida || "" };
+    // Con recorrido activo, "Enviado" arma solo el paso siguiente (assets/recorrido.js). Sin recorrido: esperar respuesta 3 días.
+    const p = R.paso(c), pasoSig = p ? R.siguiente(c) : null;
+    const cambios = pasoSig || { mensaje: "", asunto: "", etapa: c.etapa === "Nuevo" ? "Contactado" : c.etapa, proximo_paso: "Esperar respuesta", proximo_fecha: sumar(3) };
     b.disabled = true;
     try {
-      await guardarCambios(c.id, { nota: "Mensaje enviado" + (antes.asunto ? " (asunto: " + antes.asunto + ")" : "") + ":\n" + antes.mensaje, mensaje: "", asunto: "",
-        etapa: c.etapa === "Nuevo" ? "Contactado" : c.etapa, proximo_paso: "Esperar respuesta", proximo_fecha: sumar(3) }, "", true);
-      avisar("Enviado · " + nombre(c), "ok", async () => {
+      await guardarCambios(c.id, { ...cambios, nota: "Mensaje enviado" + (p ? " (paso " + p.n + " · " + p.nombre + ")" : "") + (antes.asunto ? " (asunto: " + antes.asunto + ")" : "") + ":\n" + antes.mensaje }, "", true);
+      avisar("Enviado · " + nombre(c) + (pasoSig ? " → " + (cambios.proximo_paso || "fin del recorrido") : ""), "ok", async () => {
         try { await guardarCambios(c.id, { ...antes, nota: "Deshecho: el mensaje no se había enviado" }, "Deshecho"); }
         catch (e) { avisar("No se pudo deshacer. Abrí la ficha y corregilo.", "err"); }
       });
@@ -441,7 +464,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
     const { tipo, c } = rapidaCtx; let cambios = {}, texto = "Guardado";
     if (tipo === "hecho") { const n = $("#r-nota").value.trim(); cambios = { nota: "Hecho" + (n ? ": " + n : ""), proximo_paso: $("#r-paso").value.trim(), proximo_fecha: $("#r-fecha").value }; texto = "Registrado"; }
     if (tipo === "mover") { cambios = { etapa: $("#r-etapa").value, nota: $("#r-nota").value.trim() }; texto = "Movido a " + cambios.etapa; }
-    if (tipo === "respondio") { const r = $("#r-resp").value.trim(); if (!r) return $("#r-resp").focus(); cambios = { nota: "Respondió:\n" + r, proximo_paso: "Respondió: preparar contestación", proximo_fecha: hoy() }; texto = "Respuesta guardada"; }
+    if (tipo === "respondio") { const r = $("#r-resp").value.trim(); if (!r) return $("#r-resp").focus(); cambios = { nota: "Respondió:\n" + r + (R.paso(c) ? "\n(Se cortó el recorrido automático en el paso " + c.paso + ")" : ""), proximo_paso: "Respondió: preparar contestación", proximo_fecha: hoy(), paso: "" }; texto = "Respuesta guardada"; }
     if (tipo === "perdido") { const m = $("#r-motivo").value.trim(); if (!m) return $("#r-motivo").focus(); cambios = { etapa: "Perdido", motivo_perdida: m, proximo_fecha: "", nota: "Perdido: " + m }; texto = "Marcado como perdido"; }
     $("#rapida-ok").disabled = true;
     try { await guardarCambios(c.id, cambios, texto); $("#rapida").close(); }
@@ -451,14 +474,15 @@ label input,label select,label textarea{background:var(--night);border:1px solid
   $("#rapida").addEventListener("close", () => { if (rapidaCtx && rapidaCtx.origen && document.contains(rapidaCtx.origen)) rapidaCtx.origen.focus(); });
 
   // ---------- ficha ----------
-  const CAMPOS = ["nombre", "marca", "canal", "origen", "instagram", "linkedin", "web", "whatsapp", "email", "vende", "inversion", "etapa", "proximo_paso", "proximo_fecha", "valor", "motivo_perdida", "notas", "mensaje", "asunto"];
+  const CAMPOS = ["nombre", "marca", "canal", "origen", "instagram", "linkedin", "web", "whatsapp", "email", "vende", "inversion", "etapa", "proximo_paso", "proximo_fecha", "valor", "motivo_perdida", "notas", "mensaje", "asunto", "calificado", "radiografia_url", "fuga_primero"];
   $("#f-etapa").innerHTML = ETAPAS.map((e) => `<option>${e}</option>`).join("");
   let fichaOrigen = null;
   function abrir(c, origen) {
     actual = c; fichaOrigen = origen || null; sucio = false;
     $("#ficha-tit").textContent = c ? nombre(c) : "Nuevo contacto";
-    CAMPOS.forEach((k) => { $("#f-" + k).value = c ? (k === "canal" ? canalDe(c) : k === "linkedin" ? linkedinDe(c) : c[k] || "") : (k === "etapa" ? "Nuevo" : k === "origen" ? "otro" : ""); });
+    CAMPOS.forEach((k) => { $("#f-" + k).value = c ? (k === "canal" ? canalDe(c) : k === "linkedin" ? linkedinDe(c) : k === "calificado" ? calificadoDe(c) : c[k] || "") : (k === "etapa" ? "Nuevo" : k === "origen" ? "otro" : ""); });
     $("#f-nota").value = "";
+    const tp = c && R ? R.textoPaso(c) : ""; $("#ficha-paso").hidden = !tp; $("#ficha-paso").textContent = tp;
     $("#ficha-enlaces").innerHTML = c ? linksHtml(c).replace(/<a /g, '<a class="btn l" ') : "";
     $("#f-hist").innerHTML = c && c.historial ? c.historial.slice().reverse().map((h) => `<p><time>${esc(String(h.fecha).slice(0, 16).replace("T", " "))}</time> ${esc(h.texto)}</p>`).join("") : "";
     $("#f-eliminar").hidden = !c;

@@ -1,6 +1,7 @@
 // Medición de la radiografía por lead: la página avisa cuando se abre y cuando tocan "Agendar".
 // Se anota en el historial del contacto del CRM (una vez por día y por tipo). Las visitas con la cookie interna no cuentan.
 const { todos, guardar, leerCuerpo, txt, ahora } = require("./_crm");
+const RECORRIDO = require("../assets/recorrido.js");
 
 const TEXTO = { abrio: "Abrió la radiografía", agendar: "Tocó agendar en la radiografía" };
 const norm = (t) => String(t || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]/g, "");
@@ -25,6 +26,7 @@ module.exports = async (req, res) => {
       const cand = lista.filter((x) => !x.radiografia_url && marca.length >= 4 && (norm(x.marca).includes(marca) || norm(x.web).includes(marca) || norm(x.instagram).includes(marca)));
       if (cand.length !== 1) return res.status(200).json({ ok: true, vinculado: false });
       c = cand[0]; c.radiografia_url = url;
+      if (String(c.paso) === "2" && (!c.mensaje || RECORRIDO.falta(c.mensaje))) Object.assign(c, RECORRIDO.mensajeEntrega(c));
     }
     c.historial = Array.isArray(c.historial) ? c.historial : [];
     const hoy = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
