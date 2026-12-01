@@ -82,6 +82,8 @@ fila 30/11 en "Publicada"; IndexNow y Bing avisados).
 
 **27/11, arreglo (OK de Damián, detectado por la sesión 3):** en /radiografia, "Siguiente" mandaba cta_click y disparaba un Contact falso en Meta y el evento clave de GA4; ahora manda su propio evento radiografia_paso2 (sin etiqueta en GTM).
 
+**1/12, guía semanal publicada (OK de Damián):** /guias/aguinaldo-diciembre-2026-vender-tienda-online (fecha 14/12, planificador de la semana del cobro del 18/12), nueva página de tema /guias/tema/ventas. Enviadas a IndexNow y Bing. Calendario fila 14/12 = Publicada con link; se corrigió la fila 21/12, que había quedado por error en «Borrador para aprobar», a «Pendiente».
+
 **1/12, guía corta publicada (OK de Damián):** /guias/por-que-mi-tienda-online-no-vende, con interactivo «¿En qué paso se corta tu venta?» y enlace a /radiografia. Enviada a IndexNow y Bing. En «Preguntas de Google» la fila 110 quedó Usada con el link.
 
 **30/11, correcciones del recorrido (pedido del CEO con OK de Damián):** recorrido A paso 6: «Enviado» deja Ideas enviadas, sin mensaje, «Esperar respuesta al cierre» a 5 días y campo `espera` = "cierre"; botón «Cerrar sin respuesta» (o «Enviado»/avanzar) pasa a Perdido, motivo «sin respuesta», «Volver a escribir» a 90 días; Respondió corta también la espera. Feriados móviles 2026 (oficiales: 16 y 17/2, 3/4, 15/6, 17/8, 12/10, 23/11) y 2027 (8 y 9/2, 26/3, 21/6, 16/8, 11/10, calculados por ley: revisar con el decreto 2027). Los 8 contactos PRUEBA siguen: borrarlos necesita la clave del CRM (los borra Damián desde la ficha).
