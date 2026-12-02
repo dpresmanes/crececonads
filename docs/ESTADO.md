@@ -82,6 +82,8 @@ fila 30/11 en "Publicada"; IndexNow y Bing avisados).
 
 **27/11, arreglo (OK de Damián, detectado por la sesión 3):** en /radiografia, "Siguiente" mandaba cta_click y disparaba un Contact falso en Meta y el evento clave de GA4; ahora manda su propio evento radiografia_paso2 (sin etiqueta en GTM).
 
+**2/12, aviso de leads arreglado (OK de Damián):** el mail de cada lead iba a GMAIL_USUARIO (la misma cuenta que envía, sin AVISO_A cargada), por eso no llegaban avisos (Mailen Arias 1/12, Shikka). Ahora va a AVISO_A o, si falta, a damianpresmanes@gmail.com; asunto «🟢 Lead calificado · nombre · web» o «Lead nuevo (no califica) · …»; fila «Califica» en el cuerpo; el resultado («Aviso por mail: enviado a …» o el error) queda en el historial del contacto. Falta confirmarlo con el próximo lead real.
+
 **1/12, guía semanal publicada (OK de Damián):** /guias/aguinaldo-diciembre-2026-vender-tienda-online (fecha 14/12, planificador de la semana del cobro del 18/12), nueva página de tema /guias/tema/ventas. Enviadas a IndexNow y Bing. Calendario fila 14/12 = Publicada con link; se corrigió la fila 21/12, que había quedado por error en «Borrador para aprobar», a «Pendiente».
 
 **1/12, guía corta publicada (OK de Damián):** /guias/por-que-mi-tienda-online-no-vende, con interactivo «¿En qué paso se corta tu venta?» y enlace a /radiografia. Enviada a IndexNow y Bing. En «Preguntas de Google» la fila 110 quedó Usada con el link.
