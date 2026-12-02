@@ -1,5 +1,5 @@
 // Formulario público de la oferta (página /oferta): crea el contacto en el CRM con origen "pauta" (o "web" sin UTM de anuncio).
-const { crear, leerCuerpo, txt } = require("./_crm");
+const { crear, leer, guardar, leerCuerpo, txt, ahora } = require("./_crm");
 const avisos = require("./_avisos");
 const RECORRIDO = require("../assets/recorrido.js");
 
@@ -20,10 +20,11 @@ module.exports = async (req, res) => {
   // Recorrido A (califica) o B (no califica): próximo paso "Enviar confirmación" hoy y el mensaje ya escrito.
   const canal = whatsapp.replace(/\D/g, "").length >= 8 ? "whatsapp" : "mail";
   const proximo = { canal, ...RECORRIDO.inicio({ nombre: txt(b.nombre), marca: txt(b.marca), web: txt(b.web) }, calificado) };
+  let contacto;
   try {
     // Solo los campos del formulario (el formulario es público: nada de link, paso ni mensaje desde afuera).
     const form = { nombre: b.nombre, web: b.web, instagram: b.instagram, vende: b.vende, inversion: b.inversion };
-    await crear({ ...form, email, whatsapp, utm, notas, ...proximo }, deAnuncio ? "pauta" : "web", "Pidió la radiografía desde la web" + (utm.campaign ? " (campaña " + txt(utm.campaign, 80) + ")" : "") + (calificado ? " · CALIFICADO" : ""));
+    contacto = await crear({ ...form, email, whatsapp, utm, notas, ...proximo }, deAnuncio ? "pauta" : "web", "Pidió la radiografía desde la web" + (utm.campaign ? " (campaña " + txt(utm.campaign, 80) + ")" : "") + (calificado ? " · CALIFICADO" : ""));
   } catch (e) {
     console.error("CRM: no se pudo guardar el lead", e && e.message);
     return res.status(502).json({ ok: false });
@@ -34,5 +35,15 @@ module.exports = async (req, res) => {
   const [m, c] = await Promise.allSettled([tope(avisos.mail(lead, calificado)), tope(avisos.capi(lead, calificado, req))]);
   if (m.status === "rejected") console.error("Aviso por mail:", m.reason && m.reason.message);
   if (c.status === "rejected") console.error("CAPI:", c.reason && c.reason.message);
+  // El resultado del aviso queda en el historial del contacto, para ver en el CRM si salió (los registros de Vercel duran 1 hora).
+  const resultado = m.status === "fulfilled"
+    ? (m.value === "tiempo" ? "no se confirmó en 7 segundos" : m.value === "sin_configurar" ? "no se mandó: faltan GMAIL_USUARIO o GMAIL_APP_PASSWORD" : m.value)
+    : "falló: " + txt(m.reason && m.reason.message, 200);
+  try {
+    const c2 = (await leer(contacto.id)) || contacto;
+    c2.historial = Array.isArray(c2.historial) ? c2.historial : [];
+    c2.historial.push({ fecha: ahora(), texto: "Aviso por mail: " + resultado });
+    await guardar(c2);
+  } catch (e) { console.error("CRM: no se pudo anotar el aviso", e && e.message); }
   return res.status(200).json({ ok: true, calificado });
 };

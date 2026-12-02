@@ -1,6 +1,7 @@
 // Avisos de un lead nuevo: mail inmediato a Damián (Gmail con contraseña de aplicación) y evento a Meta por la
 // API de Conversiones (servidor), con el mismo event_id que el píxel para que Meta no lo cuente dos veces.
-// Variables en Vercel (las carga Damián): GMAIL_USUARIO, GMAIL_APP_PASSWORD, opcional AVISO_A;
+// Variables en Vercel (las carga Damián): GMAIL_USUARIO, GMAIL_APP_PASSWORD (la cuenta que envía), opcional AVISO_A
+// (a quién le llega; si falta, a damianpresmanes@gmail.com, el mail público de la página de privacidad);
 // META_PIXEL_ID y META_CAPI_TOKEN. Si faltan, ese aviso se saltea sin romper el formulario.
 const crypto = require("crypto");
 
@@ -23,7 +24,7 @@ async function mail(lead, calificado) {
   const nodemailer = require("nodemailer");
   const t = nodemailer.createTransport({ service: "gmail", auth: { user: usuario, pass: String(clave).replace(/\s/g, "") } });
   const wa = telefonoAR(lead.whatsapp);
-  const filas = [["Nombre", lead.nombre], ["Tienda", lead.web], ["Instagram", lead.instagram], ["Invierte en Meta", lead.inversion],
+  const filas = [["Califica", calificado ? "Sí (invierte $ 2.000.000 o más)" : "No"], ["Nombre", lead.nombre], ["Tienda", lead.web], ["Instagram", lead.instagram], ["Invierte en Meta", lead.inversion],
     ["Vende", lead.vende], ["WhatsApp", lead.whatsapp], ["Mail", lead.email], ["Comentario", lead.mensaje],
     ["Campaña", lead.utm && (lead.utm.campaign || lead.utm.source)]].filter(([, v]) => v);
   const html = `<div style="font-family:Arial,sans-serif;max-width:560px">
@@ -32,9 +33,11 @@ async function mail(lead, calificado) {
     <table style="border-collapse:collapse">${filas.map(([k, v]) => `<tr><td style="padding:4px 10px 4px 0;color:#777">${k}</td><td style="padding:4px 0"><b>${esc(v)}</b></td></tr>`).join("")}</table>
     <p style="margin:16px 0">${wa ? `<a href="https://wa.me/${wa}?text=${encodeURIComponent("Hola " + String(lead.nombre).split(" ")[0] + ", soy Damián de CreceConAds. Recibí tu pedido de radiografía para " + lead.web + ". En 48 h hábiles te mando las 3 fugas por acá. ¿Hay algo en particular que te preocupe de tus anuncios?")}" style="background:#25D366;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:bold">Responder por WhatsApp</a>` : ""}
       &nbsp;<a href="https://crececonads.site/crm" style="color:#2F5BFF">Abrir el CRM</a></p></div>`;
-  await t.sendMail({ from: `CreceConAds <${usuario}>`, to: process.env.AVISO_A || usuario,
-    subject: `${calificado ? "🟢 Lead calificado" : "Lead nuevo"} · ${lead.web || lead.nombre}`, html });
-  return "ok";
+  // Antes iba a la misma cuenta que envía (GMAIL_USUARIO): Gmail lo guarda en Enviados y no avisa. Ahora va a Damián.
+  const para = process.env.AVISO_A || "damianpresmanes@gmail.com";
+  await t.sendMail({ from: `CreceConAds <${usuario}>`, to: para,
+    subject: `${calificado ? "🟢 Lead calificado" : "Lead nuevo (no califica)"} · ${lead.nombre} · ${lead.web || "sin web"}`, html });
+  return "enviado a " + para;
 }
 
 async function capi(lead, calificado, req) {
