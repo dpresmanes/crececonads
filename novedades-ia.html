@@ -20,7 +20,7 @@
 <meta property="og:url" content="https://crececonads.site/novedades-ia">
 <meta property="og:title" content="Novedades de IA para pymes: automatizaciones, agentes e IA generativa">
 <meta property="og:description" content="Lo nuevo en automatizaciones, agentes que responden solos e IA generativa (OpenAI, Google, Meta, Anthropic, n8n y más), confirmado en fuentes oficiales, con qué hacer en tu negocio. Se actualiza cada semana.">
-<meta property="og:image" content="https://crececonads.site/img/novedades/novedades-ia-n-2026-12-02-0.jpg">
+<meta property="og:image" content="https://crececonads.site/img/novedades/novedades-ia-n-2026-12-02-2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -47,6 +47,42 @@
     "@id": "https://crececonads.site/#org"
    },
    "hasPart": [
+    {
+     "@type": "NewsArticle",
+     "@id": "https://crececonads.site/novedades-ia#n-2026-12-02-2",
+     "headline": "ChatGPT Plus ya incluye un dot: un asistente que sigue trabajando aunque cierres el chat",
+     "datePublished": "2026-12-02",
+     "description": "OpenAI anunció que los dots llegan al plan ChatGPT Plus en todo el mundo. Hasta ahora había que tener un plan más caro o de empresa; según el anuncio, ya están en Plus, Pro, Business Standard y Business Premium, y vienen activados por defecto en Enterprise. Un dot es un asistente proactivo dentro de ChatGPT que sigue trabajando entre una conversación y otra: le dejás una responsabilidad y se ocupa sin que se lo pidas cada vez. OpenAI da ejemplos como llevar tu planilla de ventas, avisarte de un aumento en una factura, marcar un choque de horarios o tener al día los seguimientos que le prometiste a cada cliente. Para eso se le conectan el mail y el calendario (de Google, Microsoft o iCloud), Google Drive y otras apps. Con esta ampliación suma una vista de actividad para ver qué está haciendo, qué terminó y qué está vigilando, y puede entrar a sitios web con una contraseña guardada (en el gestor de contraseñas de ChatGPT o en 1Password) solo si vos lo aprobás; la contraseña no se le muestra al modelo. Las notas de ChatGPT aclaran que es para mayores de 18 años \"en las regiones compatibles\" y la ayuda dice que en Plus se va habilitando de a poco, así que puede tardar en aparecerte. El dot viene incluido en Plus con un límite diario de trabajo que OpenAI subió de forma temporal y que puede bajar; si llegás al límite, podés seguir chateando con el dot, pero no arranca tareas nuevas hasta que se renueve. Las tareas que el dot abre en ChatGPT Work o Codex cuentan para los límites de esas herramientas. En Business, cada persona con asiento Standard puede crear un dot personal. Lo que no llega a Argentina: pagar con ChatGPT Wallet (solo Estados Unidos) y escribirle al dot por mensaje de texto (beta para pocos usuarios Pro de Estados Unidos, Canadá y México).",
+     "author": {
+      "@id": "https://crececonads.site/damian-presmanes#persona"
+     },
+     "publisher": {
+      "@id": "https://crececonads.site/#org"
+     },
+     "image": "https://crececonads.site/img/novedades/novedades-ia-n-2026-12-02-2.jpg",
+     "citation": [
+      "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "https://help.openai.com/en/articles/20001530"
+     ]
+    },
+    {
+     "@type": "NewsArticle",
+     "@id": "https://crececonads.site/novedades-ia#n-2026-12-02-1",
+     "headline": "n8n 3 ya es la versión estable: si lo alojás vos, fijá la versión antes de que se actualice solo",
+     "datePublished": "2026-12-02",
+     "description": "n8n confirmó que la versión 3 dejó de ser beta: la 3.4.1 es la primera versión estable y, desde el 1 de diciembre, la 3 es la versión por defecto en n8n Cloud, Docker Hub y GitHub. La versión 2 pasa a mantenimiento: recibe arreglos de seguridad y de errores críticos hasta por lo menos el 1 de diciembre de 2027, y las funciones nuevas salen solo en la 3. El soporte de la versión 1 termina el 31 de enero de 2027, un mes más tarde de lo que se había avisado. Qué pasa según dónde corre tu n8n: en n8n Cloud no cambia nada solo, porque Cloud no te pasa de una versión mayor a otra de forma automática y elegís vos cuándo. En una instalación propia, ojo: las etiquetas \"latest\" y \"stable\" de Docker ahora apuntan a la versión 3, así que si actualizás de forma automática podés pasar a la 3 sin haberlo decidido. El pase es de ida: no se puede volver a la 2 salvo restaurando una copia de seguridad. La versión 3 saca nodos viejos (Function, Function Item, Item Lists, Cron, Interval, el nodo viejo de OpenAI y las versiones viejas del nodo AI Agent, entre otros), pide una clave de firma (\"signing secret\") en las credenciales de Slack y, en instalaciones propias, solo corre con Docker (instalar con npm ya no tiene soporte). n8n avisa que algunos flujos publicados no se activan después de actualizar (los que usan un nodo eliminado y los de Slack Trigger sin clave de firma) y que sus disparadores dejan de funcionar hasta que se arreglan. El \"Migration Report\" (en Settings > Migration Report, desde la versión 2.39) lista qué hay que cambiar en cada flujo; las versiones viejas del nodo AI Agent no tienen migración automática y hay que revisarlas a mano. Aplica a Cloud, Community, Business y Enterprise.",
+     "author": {
+      "@id": "https://crececonads.site/damian-presmanes#persona"
+     },
+     "publisher": {
+      "@id": "https://crececonads.site/#org"
+     },
+     "image": "https://crececonads.site/img/novedades/novedades-ia-n-2026-12-02-1.jpg",
+     "citation": [
+      "https://blog.n8n.io/n8n-v3-is-here/"
+     ]
+    },
     {
      "@type": "NewsArticle",
      "@id": "https://crececonads.site/novedades-ia#n-2026-12-02-0",
@@ -541,14 +577,14 @@
 <span class="chip-recurso">IA para pymes · Novedades · Actualizado el 2 de diciembre de 2026</span>
 <script>
 (() => { // anclas viejas (#n-AAAA-MM-DD-i) de posts de redes: van a la página propia de la novedad
-  const m = {"n-2026-12-02-0": "microsoft-365-copilot-los-prompts-programados-de-antes-dejan-de", "n-2026-12-01-1": "n8n-cuando-una-automatizacion-falla-el-asistente-investiga-y-te-deja", "n-2026-12-01-0": "zapier-ahora-tu-asistente-de-ia-arma-las-automatizaciones-y-zapier", "n-2026-11-30-1": "make-cambia-cuantos-creditos-gasta-su-ia-desde-el-10-de-diciembre", "n-2026-11-30-0": "claude-estrena-proyectos-nuevos-en-team-y-enterprise-le-das-el", "n-2026-11-27-1": "make-suma-un-plugin-para-claude-armas-y-manejas-tus-automatizaciones", "n-2026-11-27-0": "make-los-escenarios-que-usan-un-reusable-prompt-de-openai-dejan-de", "n-2026-11-24-1": "claude-ya-manda-archivos-a-tus-apps-conectadas-y-los-trae-de-ellas", "n-2026-11-24-0": "claude-convierte-lo-que-te-arma-en-una-app-para-tu-computadora-beta", "n-2026-11-23-0": "power-automate-saca-el-copilot-del-disenador-de-flujos-y-describe-it", "n-2026-11-20-2": "chatgpt-space-llega-al-plan-plus-paginas-y-presentaciones-que-se", "n-2026-11-20-1": "claude-ya-puede-usar-las-apps-de-tu-computadora-en-los-planes-team-y", "n-2026-11-20-0": "google-vids-guarda-tus-fotos-videos-y-audios-para-reusarlos-al", "n-2026-11-18-0": "gemini-notebook-arma-sitios-interactivos-con-tus-notas-y-archivos", "n-2026-11-16-1": "automatizaciones-en-google-sheets-y-gmail-pidiendoselas-a-gemini-en", "n-2026-11-16-0": "las-skills-de-gemini-ahora-se-comparten-con-tu-equipo-y-pueden-usar", "n-2026-11-12-0": "claude-se-suma-a-tus-reuniones-de-google-meet-toma-notas-y-arma", "n-2026-11-11-0": "google-sheets-las-mini-apps-que-arma-gemini-con-tu-planilla-ahora-se", "n-2026-11-10-1": "chatgpt-abre-perfiles-para-negocios-como-aparece-tu-marca-cuando", "n-2026-11-10-0": "gemini-en-gmail-llega-a-todas-las-cuentas-de-google-workspace", "n-2026-11-09-1": "seguimientos-automaticos-sin-codigo-workspace-studio-suma-el-paso", "n-2026-11-09-0": "skills-en-google-workspace-que-gemini-escriba-con-las-reglas-de-tu", "n-2026-11-04-0": "images-2-6-de-openai-imagenes-mas-rapidas-gif-y-edicion-mas-precisa", "n-2026-10-29-0": "la-app-de-gemini-crea-y-edita-documentos-pdf-y-planillas-dentro-del", "n-2026-10-27-0": "n8n-3-0-si-tus-automatizaciones-corren-en-n8n-revisa-antes-de", "n-2026-10-20-0": "gemini-suma-herramientas-para-pequenos-negocios-marca-finanzas-y-apps"};
+  const m = {"n-2026-12-02-2": "chatgpt-plus-ya-incluye-un-dot-un-asistente-que-sigue-trabajando", "n-2026-12-02-1": "n8n-3-ya-es-la-version-estable-si-lo-alojas-vos-fija-la-version-antes", "n-2026-12-02-0": "microsoft-365-copilot-los-prompts-programados-de-antes-dejan-de", "n-2026-12-01-1": "n8n-cuando-una-automatizacion-falla-el-asistente-investiga-y-te-deja", "n-2026-12-01-0": "zapier-ahora-tu-asistente-de-ia-arma-las-automatizaciones-y-zapier", "n-2026-11-30-1": "make-cambia-cuantos-creditos-gasta-su-ia-desde-el-10-de-diciembre", "n-2026-11-30-0": "claude-estrena-proyectos-nuevos-en-team-y-enterprise-le-das-el", "n-2026-11-27-1": "make-suma-un-plugin-para-claude-armas-y-manejas-tus-automatizaciones", "n-2026-11-27-0": "make-los-escenarios-que-usan-un-reusable-prompt-de-openai-dejan-de", "n-2026-11-24-1": "claude-ya-manda-archivos-a-tus-apps-conectadas-y-los-trae-de-ellas", "n-2026-11-24-0": "claude-convierte-lo-que-te-arma-en-una-app-para-tu-computadora-beta", "n-2026-11-23-0": "power-automate-saca-el-copilot-del-disenador-de-flujos-y-describe-it", "n-2026-11-20-2": "chatgpt-space-llega-al-plan-plus-paginas-y-presentaciones-que-se", "n-2026-11-20-1": "claude-ya-puede-usar-las-apps-de-tu-computadora-en-los-planes-team-y", "n-2026-11-20-0": "google-vids-guarda-tus-fotos-videos-y-audios-para-reusarlos-al", "n-2026-11-18-0": "gemini-notebook-arma-sitios-interactivos-con-tus-notas-y-archivos", "n-2026-11-16-1": "automatizaciones-en-google-sheets-y-gmail-pidiendoselas-a-gemini-en", "n-2026-11-16-0": "las-skills-de-gemini-ahora-se-comparten-con-tu-equipo-y-pueden-usar", "n-2026-11-12-0": "claude-se-suma-a-tus-reuniones-de-google-meet-toma-notas-y-arma", "n-2026-11-11-0": "google-sheets-las-mini-apps-que-arma-gemini-con-tu-planilla-ahora-se", "n-2026-11-10-1": "chatgpt-abre-perfiles-para-negocios-como-aparece-tu-marca-cuando", "n-2026-11-10-0": "gemini-en-gmail-llega-a-todas-las-cuentas-de-google-workspace", "n-2026-11-09-1": "seguimientos-automaticos-sin-codigo-workspace-studio-suma-el-paso", "n-2026-11-09-0": "skills-en-google-workspace-que-gemini-escriba-con-las-reglas-de-tu", "n-2026-11-04-0": "images-2-6-de-openai-imagenes-mas-rapidas-gif-y-edicion-mas-precisa", "n-2026-10-29-0": "la-app-de-gemini-crea-y-edita-documentos-pdf-y-planillas-dentro-del", "n-2026-10-27-0": "n8n-3-0-si-tus-automatizaciones-corren-en-n8n-revisa-antes-de", "n-2026-10-20-0": "gemini-suma-herramientas-para-pequenos-negocios-marca-finanzas-y-apps"};
   const id = decodeURIComponent(location.hash.slice(1));
   if (m[id]) location.replace("/novedades-ia/" + m[id] + location.search);
 })();
 </script>
 <h1>Novedades de <span class="g">IA para pymes</span></h1>
 <p class="lead">Lo nuevo en automatizaciones, agentes que responden solos e IA generativa, confirmado en las fuentes oficiales de cada empresa (OpenAI, Google, Meta, Anthropic, Microsoft, n8n, Zapier y Make), con qué cambia para tu negocio en Argentina. Lo que solo dice la prensa o no llega al país, no entra.</p>
-<div class="viz-tabs nov-filtro" role="tablist" aria-label="Filtrar por herramienta"><button type="button" role="tab" aria-selected="true" data-f="">Todas <small>26</small></button><button type="button" role="tab" aria-selected="false" data-f="Google Gemini">Google Gemini <small>10</small></button><button type="button" role="tab" aria-selected="false" data-f="Claude">Claude <small>6</small></button><button type="button" role="tab" aria-selected="false" data-f="ChatGPT">ChatGPT <small>4</small></button><button type="button" role="tab" aria-selected="false" data-f="Microsoft Copilot">Microsoft Copilot <small>2</small></button><button type="button" role="tab" aria-selected="false" data-f="n8n">n8n <small>2</small></button><button type="button" role="tab" aria-selected="false" data-f="Make">Make <small>1</small></button><button type="button" role="tab" aria-selected="false" data-f="Zapier">Zapier <small>1</small></button></div><script>
+<div class="viz-tabs nov-filtro" role="tablist" aria-label="Filtrar por herramienta"><button type="button" role="tab" aria-selected="true" data-f="">Todas <small>28</small></button><button type="button" role="tab" aria-selected="false" data-f="Google Gemini">Google Gemini <small>10</small></button><button type="button" role="tab" aria-selected="false" data-f="Claude">Claude <small>6</small></button><button type="button" role="tab" aria-selected="false" data-f="ChatGPT">ChatGPT <small>5</small></button><button type="button" role="tab" aria-selected="false" data-f="n8n">n8n <small>3</small></button><button type="button" role="tab" aria-selected="false" data-f="Microsoft Copilot">Microsoft Copilot <small>2</small></button><button type="button" role="tab" aria-selected="false" data-f="Make">Make <small>1</small></button><button type="button" role="tab" aria-selected="false" data-f="Zapier">Zapier <small>1</small></button></div><script>
 (() => {
   const bs = document.querySelectorAll(".nov-filtro button");
   bs.forEach(b => b.addEventListener("click", () => {
@@ -567,7 +603,19 @@
   });
 })();
 </script>
-<article class="nov nov-item" id="n-2026-12-02-0" data-h="Microsoft Copilot">
+<article class="nov nov-item" id="n-2026-12-02-2" data-h="ChatGPT">
+  <div class="nov-banda"><b>ChatGPT</b></div>
+  <p class="nov-meta"><time datetime="2026-12-02">2 de diciembre de 2026</time></p>
+  <h2><a href="/novedades-ia/chatgpt-plus-ya-incluye-un-dot-un-asistente-que-sigue-trabajando">ChatGPT Plus ya incluye un dot: un asistente que sigue trabajando aunque cierres el chat</a></h2>
+  <p>OpenAI anunció que los dots llegan al plan ChatGPT Plus en todo el mundo. Hasta ahora había que tener un plan más caro o de empresa; según el anuncio, ya están en Plus, Pro, Business Standard y Business Premium, y vienen…</p>
+  <p class="nov-acciones"><a class="nov-leer" href="/novedades-ia/chatgpt-plus-ya-incluye-un-dot-un-asistente-que-sigue-trabajando">Leer la novedad →</a> <button type="button" class="nov-compartir" data-cta="compartir_novedad" data-u="/novedades-ia/chatgpt-plus-ya-incluye-un-dot-un-asistente-que-sigue-trabajando" data-t="ChatGPT Plus ya incluye un dot: un asistente que sigue trabajando aunque cierres el chat">Compartir</button></p>
+</article><article class="nov nov-item" id="n-2026-12-02-1" data-h="n8n">
+  <div class="nov-banda"><b>n8n</b></div>
+  <p class="nov-meta"><time datetime="2026-12-02">2 de diciembre de 2026</time></p>
+  <h2><a href="/novedades-ia/n8n-3-ya-es-la-version-estable-si-lo-alojas-vos-fija-la-version-antes">n8n 3 ya es la versión estable: si lo alojás vos, fijá la versión antes de que se actualice solo</a></h2>
+  <p>n8n confirmó que la versión 3 dejó de ser beta: la 3.4.1 es la primera versión estable y, desde el 1 de diciembre, la 3 es la versión por defecto en n8n Cloud, Docker Hub y GitHub. La versión 2 pasa a mantenimiento: recibe…</p>
+  <p class="nov-acciones"><a class="nov-leer" href="/novedades-ia/n8n-3-ya-es-la-version-estable-si-lo-alojas-vos-fija-la-version-antes">Leer la novedad →</a> <button type="button" class="nov-compartir" data-cta="compartir_novedad" data-u="/novedades-ia/n8n-3-ya-es-la-version-estable-si-lo-alojas-vos-fija-la-version-antes" data-t="n8n 3 ya es la versión estable: si lo alojás vos, fijá la versión antes de que se actualice solo">Compartir</button></p>
+</article><article class="nov nov-item" id="n-2026-12-02-0" data-h="Microsoft Copilot">
   <div class="nov-banda"><b>Microsoft Copilot</b></div>
   <p class="nov-meta"><time datetime="2026-12-02">2 de diciembre de 2026</time></p>
   <h2><a href="/novedades-ia/microsoft-365-copilot-los-prompts-programados-de-antes-dejan-de">Microsoft 365 Copilot: los prompts programados de antes dejan de correr el 31 de diciembre</a></h2>
