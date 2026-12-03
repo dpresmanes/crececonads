@@ -2,6 +2,23 @@
   "_como_se_usa": "Una entrada por cambio confirmado en una fuente oficial de Meta (✅ en el documento del Vigía). Lo que está 'en observación' no entra. Las más nuevas arriba. Después de editar: python3 tools/build_contenido.py.",
   "novedades": [
     {
+      "fecha": "2026-12-03",
+      "titulo": "Publicaciones con imágenes, videos o voces realistas hechas con IA: sin etiqueta pierden alcance",
+      "que_cambio": "Desde el 2 de diciembre de 2026, Meta deja fuera de las recomendaciones de Facebook e Instagram las publicaciones con imágenes o videos que parecen reales, o con audio que suena real, generados con IA y que no llevan la etiqueta de IA. Vuelven a ser elegibles cuando les agregás la etiqueta. Si pasa seguido, puede quedar sin recomendaciones todo el perfil o la página. Además, ahora también hay que etiquetar las imágenes que parecen fotos reales (antes la obligación era para video y audio). No hace falta etiquetar retoques menores con IA ni contenido claramente estilizado, como dibujos o animaciones. Meta dice que la etiqueta no baja el alcance y que, si se equivoca, podés pedir una revisión. En Facebook, las páginas que muestran habitualmente a una persona generada con IA tienen que usar la etiqueta nueva \"AI-generated Page\"; las marcas que solo usan IA como herramienta de trabajo no. Meta habla de publicaciones comunes, no de anuncios: las reglas de los anuncios no cambiaron.",
+      "que_hacer": "Si publicás fotos de producto, modelos o voces generadas con IA que parecen reales, etiquetalas como hechas con IA al publicarlas, sobre todo las que después usás como anuncio. Si notás que cae el alcance de tus publicaciones, revisá el estado de tu cuenta: ahí Meta indica qué contenido necesita la etiqueta y te deja pedir una revisión.",
+      "fuentes": [
+        [
+          "Meta (blog de Instagram para creadores): cambios en el etiquetado de contenido generado con IA",
+          "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+        ],
+        [
+          "Meta (blog de Facebook para creadores): cambios en el etiquetado de contenido generado con IA",
+          "https://creators.facebook.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+        ]
+      ],
+      "slug": "publicaciones-con-imagenes-videos-o-voces-realistas-hechas-con-ia-sin"
+    },
+    {
       "fecha": "2026-11-30",
       "titulo": "Ya podés ver cómo rinde cada imagen, video y texto dentro de un mismo anuncio",
       "que_cambio": "Cuando un anuncio tiene varias imágenes, varios videos o varios textos, el Administrador de anuncios ahora puede mostrarte los resultados de cada pieza por separado. Entrás a Desglose y, dentro de Creative (creativo), elegís Media (contenido multimedia): ves una fila por cada imagen o video que subiste. Los textos se ven en el desglose Dynamic creative element (elemento del contenido dinámico), y las imágenes o videos que sacaste del anuncio, en el desglose Ad delivery (entrega del anuncio). Meta publica esos nombres en inglés; en tu cuenta pueden aparecer traducidos. No incluye lo que Meta mostró como carrusel o colección, ni las conversiones personalizadas, ni algunos eventos como Contactar, Suscribirse o Programar. Meta aclara que todavía puede no aparecer en todas las cuentas.",
