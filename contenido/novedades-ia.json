@@ -2,6 +2,23 @@
   "_como_se_usa": "Una entrada por novedad de IA para pymes confirmada en una fuente oficial (✅ en ceo/VIGIA-IA.md del repo crececonads-sistema). Temas: automatizaciones, agentes que responden solos e IA generativa. Lo que está 'en observación' no entra. Después de editar: python3 tools/build_contenido.py.",
   "novedades": [
     {
+      "fecha": "2026-12-03",
+      "titulo": "Los GPT personalizados de ChatGPT se retiran el 11 de diciembre: pasalos a un plugin o a un proyecto",
+      "que_cambio": "OpenAI confirmó en su ayuda que los GPT personalizados (los asistentes armados con instrucciones y archivos propios dentro de ChatGPT) tienen fecha de retiro: el 11 de diciembre de 2026. La baja alcanza a todos los planes de ChatGPT. Ese día los GPT y sus páginas dejan de estar disponibles; las conversaciones que ya tuviste con ellos quedan en el historial. Solo algunos espacios de empresa con una prórroga aprobada (y los FedRAMP) tienen hasta el 28 de febrero de 2027. El reemplazo son los plugins: quien creó el GPT entra a \"My GPTs\" y elige \"Migrate to plugin\". Las instrucciones pasan a ser una skill del plugin, los archivos de conocimiento se copian como archivos de referencia y las apps conectadas se suman al plugin. Lo que no pasa: las acciones personalizadas (las conexiones a otros servicios armadas a mano), el modelo elegido, los borradores sin publicar y la forma en que estaba compartido; el plugin arranca privado y hay que volver a compartirlo. Después de migrar, el GPT original queda en solo lectura hasta el retiro. La opción de migrar puede llegar en distintos momentos a cada cuenta y OpenAI avisa que el plugin puede responder distinto, así que hay que probarlo. Si usabas el GPT para trabajo continuo (escribir, investigar, planificar), OpenAI sugiere también armar un proyecto de ChatGPT con las mismas instrucciones y archivos.",
+      "que_hacer": "Hoy mismo hacé la lista de los GPT que usa el negocio (por ejemplo, uno para responder consultas, armar presupuestos o escribir publicaciones) y anotá quién creó cada uno: solo el creador lo puede migrar. Si es tuyo, entrá a \"My GPTs\" y fijate si ya te aparece \"Migrate to plugin\"; antes de migrar, publicá la última versión (no hace falta compartirlo en público), porque los borradores no pasan. Copiá aparte las instrucciones y bajá los archivos de conocimiento por las dudas. Después de migrar, probá el plugin con tres o cuatro pedidos de los que hacés siempre y uno difícil, y compará con lo que respondía el GPT. Si el GPT se conectaba con otro sistema (una planilla, un CRM, tu tienda) con una acción armada a mano, esa conexión no se pasa sola: pedile a quien la armó que vea cómo reemplazarla. Si no te aparece la opción de migrar, armá un proyecto en ChatGPT con las mismas instrucciones y archivos para no quedarte sin nada el 11 de diciembre. Y si usás un GPT de otra persona o empresa, fijate el aviso en el GPT o preguntale al creador cuál es el reemplazo.",
+      "fuentes": [
+        [
+          "Ayuda de OpenAI: preguntas sobre el retiro de los GPT personalizados (actualizada el 03/12/2026)",
+          "https://help.openai.com/en/articles/20001519"
+        ],
+        [
+          "Ayuda de OpenAI: ChatGPT Release Notes (aviso del 11/09/2026)",
+          "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        ]
+      ],
+      "slug": "los-gpt-personalizados-de-chatgpt-se-retiran-el-11-de-diciembre"
+    },
+    {
       "fecha": "2026-12-01",
       "titulo": "Claude Design pasa adentro de Claude: el sitio aparte cierra el 14 de diciembre y hay que llevarse los proyectos",
       "que_cambio": "Anthropic avisó que Claude Design, la herramienta de Claude para armar diseños, ahora vive dentro de Claude como un tipo de artefacto, en todos los planes. El sitio aparte, claude.ai/design, cierra el 14 de diciembre de 2026. Para no perder un proyecto, quien lo creó tiene dos caminos: elegir \"Move to Claude\" dentro del proyecto o descargarlo como ZIP con sus archivos. En ninguno de los dos casos se llevan los chats ni los comentarios. Pasarlo a Claude no tiene vuelta atrás y el original queda en solo lectura. La opción \"Move to Claude\" llega de a poco a los planes pagos, así que puede que todavía no te aparezca. Los sistemas de diseño que ya se pasaron quedan en solo lectura en el sitio viejo cuando la opción llega a tu organización. Lo que no se pueda pasar hay que descargarlo como ZIP antes del 14 de diciembre.",
