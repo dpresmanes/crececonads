@@ -2,6 +2,41 @@
   "_como_se_usa": "Una entrada por novedad de IA para pymes confirmada en una fuente oficial (✅ en ceo/VIGIA-IA.md del repo crececonads-sistema). Temas: automatizaciones, agentes que responden solos e IA generativa. Lo que está 'en observación' no entra. Después de editar: python3 tools/build_contenido.py.",
   "novedades": [
     {
+      "fecha": "2026-12-04",
+      "titulo": "Make: los escenarios que usan los modelos GPT-5 y o3 de OpenAI dejan de correr el 11 de diciembre",
+      "que_cambio": "Make avisó en sus notas de versión del 4 de diciembre que OpenAI apaga para siempre 12 modelos de las familias GPT-5 y o3 el 11 de diciembre de 2026. Después de esa fecha, los escenarios de Make que tengan elegido uno de esos modelos en la app de OpenAI dejan de correr; hasta ese día siguen funcionando. Los modelos afectados ya aparecen en el campo \"Model\" con la etiqueta \"(deprecated)\" y su fecha de baja. Los módulos a revisar son \"Generate a response\", \"Generate a completion\", \"Analyze images\", \"Transform text to structured data\", \"Message an assistant\" y las ejecuciones pagas de \"Simple text prompt\". Reemplazos que recomienda Make: gpt-5 y o3 pasan a gpt-6.1-sol; gpt-5-mini a gpt-6.1-terra; gpt-5-nano a gpt-6-luna; gpt-5-pro y o3-pro a gpt-6.1-sol con el modo de razonamiento \"pro\". El módulo \"Transform text to structured data\" no acepta gpt-6.1-sol: ahí hay que elegir otro compatible, como gpt-6-sol o gpt-6.1-terra. En los planes gratis, \"Simple text prompt\" pasa solo a gpt-6-luna y no hay que tocar nada. La página de bajas de OpenAI confirma la fecha del 11 de diciembre para esos modelos (el aviso original es del 11 de junio). En la misma nota, Make cuenta que los modelos de imágenes viejos de OpenAI (gpt-image-1-mini, gpt-image-1.5 y chatgpt-image-latest) se redirigen solos a gpt-image-2.6-sunburst en los módulos \"Generate an image\" y \"Edit an image\", así que esos escenarios no se cortan.",
+      "que_hacer": "Si tenés automatizaciones en Make que usan OpenAI (por ejemplo, para responder consultas, clasificar mensajes o leer facturas), abrí cada escenario antes del 11 de diciembre y mirá el campo \"Model\" de los módulos de OpenAI: si dice \"(deprecated)\", cambialo por el reemplazo de la lista y guardá. Después corré el escenario una vez con un caso real y compará el resultado con lo que daba antes, porque un modelo distinto puede responder distinto y gastar distinta cantidad de créditos. Si el escenario te lo armó otra persona o una agencia, pasale este aviso hoy: quedan pocos días. Y si generás imágenes con Make, no se van a cortar, pero mirá cómo salen con el modelo nuevo antes de usarlas en una publicación.",
+      "fuentes": [
+        [
+          "Make: OpenAI GPT-5 and o3 deprecations, image model rerouting, Gemini 4 Neon, and other app updates (04/12/2026)",
+          "https://help.make.com/openai-gpt-5-and-o3-deprecations-image-model-rerouting-gemini-4-neon-and-other-app-updates"
+        ],
+        [
+          "OpenAI: Deprecations (baja de GPT-5 y o3 el 11/12/2026)",
+          "https://developers.openai.com/api/docs/deprecations"
+        ]
+      ],
+      "guia": "herramientas-automatizar-procesos-ia",
+      "slug": "make-los-escenarios-que-usan-los-modelos-gpt-5-y-o3-de-openai-dejan"
+    },
+    {
+      "fecha": "2026-12-02",
+      "titulo": "Tiendanube estrena el Nuevo Editor con IA: diseñás tu tienda a mano, con Lumi o desde Claude y ChatGPT",
+      "que_cambio": "Tiendanube presentó en su blog el Nuevo Editor con IA, la nueva forma de diseñar la tienda sin código: secciones y bloques (carruseles, banners, productos destacados, cuenta regresiva, newsletter, video), páginas de campaña, plantillas para aplicar un diseño a varios productos, varios borradores a la vez y publicación programada. Se usa de tres maneras: editando directo sobre la página con vista previa; pidiéndole los cambios por mensaje a Lumi, la IA de Tiendanube, que los aplica y no publica nada sin tu confirmación; o desde Claude o ChatGPT con el conector de Tiendanube, donde la IA crea una copia del diseño, te pasa un link de vista previa y la tienda no cambia hasta que publicás esa copia desde Tienda online > Diseño. Hoy está disponible en la plantilla Ipanema, con la que arrancan todas las tiendas nuevas; para las tiendas con un diseño clásico, la opción de pasarse se está habilitando de a poco, así que puede que todavía no la veas. Tiendanube dice que va a llegar a más plantillas. No tiene costo extra: está incluido en el plan. En el plan Inicial (gratis) se puede crear el borrador, pero para publicarlo hace falta un plan pago. El conector funciona en todos los planes de Tiendanube, lo tiene que autorizar el usuario administrador de la tienda y se usa con tu propia cuenta de Claude o ChatGPT (el plan necesario depende de cada herramienta). Ojo con esto: la copia y la vista previa protegen solo el diseño. Si le pedís a la IA que cree o edite productos, precios, stock o cupones, esos cambios se aplican directo en la tienda.",
+      "que_hacer": "Si tu tienda está en Tiendanube, entrá al administrador, andá a Tienda online > Diseño y fijate si aparece \"Probar el nuevo editor\"; si está, tocá \"Crear borrador\". Tu tienda publicada sigue igual mientras probás. Antes de publicar, recorré el borrador entero en computadora y en celular: mantiene tus colores, tipografías y página de inicio, pero puede tener diferencias con tu diseño actual. Si tenés código personalizado, Google Tag Manager u otros códigos externos (el píxel de Meta, por ejemplo), revisá que sigan funcionando en el borrador o pedíselo a quien te los instaló. Si después querés volver atrás, el diseño anterior queda guardado en \"Borradores\". Para empezar con la IA, pedile a Lumi cambios chicos y concretos (qué cambiar, dónde y con qué texto). Y si conectás Claude o ChatGPT, usalos para el diseño y pensalo dos veces antes de pedirles cambios de precios, stock o cupones: eso no pasa por un borrador, se aplica en el momento.",
+      "fuentes": [
+        [
+          "Tiendanube: Nuevo Editor con IA de Tiendanube: qué es y 3 formas de diseñar tu tienda (02/12/2026)",
+          "https://www.tiendanube.com/blog/nuevo-editor-con-ia/"
+        ],
+        [
+          "Tiendanube: ¿Qué es MCP? Cómo conectar Tiendanube a Claude y ChatGPT (02/12/2026)",
+          "https://www.tiendanube.com/blog/que-es-mcp/"
+        ]
+      ],
+      "slug": "tiendanube-estrena-el-nuevo-editor-con-ia-disenas-tu-tienda-a-mano"
+    },
+    {
       "fecha": "2026-12-03",
       "titulo": "Los GPT personalizados de ChatGPT se retiran el 11 de diciembre: pasalos a un plugin o a un proyecto",
       "que_cambio": "OpenAI confirmó en su ayuda que los GPT personalizados (los asistentes armados con instrucciones y archivos propios dentro de ChatGPT) tienen fecha de retiro: el 11 de diciembre de 2026. La baja alcanza a todos los planes de ChatGPT. Ese día los GPT y sus páginas dejan de estar disponibles; las conversaciones que ya tuviste con ellos quedan en el historial. Solo algunos espacios de empresa con una prórroga aprobada (y los FedRAMP) tienen hasta el 28 de febrero de 2027. El reemplazo son los plugins: quien creó el GPT entra a \"My GPTs\" y elige \"Migrate to plugin\". Las instrucciones pasan a ser una skill del plugin, los archivos de conocimiento se copian como archivos de referencia y las apps conectadas se suman al plugin. Lo que no pasa: las acciones personalizadas (las conexiones a otros servicios armadas a mano), el modelo elegido, los borradores sin publicar y la forma en que estaba compartido; el plugin arranca privado y hay que volver a compartirlo. Después de migrar, el GPT original queda en solo lectura hasta el retiro. La opción de migrar puede llegar en distintos momentos a cada cuenta y OpenAI avisa que el plugin puede responder distinto, así que hay que probarlo. Si usabas el GPT para trabajo continuo (escribir, investigar, planificar), OpenAI sugiere también armar un proyecto de ChatGPT con las mismas instrucciones y archivos.",
