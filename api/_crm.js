@@ -8,7 +8,7 @@ const ORIGENES = ["pauta", "prospeccion", "web", "referido", "otro"];
 const CANALES = ["instagram", "linkedin", "mail", "whatsapp", "web", "otro"];
 const CAMPOS = ["nombre", "marca", "web", "instagram", "email", "whatsapp", "vende", "inversion", "notas",
   "proximo_paso", "proximo_fecha", "valor", "motivo_perdida", "linkedin", "mensaje", "asunto", "radiografia_url",
-  "recorrido", "paso", "entrega_prevista", "entregada", "fuga_primero", "espera"];
+  "recorrido", "paso", "entrega_prevista", "entregada", "fuga_primero", "espera", "propuesta_url"];
 
 const txt = (v, max = 400) => String(v == null ? "" : v).trim().slice(0, max);
 const ahora = () => new Date().toISOString();

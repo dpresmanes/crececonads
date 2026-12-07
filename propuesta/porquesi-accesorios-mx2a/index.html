@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<script>window.dataLayer=window.dataLayer||[];dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});(function(){var c=0;function g(){if(c)return;c=1;var j=document.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-TKWHBHB9';document.head.appendChild(j);}['scroll','pointerdown','keydown','touchstart'].forEach(function(e){addEventListener(e,g,{once:true,passive:true});});addEventListener('load',function(){setTimeout(g,2000);});})();</script>
+<title>Propuesta para Porquesi Accesorios</title>
+<style>
+@font-face { font-family: "Bricolage Grotesque"; src: url("/propuesta/porquesi-accesorios-mx2a/fuentes/Bricolage-ExtraBold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("/propuesta/porquesi-accesorios-mx2a/fuentes/DMSans-400.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("/propuesta/porquesi-accesorios-mx2a/fuentes/IBMPlexMono-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("/propuesta/porquesi-accesorios-mx2a/fuentes/IBMPlexMono-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+
+:root {
+  --noche: #0A0F1F;
+  --superficie: #101731;
+  --azul: #2F5BFF;
+  --azul-marca: #6D8BFF;
+  --verde: #2FD08F;
+  --texto: #EEF1FA;
+  --gris: #A3ACC8;
+  --borde: #24315A;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--noche); }
+body {
+  margin: 0;
+  background: radial-gradient(900px 700px at 85% 0%, rgba(47,91,255,.22), transparent 60%), var(--noche);
+  background-repeat: no-repeat;
+  color: var(--gris);
+  font-family: "DM Sans", system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+.hoja { max-width: 680px; margin: 0 auto; padding: 28px 20px 64px; }
+h1, h2, h3 { font-family: "Bricolage Grotesque", "DM Sans", sans-serif; font-weight: 800; line-height: 1.05; letter-spacing: -.03em; color: var(--texto); margin: 0; text-wrap: balance; }
+h1 { font-size: 2.5rem; }
+h2 { font-size: 1.8rem; margin-bottom: 14px; }
+h3 { font-size: 1.5rem; }
+h1 em, h2 em { font-style: normal; color: var(--verde); }
+p { margin: 0 0 14px; }
+ul { margin: 0 0 14px; padding-left: 1.15em; }
+li { margin-bottom: 8px; }
+li::marker { color: var(--azul-marca); }
+strong, b { font-weight: 700; color: var(--texto); }
+
+.sobre, .sub { font-family: "IBM Plex Mono", ui-monospace, monospace; font-weight: 500; text-transform: uppercase; letter-spacing: .14em; }
+.sobre { font-size: .78rem; color: var(--verde); display: flex; align-items: center; gap: .7em; margin-bottom: 12px; }
+.sobre::before { content: ""; width: .6em; height: .6em; border-radius: 50%; background: var(--verde); flex: none; }
+.sub { font-size: .74rem; color: var(--azul-marca); margin: 4px 0 10px; }
+
+header { padding: 8px 0 28px; border-bottom: 1px solid var(--borde); margin-bottom: 28px; }
+header .logo { display: block; height: 34px; width: auto; margin-bottom: 30px; }
+header .de { margin: 14px 0 0; font-size: .95rem; }
+
+section { margin-bottom: 44px; }
+.caja, .pieza { background: var(--superficie); border: 1px solid var(--borde); border-radius: 22px; padding: 20px; }
+.caja.rosa { border-color: var(--azul-marca); }
+.pieza { margin-bottom: 26px; }
+.pieza .letra {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 40px; height: 40px; border-radius: 12px;
+  border: 1px solid var(--borde); background: var(--noche); color: var(--verde);
+  font-family: "IBM Plex Mono", monospace; font-weight: 600; font-size: 1.1rem;
+  margin-right: 12px; flex: none;
+}
+.pieza .cabeza { display: flex; align-items: center; margin-bottom: 8px; }
+.pieza .gancho { margin-bottom: 16px; }
+
+.par { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 18px; }
+.par figure { margin: 0; }
+.par img { width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 14px; display: block; background: var(--noche); border: 1px solid var(--borde); }
+.par figcaption { font-family: "IBM Plex Mono", monospace; font-weight: 500; font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; line-height: 1.4; margin-top: 8px; text-align: center; }
+.par .despues img { border: 2px solid var(--verde); }
+.par .despues figcaption { color: var(--verde); }
+
+.video { margin: 0 auto 18px; max-width: 320px; }
+.video video { width: 100%; aspect-ratio: 9 / 16; border-radius: 16px; display: block; background: #000; border: 1px solid var(--borde); }
+.video .nota { font-size: .8rem; text-align: center; margin-top: 8px; }
+
+.porque { background: var(--noche); border: 1px solid var(--borde); border-left: 3px solid var(--verde); border-radius: 14px; padding: 14px 16px; margin-bottom: 14px; color: var(--texto); }
+.porque p:last-child { margin-bottom: 0; }
+.donde { display: inline-block; font-family: "IBM Plex Mono", monospace; font-weight: 500; font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--azul-marca); border: 1px solid var(--borde); border-radius: 999px; padding: 5px 12px; }
+
+.precio { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 2.2rem; letter-spacing: -.03em; color: var(--verde); line-height: 1.05; }
+.precio small { display: block; font-family: "IBM Plex Mono", monospace; font-weight: 500; letter-spacing: .06em; font-size: .78rem; color: var(--gris); margin-top: 10px; text-transform: uppercase; }
+.fila { display: grid; grid-template-columns: 1fr; gap: 14px; }
+
+footer { border-top: 1px solid var(--borde); padding-top: 22px; font-size: .95rem; }
+footer .firma { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; color: var(--texto); font-size: 1.2rem; letter-spacing: -.02em; }
+footer img { height: 26px; width: auto; margin-top: 14px; display: block; }
+
+
+.pasos { list-style: none; padding: 0; margin: 0; counter-reset: paso; }
+.pasos > li { counter-increment: paso; position: relative; padding: 0 0 18px 52px; margin: 0; }
+.pasos > li::before { content: counter(paso); position: absolute; left: 0; top: 0; width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--borde); background: var(--noche); color: var(--verde); font-family: "IBM Plex Mono", monospace; font-weight: 600; display: flex; align-items: center; justify-content: center; }
+.pasos > li:last-child { padding-bottom: 0; }
+.pasos h4, .mes h4 { font-family: "DM Sans", sans-serif; font-weight: 700; font-size: 1.05rem; color: var(--texto); margin: 0 0 4px; line-height: 1.3; }
+.pasos p { margin: 0; }
+.datos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 14px; }
+.dato { background: var(--superficie); border: 1px solid var(--borde); border-radius: 16px; padding: 14px; }
+.dato b { display: block; font-family: "IBM Plex Mono", monospace; font-weight: 600; font-size: 1.25rem; color: var(--texto); line-height: 1.2; }
+.dato span { font-size: .85rem; line-height: 1.35; display: block; margin-top: 4px; }
+.mes { margin-bottom: 14px; }
+.mes .cuando { font-family: "IBM Plex Mono", monospace; font-weight: 500; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--verde); margin-bottom: 6px; }
+.mes ul { margin-bottom: 0; }
+.fuente { font-size: .8rem; margin-top: 10px; }
+
+
+.resumen { display: grid; gap: 0; padding: 0; overflow: hidden; }
+.resumen > div { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--borde); align-items: baseline; }
+.resumen > div:last-child { border-bottom: 0; }
+.resumen dt, .resumen .k { font-family: "IBM Plex Mono", monospace; font-weight: 500; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; color: var(--azul-marca); }
+.resumen .v { color: var(--texto); }
+.resumen .v.grande { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 1.6rem; letter-spacing: -.03em; color: var(--verde); line-height: 1.1; }
+.resumen .v small { display: block; font-family: "DM Sans", sans-serif; font-weight: 400; font-size: .85rem; letter-spacing: 0; color: var(--gris); margin-top: 4px; }
+.tira { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; margin: 0 -20px 10px; padding: 4px 20px 14px; scrollbar-width: thin; scrollbar-color: var(--borde) transparent; }
+.tarjeta { flex: 0 0 76%; max-width: 300px; scroll-snap-align: center; background: var(--superficie); border: 1px solid var(--borde); border-radius: 20px; padding: 12px; }
+.tarjeta video { width: 100%; aspect-ratio: 9 / 16; border-radius: 12px; display: block; background: #000; }
+.tarjeta .et { font-family: "IBM Plex Mono", monospace; font-weight: 500; font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; color: var(--verde); margin: 12px 0 4px; }
+.tarjeta h3 { font-size: 1.15rem; margin-bottom: 6px; }
+.tarjeta p { font-size: .9rem; line-height: 1.45; margin: 0; }
+.desliza { font-family: "IBM Plex Mono", monospace; font-weight: 500; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; text-align: center; margin-bottom: 18px; }
+.lista { list-style: none; padding: 0; margin: 0; }
+.lista li { padding: 12px 0; margin: 0; border-bottom: 1px solid var(--borde); }
+.lista li:first-child { padding-top: 0; }
+.lista li:last-child { border-bottom: 0; padding-bottom: 0; }
+.lista .k { display: block; font-family: "IBM Plex Mono", monospace; font-weight: 500; font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; color: var(--verde); margin-bottom: 2px; }
+
+
+.tarjeta .sub { margin-top: 14px; }
+.tarjeta ul { font-size: .9rem; line-height: 1.45; margin-bottom: 0; }
+.tarjeta .porque { font-size: .9rem; line-height: 1.45; margin-bottom: 0; padding: 12px 14px; }
+.tarjeta .porque p { font-size: inherit; }
+.tarjeta { flex-basis: 82%; max-width: 330px; }
+
+
+.botones { display: grid; gap: 10px; }
+.boton { display: flex; align-items: center; justify-content: center; min-height: 52px; padding: 12px 18px; border-radius: 14px; background: var(--azul); color: #fff; font-family: "DM Sans", sans-serif; font-weight: 700; font-size: 1.02rem; text-decoration: none; text-align: center; }
+.boton.sec { background: transparent; border: 1px solid var(--borde); color: var(--texto); }
+.boton:focus-visible { outline: 2px solid var(--verde); outline-offset: 2px; }
+
+
+.tarjeta .par { gap: 8px; margin-bottom: 0; }
+.tarjeta .par img { border-radius: 10px; }
+.tarjeta .par figcaption { font-size: .6rem; margin-top: 6px; }
+
+@media (min-width: 620px) {
+  h1 { font-size: 3.2rem; }
+  .fila { grid-template-columns: 1fr 1fr; }
+  .tarjeta { flex-basis: 42%; }
+  .pieza { padding: 28px; }
+}
+</style>
+</head>
+<body>
+<div class="hoja">
+
+<header>
+  <img class="logo" src="/propuesta/porquesi-accesorios-mx2a/media/logo.png" alt="CreceConAds" width="172" height="34">
+  <div class="sobre">Propuesta · 7 de diciembre de 2026</div>
+  <h1>Propuesta para <em>Porquesi Accesorios</em></h1>
+  <p class="de">Para Guadalupe Rigoni · De Damián Presmanes</p>
+</header>
+
+<section>
+  <p>Hola Guadalupe. Como quedamos hoy en la llamada, acá está la propuesta, con tus videos editados.</p>
+  <div class="caja resumen">
+    <div><span class="k">Qué hago</span><span class="v">Manejo tu pauta en Meta y me ocupo de los creativos, para que vos te dediques a producir.</span></div>
+    <div><span class="k">Plazo</span><span class="v">3 meses, arrancando la semana siguiente a tu confirmación.</span></div>
+    <div><span class="k">Honorarios</span><span class="v grande">$600.000 por mes<small>El primer mes se abona al comenzar. La pauta va aparte.</small></span></div>
+  </div>
+</section>
+
+<section>
+  <div class="sobre">Muestra</div>
+  <h2>Tus videos, editados de <em>4 formas</em></h2>
+  <p>Son los videos del pedido navideño que me pasaste, con los colores y las letras de tu marca. Las imágenes son todas tuyas; solo sumé títulos y efectos de sonido suaves.</p>
+  <div class="tira">
+    <article class="tarjeta">
+      <video controls playsinline preload="metadata" poster="/propuesta/porquesi-accesorios-mx2a/media/A-despues.jpg"><source src="/propuesta/porquesi-accesorios-mx2a/media/A.mp4" type="video/mp4"></video>
+      <div class="et">Vidriera · 21 s · Reels</div>
+      <h3>«Su moño para las fiestas»</h3>
+      <div class="sub">El cambio en el primer segundo</div>
+      <div class="par">
+      <figure><img src="/propuesta/porquesi-accesorios-mx2a/media/A-antes.jpg" alt="Primer cuadro del video original: una caja blanca vacía sobre la mesa" loading="lazy"><figcaption>Así arrancaba tu video</figcaption></figure>
+      <figure class="despues"><img src="/propuesta/porquesi-accesorios-mx2a/media/A-despues.jpg" alt="Primer segundo del video editado: el moño de tul con brillo en primer plano y el texto Su moño para las fiestas" loading="lazy"><figcaption>Así arranca editado</figcaption></figure>
+    </div>
+      <div class="sub">Qué le hice</div>
+      <ul>
+      <li>El moño de tul con brillo aparece en el segundo 0, en primer plano.</li>
+      <li>Seis productos, uno por uno, cada uno con su nombre en pantalla.</li>
+      <li>De 67 segundos de grabación quedaron 21.</li>
+    </ul>
+      <div class="sub">Para qué te sirve</div>
+      <div class="porque"><p>La mamá que no te conoce ve un moño antes de decidir si sigue de largo, y en 20 segundos ve todo lo que tenés. Es el anuncio para la que está buscando algo para las fiestas.</p></div>
+    </article>
+    <article class="tarjeta">
+      <video controls playsinline preload="metadata" poster="/propuesta/porquesi-accesorios-mx2a/media/B-despues.jpg"><source src="/propuesta/porquesi-accesorios-mx2a/media/B.mp4" type="video/mp4"></video>
+      <div class="et">Al revés · 18 s · Reels e Historias</div>
+      <h3>«Un regalo armado a mano»</h3>
+      <div class="sub">El cambio en el primer segundo</div>
+      <div class="par">
+      <figure><img src="/propuesta/porquesi-accesorios-mx2a/media/B-antes.jpg" alt="Primer cuadro del video original: la caja abierta con los productos adentro" loading="lazy"><figcaption>Así arrancaba tu video</figcaption></figure>
+      <figure class="despues"><img src="/propuesta/porquesi-accesorios-mx2a/media/B-despues.jpg" alt="Primer segundo del video editado: el regalo cerrado con moño rojo y tarjeta, y el texto Un regalo armado a mano" loading="lazy"><figcaption>Así arranca editado</figcaption></figure>
+    </div>
+      <div class="sub">Qué le hice</div>
+      <ul>
+      <li>Empieza por el final: el regalo ya envuelto, con el moño y la tarjeta.</li>
+      <li>Rebobina y muestra el armado en cámara rápida, con el sonido real del papel y la cinta.</li>
+      <li>Termina en el mismo cuadro en que empezó, así que se repite solo sin que se note el corte.</li>
+    </ul>
+      <div class="sub">Para qué te sirve</div>
+      <div class="porque"><p>Vende el moño como regalo: abre con la caja envuelta, que es lo que la mamá se imagina regalando. Le habla a la que está buscando un regalo ahora, en diciembre.</p></div>
+    </article>
+    <article class="tarjeta">
+      <video controls playsinline preload="metadata" poster="/propuesta/porquesi-accesorios-mx2a/media/C-despues.jpg"><source src="/propuesta/porquesi-accesorios-mx2a/media/C.mp4" type="video/mp4"></video>
+      <div class="et">¿Qué hay adentro? · 16 s · Reels</div>
+      <h3>«¿Qué hay en esta caja?»</h3>
+      <div class="sub">El cambio en el primer segundo</div>
+      <div class="par">
+      <figure><img src="/propuesta/porquesi-accesorios-mx2a/media/C-antes.jpg" alt="Primer cuadro del video original: la caja vacía con la cinta apoyada" loading="lazy"><figcaption>Así arrancaba tu video</figcaption></figure>
+      <figure class="despues"><img src="/propuesta/porquesi-accesorios-mx2a/media/C-despues.jpg" alt="Primer segundo del video editado: la caja con tres tarjetas de productos y el texto Qué hay en esta caja" loading="lazy"><figcaption>Así arranca editado</figcaption></figure>
+    </div>
+      <div class="sub">Qué le hice</div>
+      <ul>
+      <li>Arranca con una pregunta y la caja llena a la vista.</li>
+      <li>Cada producto entra a la caja con su número, del 1 al 5.</li>
+      <li>De 2 minutos de grabación quedaron 16 segundos; el envoltorio pasa en cámara rápida.</li>
+    </ul>
+      <div class="sub">Para qué te sirve</div>
+      <div class="porque"><p>La pregunta da ganas de quedarse a ver qué hay, y el conteo muestra todo lo que podés armar en un pedido. Es el tipo de video que se guarda y se comparte, que es lo que ya te funciona en Instagram.</p></div>
+    </article>
+    <article class="tarjeta">
+      <video controls playsinline preload="metadata" poster="/propuesta/porquesi-accesorios-mx2a/media/D-despues.jpg"><source src="/propuesta/porquesi-accesorios-mx2a/media/D.mp4" type="video/mp4"></video>
+      <div class="et">Antes y después · 15 s · Historias</div>
+      <h3>«De caja blanca a regalo»</h3>
+      <div class="sub">El cambio en el primer segundo</div>
+      <div class="par">
+      <figure><img src="/propuesta/porquesi-accesorios-mx2a/media/D-antes.jpg" alt="Primer cuadro del video original: la caja cerrada con la cinta sin atar" loading="lazy"><figcaption>Así arrancaba tu video</figcaption></figure>
+      <figure class="despues"><img src="/propuesta/porquesi-accesorios-mx2a/media/D-despues.jpg" alt="Primer segundo del video editado: pantalla partida con la caja lisa arriba y el regalo con moño abajo, y el texto De caja blanca a regalo" loading="lazy"><figcaption>Así arranca editado</figcaption></figure>
+    </div>
+      <div class="sub">Qué le hice</div>
+      <ul>
+      <li>Pantalla partida: la caja lisa arriba y el regalo terminado abajo, desde el segundo 0.</li>
+      <li>El moño se arma en un solo plano acelerado, con el sonido real de la cinta y sin efectos.</li>
+      <li>Cierra con «tocá y elegí el suyo» y deja libre el lugar del botón de las Historias.</li>
+    </ul>
+      <div class="sub">Para qué te sirve</div>
+      <div class="porque"><p>Es corto y directo. Le habla a la mamá que ya entró a tu tienda o ya vio tus moños y todavía no compró: es el anuncio de recordatorio que hoy no tenés.</p></div>
+    </article>
+  </div>
+  <div class="desliza">Deslizá para ver los 4 →</div>
+
+  <p style="margin:0">Los 4 salieron de un solo rato de grabación tuyo. Con dos o tres tomas de un moño puesto en una nena, el arranque mejora todavía más.</p>
+</section>
+
+<section>
+  <div class="sobre">Diagnóstico</div>
+  <h2>Por qué hoy no rinde</h2>
+  <div class="caja">
+    <ol class="pasos">
+      <li><h4>La inversión está repartida muy fina</h4><p>USD 10 por día en 4 anuncios son unos $4.000 por anuncio, para lograr una venta de $77.000.</p></li>
+      <li><h4>El primer segundo no muestra el producto</h4><p>Tus videos arrancan con una pared o una tela y el gancho se lee recién en el segundo 3.</p></li>
+      <li><h4>El anuncio y la tienda no dicen lo mismo</h4><p>Envío gratis desde $90.000 en el anuncio y desde $110.000 en la barra de la tienda.</p></li>
+    </ol>
+  </div>
+  <p style="margin-top:14px">La base está: tu tienda convierte y tenés material de sobra. Falta que la pauta la muestre bien.</p>
+</section>
+
+<section>
+  <div class="sobre">El servicio</div>
+  <h2>Qué hago yo</h2>
+  <div class="caja">
+    <ul class="lista">
+      <li><span class="k">Pauta</span>Manejo tu cuenta de Meta: estrategia, estructura de campañas y ajustes. La miro todos los días.</li>
+      <li><span class="k">Creativos</span>Vos subís lo que grabás a una carpeta; yo elijo qué editar según los números, lo edito y lo subo.</li>
+      <li><span class="k">Tienda</span>Te marco lo que frena la venta cuando la gente llega desde el anuncio.</li>
+      <li><span class="k">Resumen diario</span>Un mail por día con cómo viene la pauta y qué estoy ajustando.</li>
+      <li><span class="k">Reuniones</span>Semanales el primer mes y cada 15 días después. Te explico qué hice y por qué, para que aprendas.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="sobre">El plan</div>
+  <h2>Los <em>3 meses</em></h2>
+  <div class="caja">
+    <ul class="lista">
+      <li><span class="k">Mes 1 · Ordenar</span>Reviso la cuenta, armo la estructura con la inversión concentrada y salen los primeros creativos para las fiestas.</li>
+      <li><span class="k">Mes 2 · Probar</span>Creativos nuevos cada semana, línea escolar, y más inversión solo en lo que vende.</li>
+      <li><span class="k">Mes 3 · Sostener</span>Recambio de los anuncios que se cansan y revisión de los números juntos para decidir cómo seguir.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="sobre">Condiciones</div>
+  <div class="caja">
+    <div class="precio">$600.000 por mes<small>Durante 3 meses · se abona al comenzar cada mes</small></div>
+  </div>
+  <div class="caja" style="margin-top:14px">
+    <div class="sub">Cómo se paga</div>
+    <ul class="lista">
+      <li><span class="k">Mis honorarios</span>Son $600.000 por mes por todo el servicio, durante los 3 meses.</li>
+      <li><span class="k">Mes 1</span>Se abona al comenzar: el día que arrancamos a trabajar.</li>
+      <li><span class="k">Mes 2 y mes 3</span>Igual: cada uno se abona al comenzar ese mes.</li>
+      <li><span class="k">Sin costos extra</span>No hay pago inicial, instalación ni comisión sobre tus ventas. Los $600.000 cubren todo lo que está en «Qué hago yo».</li>
+      <li><span class="k">La pauta va aparte</span>Es lo que le pagás a Meta por mostrar los anuncios. Sale de tu tarjeta, directo a Meta: no pasa por mí. Arrancamos con lo que invertís hoy y la subimos de a poco, cuando aparezcan los creativos que venden.</li>
+    </ul>
+  </div>
+  <div class="caja" style="margin-top:14px">
+    <ul style="margin-bottom:0">
+      <li><strong>Necesito de vos:</strong> acceso a la cuenta publicitaria y a la tienda, y tu material crudo en la carpeta.</li>
+      <li><strong>Sin promesa de ventas:</strong> la pauta acelera lo que ya funciona. Lo que te aseguro es este trabajo y que vas a saber todos los días qué pasa.</li>
+    </ul>
+  </div>
+  <div class="caja rosa" style="margin-top:14px">
+    <div class="sub">Próximo paso</div>
+    <p>Elegí día y horario y lo hablamos esta semana, así arrancamos la del 14 y llegamos a las fiestas con anuncios nuevos. Si antes tenés alguna duda, escribime.</p>
+    <div class="botones">
+      <a class="boton" href="https://crececonads.site/agendar" target="_blank" rel="noopener">Agendar la llamada</a>
+      <a class="boton sec" href="https://wa.me/5491137638307?text=Hola%20Dami%C3%A1n%2C%20vi%20la%20propuesta%20para%20Porquesi" target="_blank" rel="noopener">Escribirme por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section style="margin-bottom:28px">
+  <div class="sobre">Quién soy</div>
+  <p style="margin-bottom:0">Damián Presmanes, de CreceConAds. Estudié comercio electrónico y marketing digital y soy programador. Mi caso más grande es Prussia, una marca de ropa: $209 millones en ventas atribuidas a Meta entre enero y abril de 2026. Es otra marca y otro presupuesto: te lo cuento para que sepas cómo trabajo, no como promesa.</p>
+</section>
+
+<footer>
+  <div class="firma">Damián Presmanes</div>
+  <div>crececonads.site</div>
+  <img src="/propuesta/porquesi-accesorios-mx2a/media/logo.png" alt="CreceConAds" width="131" height="26">
+</footer>
+
+</div>
+
+<script>
+// Medición (agregada al publicar): GA4 por Tag Manager y aviso al CRM. Las visitas de Damián (cookie interna) no cuentan.
+(function(){
+  var interno=/(?:^|; )cca_interno=1/.test(document.cookie), slug="porquesi-accesorios-mx2a";
+  window.dataLayer=window.dataLayer||[];
+  function ev(nombre,extra){ if(interno) return; var d={event:nombre,propuesta:slug}; for(var k in extra) d[k]=extra[k]; dataLayer.push(d); }
+  function crm(evento){ if(interno) return; try{fetch('/api/propuesta-evento',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug:slug,evento:evento}),keepalive:true});}catch(e){} }
+  ev('propuesta_abierta'); crm('abrio');
+  var vistos={};
+  document.querySelectorAll('video').forEach(function(v){
+    var m=(v.querySelector('source')||v).getAttribute('src')||''; var letra=(m.match(/\/([A-D])\.mp4/)||[])[1]||'';
+    v.addEventListener('play',function(){ if(vistos[letra]) return; vistos[letra]=1; ev('propuesta_video',{video:letra}); });
+  });
+  document.querySelectorAll('a[href*="crececonads.site/agendar"]').forEach(function(a){a.addEventListener('click',function(){ev('propuesta_agendar');crm('agendar');});});
+  document.querySelectorAll('a[href*="wa.me/"]').forEach(function(a){a.addEventListener('click',function(){ev('propuesta_whatsapp');crm('whatsapp');});});
+})();
+</script>
+</body>
+</html>

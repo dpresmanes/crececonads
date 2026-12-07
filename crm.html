@@ -157,6 +157,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
       <label>Motivo si se perdió<input id="f-motivo_perdida"></label>
       <label>Califica (invierte $ 2.000.000 o más)<select id="f-calificado"><option value="">Sin dato</option><option value="si">Sí</option><option value="no">No</option></select></label>
       <label>Link de la radiografía<input id="f-radiografia_url" placeholder="https://crececonads.site/radiografia/…"></label>
+      <label>Link de la propuesta<input id="f-propuesta_url" placeholder="https://crececonads.site/propuesta/…"></label>
       <label>Fuga que atacaría primero (número)<input id="f-fuga_primero" inputmode="numeric" placeholder="Ej.: 1"></label>
     </div>
     <label style="margin-top:10px">Mensaje para enviar hoy<textarea id="f-mensaje" rows="5" placeholder="El texto listo para copiar y mandar"></textarea></label>
@@ -495,7 +496,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
   $("#rapida").addEventListener("close", () => { if (rapidaCtx && rapidaCtx.origen && document.contains(rapidaCtx.origen)) rapidaCtx.origen.focus(); });
 
   // ---------- ficha ----------
-  const CAMPOS = ["nombre", "marca", "canal", "origen", "instagram", "linkedin", "web", "whatsapp", "email", "vende", "inversion", "etapa", "proximo_paso", "proximo_fecha", "valor", "motivo_perdida", "notas", "mensaje", "asunto", "calificado", "radiografia_url", "fuga_primero"];
+  const CAMPOS = ["nombre", "marca", "canal", "origen", "instagram", "linkedin", "web", "whatsapp", "email", "vende", "inversion", "etapa", "proximo_paso", "proximo_fecha", "valor", "motivo_perdida", "notas", "mensaje", "asunto", "calificado", "radiografia_url", "fuga_primero", "propuesta_url"];
   $("#f-etapa").innerHTML = ETAPAS.map((e) => `<option>${e}</option>`).join("");
   let fichaOrigen = null;
   function abrir(c, origen) {
