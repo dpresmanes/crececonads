@@ -2,6 +2,41 @@
   "_como_se_usa": "Una entrada por cambio confirmado en una fuente oficial de Meta (✅ en el documento del Vigía). Lo que está 'en observación' no entra. Las más nuevas arriba. Después de editar: python3 tools/build_contenido.py.",
   "novedades": [
     {
+      "fecha": "2026-12-07",
+      "titulo": "WhatsApp Business: la app deja de tener las herramientas de pedidos",
+      "que_cambio": "Desde el 15 de noviembre de 2026 WhatsApp está quitando las herramientas de pedidos de la app WhatsApp Business: la pestaña Pedidos, crear pedidos para un cliente, aceptar o rechazar carritos con un botón, actualizar el estado del pedido o agregar el seguimiento, y crear cobros directos. Si tenías pedidos aceptados y activos cuando empezó el cambio, podés terminar de gestionarlos con esas herramientas hasta el 28 de diciembre de 2026. Lo que sigue igual: el catálogo, las colecciones y el perfil de empresa. Tus clientes pueden seguir mirando el catálogo y mandándote carritos, que te llegan como mensajes.",
+      "que_hacer": "Si usabas la pestaña Pedidos, guardá antes del 28 de diciembre los datos que necesites de cada pedido: cliente, productos, precios, estado del pago y entrega. De ahora en adelante, cuando te llegue un carrito, confirmá por chat los productos, el precio, la entrega y el pago, y avisá por chat cada novedad del envío o cualquier cambio. Si en tu app no aparece la pestaña Pedidos, no tenés que hacer nada.",
+      "fuentes": [
+        [
+          "Centro de ayuda de WhatsApp: cambios en las herramientas de pedidos de la app WhatsApp Business",
+          "https://faq.whatsapp.com/945451233102323"
+        ]
+      ],
+      "slug": "whatsapp-business-la-app-deja-de-tener-las-herramientas-de-pedidos"
+    },
+    {
+      "fecha": "2026-12-07",
+      "titulo": "Ofertas a cambio del email: tus anuncios pueden dar un código de descuento a quien deja su mail",
+      "que_cambio": "Meta tiene una función llamada \"email sign-up offers\" para los anuncios de Facebook e Instagram que llevan a tu sitio web: la persona deja su email y a cambio ve un código de descuento, que se aplica solo al pagar si compra desde el navegador de la app, o que puede copiar para usar después. Mientras tanto, la ventana de tu web que pide el email no se muestra, para no pedirlo dos veces. Hoy está disponible para negocios elegibles que usan Shopify o WooCommerce, y Meta dice que la está ampliando a más negocios. Se activa una sola vez para toda la cuenta, no anuncio por anuncio, y aparece en campañas de Ventas con conversión en el sitio web, solo en celulares. El descuento lo pagás vos y puede llegarle también a gente que ya te compró. Según Meta, los negocios que la usaron juntaron en promedio 4,6 veces más emails en 14 días y tuvieron 10 % más compras después del clic.",
+      "que_hacer": "Si tu tienda está en Shopify o WooCommerce, entrá a Commerce Manager → Configuración → Marketing y mirá si la casilla \"Sitio web\" de las ofertas por email está marcada. Si no querés regalar ese descuento, desmarcala: se apaga para todos los anuncios de la cuenta que llevan a tu web. Si la querés usar, definí primero cuánto descuento podés sostener y revisá adónde llegan los emails (en Shopify quedan en la lista de clientes). Hacelo antes de duplicar los anuncios de Navidad.",
+      "nota": "Según especialistas (Jon Loomer, 17/11/2026), en la creación del anuncio también aparece una sección \"Highlight your promotions\" que viene en \"mostrar promociones optimizadas\" y no deja elegir \"ninguna\". El nombre de esa sección no figura en el centro de ayuda de Meta; lo que sí confirma Meta es que las promociones no se apagan anuncio por anuncio, sino desde Commerce Manager (ver la novedad de \"Ofertas detectadas\").",
+      "fuentes": [
+        [
+          "Centro de ayuda de Meta: ofertas a cambio del email en anuncios que llevan a tu sitio web",
+          "https://www.facebook.com/business/help/832707885973695"
+        ],
+        [
+          "Centro de ayuda de Meta: ofertas a cambio del email y tu tienda",
+          "https://www.facebook.com/business/help/502031115476471"
+        ],
+        [
+          "Centro de ayuda de Meta: promociones en los anuncios",
+          "https://www.facebook.com/business/help/1467642254076258"
+        ]
+      ],
+      "slug": "ofertas-a-cambio-del-email-tus-anuncios-pueden-dar-un-codigo-de"
+    },
+    {
       "fecha": "2026-12-03",
       "titulo": "Publicaciones con imágenes, videos o voces realistas hechas con IA: sin etiqueta pierden alcance",
       "que_cambio": "Desde el 2 de diciembre de 2026, Meta deja fuera de las recomendaciones de Facebook e Instagram las publicaciones con imágenes o videos que parecen reales, o con audio que suena real, generados con IA y que no llevan la etiqueta de IA. Vuelven a ser elegibles cuando les agregás la etiqueta. Si pasa seguido, puede quedar sin recomendaciones todo el perfil o la página. Además, ahora también hay que etiquetar las imágenes que parecen fotos reales (antes la obligación era para video y audio). No hace falta etiquetar retoques menores con IA ni contenido claramente estilizado, como dibujos o animaciones. Meta dice que la etiqueta no baja el alcance y que, si se equivoca, podés pedir una revisión. En Facebook, las páginas que muestran habitualmente a una persona generada con IA tienen que usar la etiqueta nueva \"AI-generated Page\"; las marcas que solo usan IA como herramienta de trabajo no. Meta habla de publicaciones comunes, no de anuncios: las reglas de los anuncios no cambiaron.",
