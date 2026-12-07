@@ -152,6 +152,21 @@ footer img { height: 26px; width: auto; margin-top: 14px; display: block; }
   .tarjeta { flex-basis: 42%; }
   .pieza { padding: 28px; }
 }
+
+/* Compu (agregado al publicar): la hoja se ensancha, los 4 videos quedan uno al lado del otro y los textos mantienen un ancho cómodo. */
+@media (min-width: 960px) {
+  body { font-size: 18px; }
+  .hoja { max-width: 1160px; padding: 40px 40px 80px; }
+  header { padding-top: 12px; }
+  h1 { font-size: 4rem; }
+  h2 { font-size: 2.3rem; }
+  .hoja > header, .hoja > section > *:not(.tira), .hoja > footer { max-width: 860px; margin-left: auto; margin-right: auto; }
+  .tira { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; overflow: visible; margin: 0 0 10px; padding: 4px 0 14px; }
+  .tarjeta { max-width: none; }
+  .desliza { display: none; }
+  .datos { grid-template-columns: repeat(4, 1fr); }
+  .botones { grid-template-columns: repeat(2, minmax(0, 320px)); }
+}
 </style>
 </head>
 <body>
