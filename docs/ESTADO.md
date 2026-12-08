@@ -82,6 +82,8 @@ fila 30/11 en "Publicada"; IndexNow y Bing avisados).
 
 **27/11, arreglo (OK de Damián, detectado por la sesión 3):** en /radiografia, "Siguiente" mandaba cta_click y disparaba un Contact falso en Meta y el evento clave de GA4; ahora manda su propio evento radiografia_paso2 (sin etiqueta en GTM).
 
+**8/12, dos guías publicadas (OK de Damián):** /guias/whatsapp-business-dos-celulares-mismo-numero (guía corta) y /guias/mensaje-ausencia-whatsapp-business-fiestas (guía semanal del 21/12, publicada con fecha 8/12 para llegar antes del 24). IndexNow y Bing enviados. Calendario fila 21/12 = Publicada con link.
+
 **7/12, propuesta de Porquesi publicada (pedido del CEO con OK de Damián):** https://crececonads.site/propuesta/porquesi-accesorios-mx2a, HTML aprobado tal cual (solo rutas absolutas a media/ y fuentes/, GTM y script de medición). noindex por header en /propuesta/(.*) (incluye videos), fuera de menú y sitemap. Eventos al dataLayer: propuesta_abierta, propuesta_video (video A–D), propuesta_agendar, propuesta_whatsapp (GTM versión 9 publicada con OK de Damián). /api/propuesta-evento anota en el CRM «Abrió la propuesta», «Tocó agendar/WhatsApp en la propuesta» y guarda propuesta_url (se vincula por la radiografía de la misma marca); la primera apertura manda mail a la variable AVISO_A (si no está cargada, el historial lo dice). Campo nuevo propuesta_url en la ficha. Pasar a «Propuesta» en el CRM lo hace Damián con Mover cuando la manda.
 
 **3/12, guía corta publicada (OK de Damián):** /guias/que-es-meta-ads-como-funciona (test «¿Qué objetivo de campaña te conviene?»). Enviada a IndexNow y Bing. En «Preguntas de Google», 8 filas Usada con el link.
