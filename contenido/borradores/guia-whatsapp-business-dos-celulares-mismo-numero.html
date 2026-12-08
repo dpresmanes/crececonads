@@ -1,0 +1,119 @@
+<!--{
+"tipo": "guia",
+"slug": "whatsapp-business-dos-celulares-mismo-numero",
+"titulo": "WhatsApp Business en dos celulares con el mismo número: cómo vincularlo y qué no podés hacer",
+"titulo_seo": "WhatsApp Business en dos celulares con el mismo número: cómo vincularlo",
+"descripcion": "Paso a paso para usar tu WhatsApp Business en otro celular o en la compu con el mismo número, cuántos dispositivos podés sumar, qué funciones no andan en los vinculados y qué pasa si querés pasarlo de Android a iPhone.",
+"respuesta": "Sí, se puede. En el segundo celular instalás WhatsApp Business, elegís Vincular como dispositivo adicional y escaneás el código QR desde tu teléfono principal, en Dispositivos vinculados > Vincular un dispositivo. Podés usar hasta cuatro dispositivos vinculados más el teléfono principal (hasta 10 con varios agentes, con Meta Verified o Meta One). En los vinculados no hay estados ni listas de difusión, y tenés que abrir el principal al menos cada 14 días. Pasar los chats de Android a iPhone, en cambio, hoy no se puede en WhatsApp Business.",
+"fecha": "2026-12-08",
+"tag": "WhatsApp Business · Paso a paso",
+"temas": ["WhatsApp Business", "Dispositivos vinculados", "Atención al cliente", "Ventas por WhatsApp"],
+"faq": [
+  ["¿Se puede tener WhatsApp Business en dos celulares con el mismo número?", "Sí. El segundo celular se vincula a tu cuenta como dispositivo adicional, escaneando un código QR desde el teléfono principal. Los dos usan el mismo número y ven los mismos chats. Sin suscripción podés tener hasta cuatro dispositivos vinculados además del principal."],
+  ["¿Se puede duplicar WhatsApp Business?", "La forma que ofrece WhatsApp no es duplicar la app sino vincular dispositivos: otros celulares, la compu (WhatsApp Web o Escritorio) o una tablet con Android usan la misma cuenta. Es la opción oficial y la que te deja ver desde el principal qué dispositivos están conectados."],
+  ["¿Se puede pasar WhatsApp Business de Android a iPhone?", "Los chats no: el Centro de ayuda de WhatsApp aclara que por el momento no es posible transferir los chats de Android a iPhone en la app de WhatsApp Business. Si lo que necesitás es atender desde el iPhone, podés vincularlo como teléfono adicional mientras el Android siga siendo el principal."],
+  ["¿Puedo tener dos WhatsApp Business en el mismo celular?", "Con la función de cambiar de cuenta, no: WhatsApp indica que hoy no está disponible en la app de WhatsApp Business. Esa función, que permite dos cuentas con números distintos en un mismo celular, es de WhatsApp común."],
+  ["¿Por qué no me deja subir estados en WhatsApp Business?", "Si estás en un celular vinculado, es por eso: en los dispositivos vinculados no se pueden agregar ni eliminar estados. Publicalos desde el teléfono principal. Si te pasa en el principal, la causa es otra y conviene revisar el Centro de ayuda."]
+],
+"cta_titulo": "¿Querés ordenar cómo atiende tu equipo el WhatsApp?"
+}-->
+<p><strong>Sí, podés usar WhatsApp Business en dos celulares con el mismo número.</strong> No se duplica la app: el segundo celular se <strong>vincula</strong> a tu cuenta escaneando un código QR desde el teléfono principal. Sin suscripción, la cuenta admite <strong>hasta cuatro dispositivos vinculados y un teléfono principal</strong> a la vez; con varios agentes (Meta Verified o Meta One) llegás a 10. Hay tres cosas que conviene saber antes: en los vinculados no hay estados ni listas de difusión, el principal tiene que abrirse al menos cada 14 días, y si lo que querés es pasar tus chats de Android a iPhone, eso hoy no se puede en WhatsApp Business.</p>
+
+<figure class="viz" id="viz-dos-cel">
+  <span class="viz-k">Ubicate en 3 preguntas</span>
+  <h3>¿Qué necesitás hacer con tu WhatsApp Business?</h3>
+  <p class="sub">Respondé y te digo qué camino te toca y qué límites vas a tener, según el Centro de ayuda de WhatsApp. Nada se guarda ni se envía.</p>
+  <div class="viz-campo"><label>1. ¿Qué querés hacer?</label>
+    <div class="viz-opciones" data-p="obj"><button type="button" data-v="otro">Atender desde otro celular a la vez</button><button type="button" data-v="compu">Atender desde la compu</button><button type="button" data-v="cambio">Pasarlo a un celular nuevo</button><button type="button" data-v="dos">Tener dos números en un celular</button></div></div>
+  <div class="viz-campo" data-q="cuantos" style="margin-top:16px;display:none"><label>2. ¿Cuántos dispositivos querés sumar, además del principal?</label>
+    <div class="viz-opciones" data-p="cuantos"><button type="button" data-v="4">De 1 a 4</button><button type="button" data-v="10">De 5 a 10</button><button type="button" data-v="mas">Más de 10</button></div></div>
+  <div class="viz-campo" data-q="necesita" style="margin-top:16px;display:none"><label>3. Desde esos dispositivos, ¿tienen que publicar estados o mandar listas de difusión?</label>
+    <div class="viz-opciones" data-p="necesita"><button type="button" data-v="si">Sí</button><button type="button" data-v="no">No, solo responder chats</button></div></div>
+  <div class="viz-campo" data-q="pasaje" style="margin-top:16px;display:none"><label>2. ¿De qué celular a qué celular?</label>
+    <div class="viz-opciones" data-p="pasaje"><button type="button" data-v="a2i">De Android a iPhone</button><button type="button" data-v="otro">Otra combinación</button></div></div>
+  <div class="viz-veredicto" id="dc-res" aria-live="polite"><b>Elegí una opción</b><span>y acá aparece qué hacer.</span></div>
+  <p class="viz-nota">Reglas del Centro de ayuda de WhatsApp (dispositivos vinculados, varios agentes, transferir chats y varias cuentas). Los menús pueden cambiar según la versión: verificalo en tu celular.</p>
+</figure>
+<script>
+(() => {
+  const fig = document.getElementById("viz-dos-cel"), box = document.getElementById("dc-res"), r = {};
+  const q = n => fig.querySelector('[data-q="' + n + '"]');
+  const marcar = (g, b) => g.querySelectorAll("button").forEach(x => x.style.cssText = x === b ? "background:var(--blue);border-color:var(--blue);color:#fff" : "");
+  const limpiar = n => { delete r[n]; q(n).querySelectorAll("button").forEach(x => x.style.cssText = ""); };
+  const pinta = (t, d) => { box.innerHTML = "<b>" + t + "</b><span>" + d + "</span>"; (window.dataLayer = window.dataLayer || []).push({ event: "viz_resultado", viz: "whatsapp_dos_celulares", resultado: t }); };
+  const espera = () => { box.innerHTML = "<b>Seguí respondiendo</b><span>y acá aparece qué hacer.</span>"; };
+  function decidir() {
+    const vincula = r.obj === "otro" || r.obj === "compu";
+    const ver = (n, si) => { q(n).style.display = si ? "" : "none"; };
+    ver("cuantos", vincula); ver("necesita", vincula); ver("pasaje", r.obj === "cambio");
+    if (r.obj === "dos") return pinta("Con WhatsApp Business, hoy no", "WhatsApp indica que la función de cambiar de cuenta (dos números en un mismo celular) no está disponible en la app de WhatsApp Business. Existe en WhatsApp común, con un número distinto para cada cuenta.");
+    if (r.obj === "cambio") {
+      if (!r.pasaje) return espera();
+      if (r.pasaje === "a2i") return pinta("Los chats no se pasan de Android a iPhone en Business", "El Centro de ayuda aclara que por ahora no es posible. Si querés atender desde el iPhone sin perder lo que tenés, vinculalo como teléfono adicional y dejá el Android como principal (abrilo al menos cada 14 días).");
+      return pinta("Seguí la guía oficial para tu caso", "WhatsApp tiene un paso a paso distinto para cada combinación de celulares, en «Cómo transferir tu historial de chats». Antes de empezar, confirmá que aplique a WhatsApp Business y no borres nada del celular viejo hasta ver tus chats en el nuevo.");
+    }
+    if (!vincula || !r.cuantos || !r.necesita) return espera();
+    const donde = r.obj === "compu" ? "En la compu abrí WhatsApp Web o Escritorio y escaneá el QR" : "En el otro celular instalá WhatsApp Business, elegí Vincular como dispositivo adicional y escaneá el QR";
+    const extra = r.necesita === "si" ? " Ojo: en los vinculados no podés publicar estados ni crear o ver listas de difusión; eso queda en el teléfono principal." : "";
+    if (r.cuantos === "mas") return pinta("La app no llega a tanto", "El Centro de ayuda documenta hasta 10 dispositivos con varios agentes (Meta Verified o Meta One) y hasta 4 sin suscripción. Con más gente, conviene repartir turnos o mirar otra herramienta." + extra);
+    if (r.cuantos === "10") return pinta("Necesitás varios agentes", "Con Meta Verified o Meta One podés conectar hasta 10 dispositivos, ponerles nombre y asignar chats. Con más de 4 vinculados, las llamadas entran solo en el principal. Puede que la función todavía no esté disponible para tu cuenta." + extra);
+    return pinta("Alcanza con vincular", donde + " desde tu principal: Dispositivos vinculados > Vincular un dispositivo. Con hasta 4 vinculados, las llamadas entran en todos. Abrí el principal al menos cada 14 días." + extra);
+  }
+  fig.querySelectorAll(".viz-opciones").forEach(g => g.addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    if (g.dataset.p === "obj" && r.obj !== b.dataset.v) ["cuantos", "necesita", "pasaje"].forEach(limpiar);
+    r[g.dataset.p] = b.dataset.v; marcar(g, b); decidir();
+  }));
+})();
+</script>
+
+<h2 id="vincular-celular">1. Cómo vincular un segundo celular</h2>
+<p>El camino es el mismo en Android y en iPhone, y el principal puede ser de un sistema y el adicional de otro:</p>
+<ol>
+  <li>En el <strong>segundo celular</strong>, descargá WhatsApp Business, abrilo y tocá <strong>Aceptar y continuar</strong>.</li>
+  <li>Tocá el ícono de <strong>más opciones</strong> y elegí <strong>Vincular como dispositivo adicional</strong>. Va a aparecer un código QR.</li>
+  <li>En tu <strong>teléfono principal</strong>, abrí WhatsApp Business y entrá a <strong>Dispositivos vinculados</strong> &gt; <strong>Vincular un dispositivo</strong> (en Android, desde el ícono de más opciones; en iPhone, desde <strong>Ajustes</strong>).</li>
+  <li>Desbloquealo con huella, cara o el PIN del teléfono si te lo pide.</li>
+  <li>Escaneá el QR del segundo celular. Si salió bien, en sus ajustes vas a ver <strong>«Este es un dispositivo vinculado»</strong>.</li>
+</ol>
+
+<h2 id="vincular-compu">2. Cómo sumarlo en la compu</h2>
+<p>Para WhatsApp Web, Escritorio o una tablet con Android, abrís la app (o la web) en ese dispositivo, aparece un QR y lo escaneás desde el principal en <strong>Dispositivos vinculados</strong> &gt; <strong>Vincular un dispositivo</strong>. En WhatsApp Web también podés tocar <strong>Vincular con el número de teléfono</strong>: escribís tu número, te muestra un código de 8 caracteres y lo cargás en el principal. Según WhatsApp, esa opción con código por ahora es solo para la web.</p>
+
+<h2 id="limites">3. Lo que no podés hacer desde un vinculado</h2>
+<ul>
+  <li><strong>Estados:</strong> no se pueden agregar ni eliminar desde los dispositivos vinculados.</li>
+  <li><strong>Listas de difusión:</strong> no se crean ni se ven en los vinculados.</li>
+  <li><strong>Ubicación en tiempo real:</strong> no se comparte ni se ve.</li>
+  <li><strong>Historial:</strong> WhatsApp reconoce un problema por el que algunos vinculados no muestran hasta un año de chats viejos. El historial completo sigue en el principal.</li>
+  <li><strong>Llamadas:</strong> con hasta 4 vinculados entran en todos; con más de 4, solo en el principal.</li>
+</ul>
+<p>Y dos reglas para que no se te desconecten: los vinculados funcionan aunque el principal esté sin conexión, pero <strong>si no usás el principal por más de 14 días, se cierra la sesión</strong> en todos. Además, WhatsApp desconecta solo un vinculado que pasa 30 días sin usarse.</p>
+
+<h2 id="mas-de-cuatro">4. Si son más de cuatro personas</h2>
+<p>La función de <strong>varios agentes</strong> sube el tope a 10 dispositivos y suma cosas útiles para un equipo: ponerle a cada dispositivo el nombre de quien lo usa, asignar chats y ver qué agente mandó cada mensaje. Se activa desde <strong>Herramientas</strong> &gt; <strong>Suscripciones</strong> y depende de tener Meta Verified o Meta One. Los clientes no ven quién les respondió ni a quién se asignó el chat. Si después cancelás, quedan vinculados solo los cuatro dispositivos activos más recientes.</p>
+
+<h2 id="android-iphone">5. Si querés pasarlo de Android a iPhone</h2>
+<p>Acá la respuesta corta es que <strong>los chats no se pasan</strong>: el Centro de ayuda de WhatsApp dice que por el momento no es posible transferirlos de Android a iPhone en la app de WhatsApp Business (en WhatsApp común sí, con la app Trasladar a iOS). Si tu objetivo es empezar a atender desde el iPhone sin perder el historial, la salida práctica es <strong>vincularlo como teléfono adicional</strong> y mantener el Android como principal. Si de todas formas vas a cambiar de celular, no borres WhatsApp del viejo hasta tener claro qué querés conservar.</p>
+
+<h2 id="ejemplo">Un ejemplo en una tienda online</h2>
+<p>Pensá en una tienda online de ropa donde vos respondés consultas y otra persona arma los pedidos. Con el celular de la tienda como principal y el de esa persona vinculado, los dos ven los mismos chats con el mismo número: quien está libre contesta. Las novedades y promos por estados las publicás vos desde el principal, porque desde el vinculado no se puede. Lo mismo sirve para una inmobiliaria con un agente en la oficina y otro mostrando propiedades: ver <a href="/guias/whatsapp-inmobiliaria-alquileres-verano">cómo preparar el WhatsApp de una inmobiliaria para la temporada</a>.</p>
+
+<h2 id="que-hacer">Qué hacer en tu negocio</h2>
+<ul>
+  <li><strong>Que el principal sea el celular de la empresa,</strong> no el de un empleado: es el que controla quién está vinculado y el que no puede pasar 14 días sin abrirse.</li>
+  <li><strong>Revisá cada tanto Dispositivos vinculados</strong> y cerrá la sesión de los que ya no usan (alguien que dejó de trabajar con vos, una compu que cambiaste).</li>
+  <li><strong>Pónganse de acuerdo en cómo responden.</strong> Si atienden dos o más, armá <a href="/guias/respuestas-rapidas-whatsapp-business">respuestas rápidas</a> para que todos digan lo mismo sobre envíos, pagos y cambios. Te sirve de base <a href="/recursos/plantilla-respuestas-whatsapp">la plantilla de 20 respuestas frecuentes</a>.</li>
+  <li><strong>Si el problema es el horario y no la cantidad de manos,</strong> sumar celulares no alcanza: ahí conviene mirar un agente de IA. Lo comparamos en <a href="/guias/agente-ia-whatsapp-business-meta-o-propio">el agente de Meta o uno propio</a>.</li>
+</ul>
+
+<h2 id="fuentes">Fuentes</h2>
+<ul>
+  <li>WhatsApp: <a href="https://faq.whatsapp.com/647349420360876/" rel="noopener" target="_blank">Información acerca de los dispositivos vinculados en la aplicación WhatsApp Business</a>.</li>
+  <li>WhatsApp: <a href="https://faq.whatsapp.com/878854700132604/" rel="noopener" target="_blank">Cómo vincular un dispositivo con código QR en la aplicación WhatsApp Business</a> (Android y iPhone).</li>
+  <li>WhatsApp: <a href="https://faq.whatsapp.com/777829757305409/" rel="noopener" target="_blank">Cómo vincular un dispositivo con el número de teléfono en la aplicación WhatsApp Business</a>.</li>
+  <li>WhatsApp: <a href="https://faq.whatsapp.com/395911122612120/" rel="noopener" target="_blank">Información sobre la opción de usar varios agentes</a>.</li>
+  <li>WhatsApp: <a href="https://faq.whatsapp.com/686469079565350/" rel="noopener" target="_blank">Cómo transferir los chats de un dispositivo con Android a un iPhone</a>.</li>
+  <li>WhatsApp: <a href="https://faq.whatsapp.com/492167569769444/" rel="noopener" target="_blank">Cómo cambiar de cuenta en WhatsApp</a> (varias cuentas).</li>
+</ul>
+<p>Consultado el 8 de diciembre de 2026. Los nombres de los menús pueden cambiar según la versión de la app: verificalo en tu celular.</p>
