@@ -2,6 +2,55 @@
   "_como_se_usa": "Una entrada por cambio confirmado en una fuente oficial de Meta (✅ en el documento del Vigía). Lo que está 'en observación' no entra. Las más nuevas arriba. Después de editar: python3 tools/build_contenido.py.",
   "novedades": [
     {
+      "fecha": "2026-12-09",
+      "titulo": "Meta puede pedirte que verifiques quién anuncia y quién paga, y limitar tus anuncios si no lo hacés",
+      "que_cambio": "El centro de ayuda de Meta explica que la verificación del anunciante confirma la identidad de las personas y los negocios que publican anuncios. Si tu cuenta la necesita, Meta te avisa en el Administrador de anuncios, en Meta Business Suite y por mail, y puede darte un plazo o pedírtela en el momento. Si es obligatoria o se te pasa el plazo, el rendimiento de tus anuncios puede quedar limitado, los anuncios pueden pausarse y puede que no te deje publicar anuncios nuevos hasta que verifiques. En algunos casos la cuenta queda restringida. Se verifica al anunciante y a quien paga los anuncios, que casi siempre son la misma persona o el mismo negocio: una persona lo hace con su documento oficial, y un negocio con sus datos o con documentos de la empresa. Meta informa el resultado dentro de 2 días hábiles y puede volver a pedirte la verificación más adelante, por ejemplo si cambian los datos del negocio.",
+      "que_hacer": "Entrá a Meta Business Suite, buscá la sección de autorizaciones y verificaciones y mirá en qué estado está tu cuenta. Si te apareció un aviso con fecha, completá la verificación antes de esa fecha. Si no tenés fecha, Meta igual recomienda hacerla antes para que tus anuncios no se corten más adelante. Antes de empezar, tené a mano tu documento o los papeles del negocio. Necesitás tener al menos acceso parcial a la cuenta publicitaria.",
+      "nota": "Según la prensa especializada, en noviembre de 2026 muchas cuentas sin verificar recibieron un aviso de rendimiento limitado con fechas límite antes del Black Friday. Meta no publicó esas fechas: la que vale es la que te muestre tu propia cuenta.",
+      "fuentes": [
+        [
+          "Centro de ayuda de Meta: verificación del anunciante",
+          "https://www.facebook.com/business/help/983527276402621"
+        ],
+        [
+          "Centro de ayuda de Meta: requisitos de verificación para anunciantes",
+          "https://www.facebook.com/business/help/810450577622394"
+        ]
+      ],
+      "slug": "meta-puede-pedirte-que-verifiques-quien-anuncia-y-quien-paga-y"
+    },
+    {
+      "fecha": "2026-12-09",
+      "titulo": "En las campañas de Ventas, Meta puede elegir a qué página de tu tienda manda a cada persona",
+      "herramienta": "Anuncios",
+      "que_cambio": "En los anuncios de campañas de Ventas que llevan a tu sitio web, con una sola imagen o un solo video, hay una opción llamada \"Optimize website destination\". Cuando está activada, Meta decide a qué página de tu sitio manda a cada persona según dónde cree que es más probable que compre: puede ser la página de inicio, la de un producto, una colección u otra página. La opción está dentro de Destino, en \"Personalized destinations\". Meta aclara que la está sumando de a poco, que puede no estar todavía en tu cuenta y que algunas de las funciones de esa sección pueden venir activadas.",
+      "que_hacer": "Cuando crees, dupliques o edites un anuncio de Ventas, andá a Destino, tocá Editar en \"Personalized destinations\" y fijate si \"Optimize website destination\" está activada. Si el anuncio tiene que llevar sí o sí a una página puntual, por ejemplo una promo o un producto específico, apagala. Si te da lo mismo a qué página llegue cada persona, podés dejarla y comparar las ventas.",
+      "fuentes": [
+        [
+          "Centro de ayuda de Meta: cómo optimizar el destino de tu sitio web",
+          "https://www.facebook.com/business/help/1261275665394096"
+        ],
+        [
+          "Centro de ayuda de Meta: sobre los destinos personalizados",
+          "https://www.facebook.com/business/help/1842103166667481"
+        ]
+      ],
+      "slug": "en-las-campanas-de-ventas-meta-puede-elegir-a-que-pagina-de-tu-tienda"
+    },
+    {
+      "fecha": "2026-12-09",
+      "titulo": "En Argentina ya se puede cargar saldo para anuncios con stablecoins",
+      "que_cambio": "Según el centro de ayuda de Meta, los anunciantes de Argentina, Colombia, Filipinas, Tailandia y Estados Unidos pueden cargar saldo en la cuenta publicitaria con stablecoins (USDC o USDT, donde estén disponibles). Vos enviás las stablecoins desde tu billetera, una empresa de pagos externa las convierte a moneda local y Meta acredita el saldo en tu cuenta, que se sigue viendo en dólares o en tu moneda. Sirve solo para cargar saldo: no funciona como una forma de pago aparte. Meta no cobra comisión por esto, pero la billetera o la red pueden cobrar las suyas. Hay que saber tres cosas: las transacciones no se pueden revertir ni reclamar como con una tarjeta, lo que se envía a una dirección o a una red equivocada no se recupera, y si te sobra saldo Meta lo devuelve como crédito para anuncios, no en stablecoins.",
+      "que_hacer": "Si te sirve, entrá a la configuración de pagos de tu cuenta publicitaria, andá a Fondos disponibles, tocá Agregar fondos y elegí la billetera de stablecoins. Antes de confirmar, revisá la dirección, la red y el monto que muestra la pantalla, y mirá qué comisión te cobra tu billetera. Si pagás con tarjeta o con Mercado Pago y te funciona bien, no hace falta cambiar nada.",
+      "fuentes": [
+        [
+          "Centro de ayuda de Meta: usar stablecoins para pagar anuncios en Meta",
+          "https://www.facebook.com/business/help/1014257654650219"
+        ]
+      ],
+      "slug": "en-argentina-ya-se-puede-cargar-saldo-para-anuncios-con-stablecoins"
+    },
+    {
       "fecha": "2026-12-07",
       "titulo": "WhatsApp Business: la app deja de tener las herramientas de pedidos",
       "que_cambio": "Desde el 15 de noviembre de 2026 WhatsApp está quitando las herramientas de pedidos de la app WhatsApp Business: la pestaña Pedidos, crear pedidos para un cliente, aceptar o rechazar carritos con un botón, actualizar el estado del pedido o agregar el seguimiento, y crear cobros directos. Si tenías pedidos aceptados y activos cuando empezó el cambio, podés terminar de gestionarlos con esas herramientas hasta el 28 de diciembre de 2026. Lo que sigue igual: el catálogo, las colecciones y el perfil de empresa. Tus clientes pueden seguir mirando el catálogo y mandándote carritos, que te llegan como mensajes.",
