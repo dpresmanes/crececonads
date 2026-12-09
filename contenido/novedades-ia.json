@@ -2,6 +2,65 @@
   "_como_se_usa": "Una entrada por novedad de IA para pymes confirmada en una fuente oficial (✅ en ceo/VIGIA-IA.md del repo crececonads-sistema). Temas: automatizaciones, agentes que responden solos e IA generativa. Lo que está 'en observación' no entra. Después de editar: python3 tools/build_contenido.py.",
   "novedades": [
     {
+      "fecha": "2026-12-08",
+      "titulo": "ChatGPT: ahora le podés mandar tareas a tu dot por mail (planes Pro y Business)",
+      "que_cambio": "OpenAI avisó el 8 de diciembre que cada dot (el asistente de ChatGPT que sigue trabajando entre una conversación y otra) puede tener su propia dirección de mail. Con eso le mandás una tarea desde tu correo, le reenviás una cadena de mails o un adjunto, o lo ponés en copia en una conversación, y el dot te puede contestar por mail con novedades. No hace falta conectarle tu casilla de Gmail u Outlook: según la ayuda de OpenAI, darle una dirección al dot no le da acceso al resto de tu correo. Planes: se está habilitando en todo el mundo en ChatGPT Pro y Business; para Plus la ayuda dice \"próximamente\"; en Enterprise está en vista previa y viene apagado hasta que lo active un administrador. Cómo funciona: solo la cuenta de ChatGPT dueña del dot le puede dar tareas por mail, y el mensaje tiene que salir de la dirección de esa cuenta. El dot te responde a vos y a quienes estén en Para o en copia, aunque sean de afuera de tu empresa; si le reenviás la cadena solo a él, la respuesta te llega solo a vos. Puede escribirte primero a vos, pero no puede empezar un mail nuevo a otra persona. Si otros responden en la cadena, el dot ignora esos mensajes. Importante: el dot puede mandar la respuesta sin pedirte permiso si pasa una revisión automática. Sus mails llevan una línea que avisa que los escribió una IA, y esa línea no se puede sacar. En cuentas personales y Business vos elegís la parte de la dirección que va antes de la arroba; cada dot tiene una sola dirección y después no se cambia. Hay un límite de envíos por dot (la ayuda no dice cuántos). No está disponible para los dots de equipo, los archivados ni los que corren solo en tu computadora. Privacidad: los mails se tratan como chats con el dot; si tiene la memoria activada, puede recordar datos de la cadena, incluso de otras personas. En cuentas personales fuera de Europa y el Reino Unido, si tenés activada la opción \"Improve the model for everyone\", OpenAI puede usar esas conversaciones para mejorar sus modelos; en Business y Enterprise no se usan para entrenar por defecto. La fuente no informa precio aparte ni lista países uno por uno.",
+      "que_hacer": "Si pagás ChatGPT Pro o Business y ya usás un dot, pedile en el chat que configure su dirección de mail o, desde la web o la app de escritorio, entrá al perfil del dot > Customize > Contact info > Email > Set up. Elegí bien el nombre de la dirección, porque después no se puede cambiar. Probalo primero con algo de bajo riesgo: reenviale solo a él una cadena larga con un proveedor y pedile un resumen, o que compare un presupuesto con la factura. Tené cuidado con ponerlo en copia en mails con clientes: el dot les puede responder a todos sin consultarte. Si querés ver antes lo que va a decir, reenviale la cadena solo a él y pedile que arme un borrador y no lo mande. No le reenvíes datos sensibles de clientes sin pensarlo: lo que le mandás queda como una conversación más con el dot. Si tenés Plus, todavía no está: la ayuda dice que llega próximamente.",
+      "fuentes": [
+        [
+          "Ayuda de OpenAI: ChatGPT Release Notes (08/12/2026)",
+          "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        ],
+        [
+          "Ayuda de OpenAI: mail para tu dot",
+          "https://help.openai.com/articles/20001732"
+        ]
+      ],
+      "slug": "chatgpt-ahora-le-podes-mandar-tareas-a-tu-dot-por-mail-planes-pro-y"
+    },
+    {
+      "fecha": "2026-12-08",
+      "titulo": "Claude Tag sale de beta: Claude trabaja en los canales de Slack de tu equipo (planes Team y Enterprise)",
+      "que_cambio": "Anthropic avisó el 8 de diciembre que Claude Tag en Slack ya está disponible para todos los planes Team y Enterprise, después de la beta pública. Cómo funciona: en un canal de Slack donde se agregó a Claude, cualquiera lo etiqueta con @Claude y le pasa un trabajo; Claude publica en el hilo una lista de pasos, la va actualizando y deja el resultado ahí mismo, a la vista de todo el canal. Los usos que da la documentación: ordenar un canal de pedidos (responde lo que puede, marca los repetidos y deriva el resto), contestar preguntas con los documentos de la empresa (conectando Google Drive, Notion o Confluence), convertir una discusión cerrada en un documento o en tickets, hacer seguimiento de proyectos y aprobaciones, y tareas programadas. No está en los planes individuales (Free, Pro, Max ni Ultra) ni a través de terceros. Lo configura una sola vez un Owner de la organización de Claude en claude.ai/admin-settings/claude-tag, junto con un administrador del espacio de Slack: se instala la app de Claude en Slack, se escribe \"@Claude connect\" en un canal y se pega el código que devuelve (vence a los 15 minutos). Requiere tener activadas las Routines en la organización, y no está disponible para organizaciones con Zero Data Retention, cifrado con claves propias (CMEK) o la configuración HIPAA. Costos: sumar Claude a Slack no agrega un cargo por asiento. El trabajo en canales se cobra por uso contra un saldo que carga la organización, con un tope de gasto mensual que fija el Owner; en el plan Team no corre nada hasta que haya créditos cargados. Según cómo pague la organización, la configuración pide comprar créditos (y el tope se pone después) o elegir el tope en el momento: en ese caso las opciones son US$ 500, 1.000, 2.500, 5.000, sin límite o un monto propio, y viene marcada la de US$ 2.500. Por defecto, cualquier persona del espacio de Slack conectado puede etiquetar a Claude en un canal donde esté, aunque no tenga asiento de Claude; el Owner puede limitarlo a los miembros de la organización de Claude. Los mensajes directos uno a uno corren con la cuenta de Claude de cada persona. Claude arranca sin acceso a ningún sistema de la empresa: cada herramienta se conecta aparte.",
+      "que_hacer": "Si tu equipo trabaja en Slack y tenés Claude Team o Enterprise, probalo en chico. Antes de lanzarlo, elegí vos el tope de gasto mensual: no dejes el que viene marcado sin mirarlo y empezá con el más bajo. Agregá a Claude a un solo canal público para la prueba, por ejemplo el de pedidos internos o el de consultas de clientes que el equipo se reparte. Decidí quién lo puede usar: por defecto es cualquiera del espacio de Slack, y cada pedido gasta del saldo de la empresa. Conectale solo lo que necesita para esa prueba (por ejemplo, la carpeta de Drive con las listas de precios y las políticas) y con permisos de solo lectura. Después de una o dos semanas mirá el gasto por canal en la página de uso de la configuración antes de sumarlo a más canales. Si tenés un plan individual de Claude (Pro o Max), esto no está disponible.",
+      "fuentes": [
+        [
+          "Anthropic: Claude Tag in Slack is now generally available (08/12/2026)",
+          "https://claude.com/changelog/claude-tag-in-slack-is-generally-available"
+        ],
+        [
+          "Documentación de Claude: Work with Claude Tag",
+          "https://claude.com/docs/claude-tag/overview"
+        ],
+        [
+          "Documentación de Claude: Set up Claude Tag",
+          "https://claude.com/docs/claude-tag/admins/setup-overview"
+        ]
+      ],
+      "slug": "claude-tag-sale-de-beta-claude-trabaja-en-los-canales-de-slack-de-tu"
+    },
+    {
+      "fecha": "2026-12-08",
+      "titulo": "Gemini estrena Nano Banana 3: fondos transparentes, edición por objeto y estilos propios para tus imágenes",
+      "que_cambio": "Google presentó el 8 de diciembre Nano Banana 3, su nuevo modelo de imágenes, y rediseñó la parte de imágenes de la app de Gemini. Según Google, se habilita en todo el mundo y lo tienen todos los usuarios de Gemini mayores de 18 años, con límites que cambian según la suscripción (el anuncio no dice cuáles son ni nombra países o idiomas uno por uno). Lo nuevo en la app de Gemini: una galería de plantillas y estilos para arrancar; generar hasta 4 imágenes de una vez (hasta 10 con Google AI Pro y Ultra); estilos propios, que se arman con imágenes de referencia o con colores y tipografías guardados, se aplican nombrándolos con @ en el pedido y se pueden compartir; edición por objeto (el editor reconoce cada elemento de la imagen para cambiarle el estilo, el tamaño o borrarlo sin tocar el resto); e imágenes con fondo transparente, para stickers, íconos y piezas de diseño. Las imágenes salen con la marca de agua SynthID y con credenciales de contenido C2PA, que indican que se hicieron con IA. Para quienes usan Google Workspace, Google Pics también pasa a Nano Banana 3 y suma una galería de ejemplos para reusar, quitar o reemplazar objetos con un clic, edición por capas (separar un objeto, moverlo, cambiarle el tamaño, rotarlo o recortarlo, y volver a integrarlo con sombras y luz naturales) y quitar el fondo con un clic. Eso está en la app de Pics y en Drive, y la mayoría de las funciones de edición también en Presentaciones y Documentos. Planes de Pics: Business Standard y Plus, Enterprise Standard y Plus, Google AI Pro y Ultra, Google AI Pro for Education y AI Expanded Access. En Pics llega desde el 8 de diciembre a los dominios con lanzamiento rápido y desde el 15 de diciembre al resto (de 1 a 3 días para verse). Ojo con el idioma en Pics: el modelo nuevo funciona en todos los idiomas en los que Pics ya generaba imágenes, pero las funciones nuevas por ahora están solo en inglés; Google dice que va a sumar más idiomas pronto.",
+      "que_hacer": "Si hacés vos las piezas de tu negocio, entrá a gemini.google.com/images y probá dos cosas concretas. Primero, el fondo transparente: pedí la imagen de un producto o un ícono sin fondo para pegarlo sobre tus placas, historias o presentaciones. Segundo, armá un estilo con los colores y las tipografías de tu marca y dos o tres piezas tuyas como referencia, y nombralo con @ en cada pedido para que todo salga con la misma línea. Revisá siempre el resultado antes de publicarlo: que el producto se vea como es de verdad, y que el texto, los precios y el logo estén bien. Si la imagen va a un anuncio de Meta, acordate de que tiene sus propias reglas sobre contenido hecho con IA. Si usás Google Pics con Workspace, lo nuevo aparece en estos días; las funciones nuevas están en inglés por ahora, así que si no te aparecen o no te entienden el pedido en español, probá en inglés.",
+      "fuentes": [
+        [
+          "Google: Introducing Nano Banana 3 and a fresh new image experience in Gemini (08/12/2026)",
+          "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+        ],
+        [
+          "Google: Nano Banana 3 brings precise creative control to your images (08/12/2026)",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        ],
+        [
+          "Google Workspace Updates: Google Pics upgrades to Nano Banana 3 (08/12/2026)",
+          "http://workspaceupdates.googleblog.com/2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html"
+        ]
+      ],
+      "slug": "gemini-estrena-nano-banana-3-fondos-transparentes-edicion-por-objeto"
+    },
+    {
       "fecha": "2026-12-07",
       "titulo": "Google Sheets: las mini apps que arma Gemini con tu planilla ya se piden en español",
       "que_cambio": "Sheets canvas es la función de Gemini que convierte los datos de una planilla en mini apps interactivas (tableros, tableros de tareas, calendarios) a partir de un pedido escrito con palabras comunes. Hasta ahora solo funcionaba en inglés. Google avisó el 7 de diciembre que suma 28 idiomas, entre ellos el español (y también portugués y catalán). Lo que cambia: podés describir lo que querés en tu idioma y la mini app sale en el idioma del pedido, con sus títulos, etiquetas y controles. Las fechas, los números y las monedas siguen la configuración regional de la planilla. Los datos de la planilla aparecen tal cual están: no se traducen. También podés seguir pidiendo ajustes en tu idioma. Sheets canvas aparece cuando el idioma de tu cuenta de Google es inglés o uno de los idiomas sumados, y hay que tener activadas las funciones inteligentes de Workspace. Viene activado por defecto para quienes ya tienen Gemini en Sheets. Planes: Google Workspace Business Standard y Plus, Enterprise Standard y Plus, Google AI Pro y Ultra, Google AI Pro for Education y AI Expanded Access. Se habilita de a poco desde el 2 de diciembre y puede tardar hasta 15 días en aparecer. Crear y editar estas mini apps tiene límites de uso por usuario.",
