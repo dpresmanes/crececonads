@@ -82,6 +82,8 @@ fila 30/11 en "Publicada"; IndexNow y Bing avisados).
 
 **27/11, arreglo (OK de Damián, detectado por la sesión 3):** en /radiografia, "Siguiente" mandaba cta_click y disparaba un Contact falso en Meta y el evento clave de GA4; ahora manda su propio evento radiografia_paso2 (sin etiqueta en GTM).
 
+**10/12, guía corta publicada (OK de Damián):** /guias/anuncios-catalogo-meta-ads-tienda-online (test «¿Tu tienda está lista para anuncios de catálogo?»). Primera con el foco acordado el 9/12: Meta Ads para tiendas online hasta marzo. IndexNow y Bing enviados. No usó filas de Preguntas de Google (evidencia del autocompletar).
+
 **9/12, títulos nuevos (OK de Damián):** mejor-dia-hora-publicidad-instagram → «Mejor día y hora para publicidad en Instagram: cuándo conviene programarla»; activar-desactivar-agente-ia-whatsapp-business → «Cómo desactivar o quitar el asistente de IA de WhatsApp Business (Android y iPhone)» (las búsquedas dicen «asistente» y «quitar»). Medir CTR desde el 14/12. Damián pidió indexación de las 5 guías de diciembre el 9/12.
 
 **8/12, dos guías publicadas (OK de Damián):** /guias/whatsapp-business-dos-celulares-mismo-numero (guía corta) y /guias/mensaje-ausencia-whatsapp-business-fiestas (guía semanal del 21/12, publicada con fecha 8/12 para llegar antes del 24). IndexNow y Bing enviados. Calendario fila 21/12 = Publicada con link.
