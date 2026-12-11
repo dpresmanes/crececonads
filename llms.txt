@@ -102,6 +102,7 @@ Página que se actualiza con cada cambio confirmado en fuentes oficiales: https:
 - [El calendario de las 4 semanas de diciembre en una página](https://crececonads.site/recursos/calendario-anuncios-navidad-4-semanas): Qué lanzar, qué no tocar y qué cargar con fecha en cada semana, con el pedido para que la IA te arme los 4 anuncios.
 - [El pedido para responder reseñas con tu tono y 6 respuestas modelo](https://crececonads.site/recursos/pedido-ia-responder-resenas): El pedido listo para copiar, 6 respuestas modelo para los casos que más cuestan y las reglas antes de publicar.
 - [El pedido para armar la guía de regalos y 3 combos desde el archivo del catálogo de tu tienda](https://crececonads.site/recursos/pedido-ia-guia-regalos-catalogo): Cómo preparar el archivo del catálogo, el pedido listo para copiar y cómo revisar la guía y los combos antes de publicarlos.
+- [El paso a paso para cruzar el extracto con tus pedidos y el pedido para que la IA marque solo las diferencias](https://crececonads.site/recursos/pedido-ia-cruzar-transferencias): El paso a paso para preparar los dos archivos, el pedido listo para copiar y qué hacer con cada diferencia.
 <!-- recursos:fin -->
 
 ## Contacto
