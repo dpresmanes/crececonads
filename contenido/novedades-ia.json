@@ -2,6 +2,53 @@
   "_como_se_usa": "Una entrada por novedad de IA para pymes confirmada en una fuente oficial (✅ en ceo/VIGIA-IA.md del repo crececonads-sistema). Temas: automatizaciones, agentes que responden solos e IA generativa. Lo que está 'en observación' no entra. Después de editar: python3 tools/build_contenido.py.",
   "novedades": [
     {
+      "fecha": "2026-12-11",
+      "titulo": "ChatGPT suma GPT-6.3 Astra: ahora le podés subir un video o un audio y preguntarle qué pasa (planes pagos)",
+      "que_cambio": "OpenAI presentó el 11 de diciembre GPT-6.3 Astra, su nuevo modelo principal, y lo empezó a activar de a poco en ChatGPT y en Codex para los planes Plus, Pro, Business, Edu y Enterprise. El anuncio no nombra a los planes Free ni Go. Lo que cambia en el uso de todos los días es que el modelo entiende video y audio: adjuntás una grabación y le hacés preguntas sobre lo que se ve y lo que se escucha. Sirve, por ejemplo, para pedir un resumen con los minutos de cada tema, encontrar en qué momento pasa algo o revisar un tramo puntual. Video: según la ayuda de OpenAI, se aceptan archivos MP4 o WebM de hasta 512 MB, en ChatGPT Work y en Codex, para Plus, Pro, Business y Enterprise. Audio: mismos planes, también en Work y Codex; las notas de versión lo describen en la app de escritorio de ChatGPT. Cómo se elige: en Work, abrís el selector de modelos y elegís GPT-6.3 Astra. OpenAI avisa que el acceso puede ser distinto entre Work y Codex aunque sea la misma cuenta y que, en las cuentas de empresa, depende de lo que haya configurado el administrador. No funciona en los chats temporales. Límites: OpenAI dice que aumenta 3 veces el uso de GPT-6.3 Astra respecto de GPT-6.2 Astra para Plus, Pro y Business; no publica los números. Las fuentes no hablan de un cambio en el precio de los planes de ChatGPT ni nombran países o idiomas: no dicen si hay alguno excluido, y como el despliegue es gradual puede tardar en aparecerte. Ojo con la precisión: OpenAI aclara que puede revisar solo partes de una grabación y pasar por alto hechos breves, movimientos rápidos o texto chico, y que las respuestas, los minutos que marca, el reconocimiento de lo que se dice y la identificación de quién habla pueden estar incompletos o equivocados.",
+      "que_hacer": "Si pagás ChatGPT Plus, Pro o Business, abrí Work, mirá en el selector de modelos si ya te aparece GPT-6.3 Astra y elegilo. Si no aparece todavía, es porque el despliegue va por etapas. Probalo con un caso concreto del negocio: la grabación de una reunión con un cliente para que te arme el resumen y los pendientes, un video de pantalla de un error del sistema para que te diga qué pasó antes del aviso, o el video de un producto para que te proponga textos de venta. Para el audio, empezá una conversación nueva con GPT-6.3 Astra en la app de escritorio y adjuntá el archivo; si no lo acepta, exportalo como WAV. Pedile siempre los minutos y revisá los datos importantes contra la grabación original antes de usarlos: si se le escapa algo, preguntale por un tramo más corto. Subí solo grabaciones que tengas permiso para compartir: si aparecen clientes o empleados, avisales antes. Si usás el plan Free o Go, este cambio todavía no es para vos.",
+      "fuentes": [
+        [
+          "OpenAI: Introducing GPT-6.3 Astra (11/12/2026)",
+          "https://openai.com/index/introducing-gpt-6-3-astra"
+        ],
+        [
+          "Ayuda de OpenAI: notas de versión de ChatGPT (entradas del 11/12/2026)",
+          "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        ],
+        [
+          "Ayuda de OpenAI: Analyze uploaded videos with Video Understanding (formatos, tamaño y límites)",
+          "https://help.openai.com/articles/20001708"
+        ],
+        [
+          "Ayuda de OpenAI: Analyze uploaded audio with Audio Understanding",
+          "https://help.openai.com/articles/20001743"
+        ]
+      ],
+      "slug": "chatgpt-suma-gpt-6-3-astra-ahora-le-podes-subir-un-video-o-un-audio-y"
+    },
+    {
+      "fecha": "2026-12-11",
+      "titulo": "Claude Cowork retira Dispatch: las tareas programadas que creaste ahí dejan de correr y hay que guardar los datos",
+      "que_cambio": "Anthropic avisó el 11 de diciembre que Dispatch, la función de Claude Cowork para mandarle mensajes a Claude desde el celular y que trabajara en tu computadora, quedó retirada para todos. Era una beta limitada. Qué deja de andar, según el aviso y la ayuda de Anthropic: ya no se pueden mandar mensajes a Dispatch ni vincular celulares nuevos, no llegan más sus notificaciones y las tareas programadas que se crearon en Dispatch y seguían en tu computadora dejan de correr. Las tareas que ya habían pasado a la nube siguen funcionando. En la app del celular, la pestaña de Dispatch queda solo para leer los chats viejos. Tus datos no se mudan solos: la memoria y los chats de Dispatch hay que guardarlos a mano. Hay dos opciones, que incluyen la memoria, el historial de chats y la lista de tareas programadas: \"Download files\" (baja un archivo zip; está en todos los planes si tu organización lo permite) y \"Copy to project\" (los copia a un proyecto privado llamado \"Claude Dispatch\"; solo en los planes Pro, Max y Ultra). Las organizaciones con la configuración HIPAA no tienen ninguna de las dos. Plazo: Anthropic dice que esas opciones quedan disponibles por lo menos 30 días desde que te apareció el aviso de retiro; no da una fecha fija. La lista de tareas que se guarda es solo una descripción (qué hacía cada una, cuándo corría y qué carpetas usaba): no incluye las tareas de una sola vez y no vuelve a ejecutar nada. Con qué se reemplaza: con Claude Cowork en la nube, que permite empezar y seguir tareas desde la web, la app de escritorio o el celular, y donde las tareas programadas corren aunque la computadora esté apagada. Las tareas que usan archivos, apps o el navegador de tu computadora siguen necesitando la app de escritorio abierta. Anthropic también menciona la nueva versión de los proyectos (beta), que se está activando de a poco, y aclara que ninguno de los dos reemplazos hace exactamente lo mismo que Dispatch. Las fuentes no listan países ni hablan de cambios de precio.",
+      "que_hacer": "Si usabas Dispatch, hacé esto ahora y no esperes al final del plazo. Abrí Claude Desktop en la misma computadora que usabas con Dispatch, con la misma cuenta, y andá a Settings > Desktop app. Buscá la tarjeta \"Dispatch is going away\" y elegí \"Download files\" o, si tenés Pro, Max o Ultra, \"Copy to project\". Después abrí la lista de tareas que guardaste y fijate cuáles eran importantes para el negocio (un informe semanal, un control de mails, un recordatorio): esas ya no están corriendo. Antes de armarlas de nuevo en Claude Cowork, revisá tus tareas programadas actuales para no duplicar las que ya habían pasado a la nube. Si una tarea usaba archivos o programas de tu computadora, tené en cuenta que necesita Claude Desktop abierto para funcionar. Para seguir mandando trabajo desde el celular, actualizá la app de Claude y usá la opción Cowork en el cuadro de mensaje. Si nunca usaste Dispatch, este cambio no te afecta.",
+      "fuentes": [
+        [
+          "Anthropic: Dispatch in Claude Cowork is now retired (11/12/2026)",
+          "https://claude.com/changelog/dispatch-is-now-retired"
+        ],
+        [
+          "Ayuda de Anthropic: Assign tasks from anywhere in Claude Cowork (qué deja de funcionar y cómo guardar los datos)",
+          "https://support.claude.com/en/articles/13947068-assign-tasks-from-anywhere-in-claude-cowork"
+        ],
+        [
+          "Ayuda de Anthropic: Use Claude Cowork on web, desktop, and mobile",
+          "https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile"
+        ]
+      ],
+      "guia": "herramientas-automatizar-procesos-ia",
+      "slug": "claude-cowork-retira-dispatch-las-tareas-programadas-que-creaste-ahi"
+    },
+    {
       "fecha": "2026-12-10",
       "titulo": "Claude Duet sale de la vista previa: un agente que revisa tu mail y tu agenda y arranca tareas sin que se lo pidas (planes pagos, disponible en Argentina)",
       "que_cambio": "Anthropic avisó el 10 de diciembre que Claude Duet salió de la vista previa de investigación y ya no tiene lista de espera. Claude Duet es una app aparte donde le escribís a Claude como a una persona, en una sola conversación continua, y Claude puede empezar el trabajo antes de que se lo pidas: revisa cada pocas horas las apps que le conectaste (mail, calendario, documentos, Slack y otras), manda cada mañana un resumen con las prioridades del día, avisa qué es urgente y qué puede esperar, sigue los temas que quedaron sin respuesta y deja borradores listos para que los revises. Trabaja en una computadora y un navegador propios en la nube, así que sigue aunque cierres la app; en los sitios que no tienen conector usa ese navegador, y vos podés ver lo que hace y tomar el control en cualquier momento. Tiene una pestaña Tasks con las tareas en curso, las guardadas y las terminadas. Dónde y para quién: iPhone, Android, Mac y web (claude.ai/duet), para los planes Pro, Max, Ultra y Team. La ayuda de Anthropic dice que está en 153 países y Argentina figura en la lista; lo que cuenta es el país donde se factura el plan. Todavía no está en el Espacio Económico Europeo, el Reino Unido ni Suiza. El plan Free no lo tiene y en Enterprise es una beta privada que se pide al equipo de ventas. En Team se activa solo el 17 de diciembre de 2026, salvo que un Owner lo active antes o elija dejarlo apagado. Precio: no tiene costo aparte, pero usa los mismos límites de uso de tu plan. El trabajo que hace por su cuenta (el resumen de la mañana y las revisiones) cuenta para el límite semanal y no para el de cinco horas, así que podés llegar al límite semanal antes que usando solo el chat. Permisos: según Anthropic está diseñado para pedirte aprobación antes de acciones importantes, como mandar un mail o hacer una compra, pero no siempre pregunta: puede hacer cambios chicos sin consultar (guardar un borrador de mail, agregar un evento sin invitados) y las tareas que le programaste corren solas. Antes de pagar pregunta siempre. Las compras con Link y Shop Pay son solo para Pro, Max y Ultra en Estados Unidos. No hace llamadas ni manda mensajes de texto a otras personas, y no ve los archivos de tu computadora salvo los que le pases. Anthropic avisa que puede equivocarse (leer mal una conversación o juzgar mal qué es urgente) y que el contenido que lee, como mails y páginas web, puede traer instrucciones para engañarlo.",
