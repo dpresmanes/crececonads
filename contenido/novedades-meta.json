@@ -2,6 +2,24 @@
   "_como_se_usa": "Una entrada por cambio confirmado en una fuente oficial de Meta (✅ en el documento del Vigía). Lo que está 'en observación' no entra. Las más nuevas arriba. Después de editar: python3 tools/build_contenido.py.",
   "novedades": [
     {
+      "fecha": "2026-12-14",
+      "titulo": "Reglas de valor por ubicación: ahora el ajuste tiene un tope más bajo",
+      "que_cambio": "Las reglas de valor le dicen a Meta cuánto más (o cuánto menos) vale para tu negocio un resultado que viene de cierta edad, género, lugar, dispositivo o ubicación, y Meta ajusta la puja según eso. El centro de ayuda de Meta ahora separa los topes: por público o por lugar de conversión podés subir la puja hasta un 1.000 % o bajarla hasta un 90 %, pero por ubicación (por ejemplo, Reels, Stories o el feed) solo podés subirla hasta un 300 % o bajarla hasta un 50 %. Siguen sin funcionar con la estrategia de objetivo de ROAS ni con el límite de puja.",
+      "que_hacer": "Si usás reglas de valor para pagar menos en alguna ubicación que no te vende, revisá que el porcentaje no pase del 50 %. Si necesitás que tus anuncios directamente no salgan en una ubicación, usá las exclusiones de ubicación de la configuración de la cuenta en lugar de una regla de valor. Y como siempre con las reglas de valor: empezá con ajustes chicos y mirá el costo por resultado, que puede subir.",
+      "nota": "Según la prensa especializada, hasta principios de diciembre de 2026 el tope para bajar la puja por ubicación también era del 90 %; Meta no publicó la fecha del cambio.",
+      "fuentes": [
+        [
+          "Centro de ayuda de Meta: información sobre las reglas de valor",
+          "https://www.facebook.com/business/help/535014515741813"
+        ],
+        [
+          "Centro de ayuda de Meta: cómo configurar reglas de valor",
+          "https://www.facebook.com/business/help/1172579563848778"
+        ]
+      ],
+      "slug": "reglas-de-valor-por-ubicacion-ahora-el-ajuste-tiene-un-tope-mas-bajo"
+    },
+    {
       "fecha": "2026-12-09",
       "titulo": "Meta puede pedirte que verifiques quién anuncia y quién paga, y limitar tus anuncios si no lo hacés",
       "que_cambio": "El centro de ayuda de Meta explica que la verificación del anunciante confirma la identidad de las personas y los negocios que publican anuncios. Si tu cuenta la necesita, Meta te avisa en el Administrador de anuncios, en Meta Business Suite y por mail, y puede darte un plazo o pedírtela en el momento. Si es obligatoria o se te pasa el plazo, el rendimiento de tus anuncios puede quedar limitado, los anuncios pueden pausarse y puede que no te deje publicar anuncios nuevos hasta que verifiques. En algunos casos la cuenta queda restringida. Se verifica al anunciante y a quien paga los anuncios, que casi siempre son la misma persona o el mismo negocio: una persona lo hace con su documento oficial, y un negocio con sus datos o con documentos de la empresa. Meta informa el resultado dentro de 2 días hábiles y puede volver a pedirte la verificación más adelante, por ejemplo si cambian los datos del negocio.",
