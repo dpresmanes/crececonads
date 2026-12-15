@@ -82,6 +82,8 @@ fila 30/11 en "Publicada"; IndexNow y Bing avisados).
 
 **27/11, arreglo (OK de Damián, detectado por la sesión 3):** en /radiografia, "Siguiente" mandaba cta_click y disparaba un Contact falso en Meta y el evento clave de GA4; ahora manda su propio evento radiografia_paso2 (sin etiqueta en GTM).
 
+**15/12 (OK de Damián):** guías /guias/biblioteca-anuncios-meta-competencia y /guias/pausar-publicidad-instagram-fiestas (semanal del 28/12, publicada con fecha 15/12). IndexNow y Bing enviados; Calendario fila 28/12 = Publicada. CRM: origen nuevo «ia» (IA: ChatGPT, Gemini…) en api/_crm.js y en el filtro y la ficha. Primera señal de IA: el 12/12 entró una visita desde chatgpt.com (GA4) y el 15/12 un lead por WhatsApp contó que ChatGPT recomendó a Damián para publicidad cerca de Banfield.
+
 **10/12, guía corta publicada (OK de Damián):** /guias/anuncios-catalogo-meta-ads-tienda-online (test «¿Tu tienda está lista para anuncios de catálogo?»). Primera con el foco acordado el 9/12: Meta Ads para tiendas online hasta marzo. IndexNow y Bing enviados. No usó filas de Preguntas de Google (evidencia del autocompletar).
 
 **9/12, títulos nuevos (OK de Damián):** mejor-dia-hora-publicidad-instagram → «Mejor día y hora para publicidad en Instagram: cuándo conviene programarla»; activar-desactivar-agente-ia-whatsapp-business → «Cómo desactivar o quitar el asistente de IA de WhatsApp Business (Android y iPhone)» (las búsquedas dicen «asistente» y «quitar»). Medir CTR desde el 14/12. Damián pidió indexación de las 5 guías de diciembre el 9/12.
