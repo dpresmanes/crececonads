@@ -1,0 +1,164 @@
+<!--{
+"tipo": "guia",
+"slug": "pausar-publicidad-instagram-fiestas",
+"titulo": "¿Pausar la publicidad en Instagram en las fiestas? Si te cobran, qué se pierde y cómo volver en enero",
+"titulo_seo": "Si pauso la publicidad en Instagram, ¿me cobran? Fiestas y enero",
+"descripcion": "Qué pasa si pausás tus anuncios de Meta entre el 24/12 y el 1/1: cuándo te cobran, cuándo vuelve la fase de aprendizaje, si conviene bajar el presupuesto y cómo dejar listo enero. Con las reglas del centro de ayuda de Meta.",
+"respuesta": "Si pausás un anuncio, Meta deja de gastar desde ese momento, pero te puede llegar un cobro después: es por lo que se gastó antes de la pausa. Lo que sí se pierde es el aprendizaje si la pausa dura mucho: según Meta, un conjunto de anuncios pausado 7 días o más vuelve a la fase de aprendizaje cuando lo reactivás. Para una tienda online, en general conviene una pausa corta (menos de 7 días) o bajar el presupuesto con moderación antes que apagar todo del 24 al 4 de enero, y dejar cargado con fecha de inicio el anuncio de enero.",
+"fecha": "2026-12-28",
+"tag": "Meta Ads · Fiestas",
+"temas": ["Publicidad en Instagram", "Meta Ads", "Presupuesto", "Fase de aprendizaje", "Fiestas"],
+"faq": [
+  ["Si pauso una publicidad en Instagram, ¿me cobran?", "No por los días en que está pausada: Meta explica que podés frenar un anuncio, y que deje de sumar gastos, en cualquier momento. Pero te puede llegar una factura después de pausarlo. Según Meta, ese cobro es solo por lo que se gastó antes de que el anuncio dejara de salir, y no quiere decir que el anuncio volvió a andar. Pasa porque Meta cobra cuando llegás a tu umbral de pago o en tu fecha de facturación mensual."],
+  ["¿Cuántos días puedo pausar sin perder el aprendizaje?", "Meta pone como cambio importante pausar un conjunto de anuncios 7 días o más: al reactivarlo, vuelve a la fase de aprendizaje. Una pausa más corta no está en esa lista, aunque Meta aclara que todo cambio afecta un poco la entrega. Si pausás el 24 a la noche y reactivás antes del 31, quedás debajo de los 7 días."],
+  ["¿Es mejor bajar el presupuesto que pausar?", "Depende de lo que pase en tu tienda esos días. Bajar el presupuesto mantiene el anuncio activo, pero Meta aclara que un cambio grande de presupuesto puede volver a mandar el conjunto a la fase de aprendizaje y uno chico, en general, no. Meta no da un porcentaje exacto: si bajás, que sea un cambio moderado y de una sola vez, no todos los días."],
+  ["Si pauso y reactivo, ¿el anuncio vuelve a revisión?", "Pausar y reactivar no figura entre los cambios que mandan un anuncio a revisión. Según Meta, lo que dispara una nueva revisión es cambiar la segmentación, el creativo (imagen, texto, link o video), la optimización o el evento de facturación. Cambiar el presupuesto o la programación no la dispara."],
+  ["Promocioné la publicación desde la app de Instagram, ¿la puedo pausar?", "En la ayuda de Meta, desde la app de Instagram figura la opción de finalizar el anuncio, no de pausarlo. Además, desde la app solo se puede subir el presupuesto de un anuncio activo: para bajarlo hay que finalizarlo y crear uno nuevo, que vuelve a pasar por revisión. Si querés pausar y reactivar, conviene manejar el anuncio desde el Administrador de anuncios."]
+],
+"cta_titulo": "¿Querés que revisemos tus anuncios antes de cortar por las fiestas?"
+}-->
+<p>“Si pauso la publicidad de Instagram en las fiestas, ¿me cobran igual?” La respuesta corta: <strong>mientras está pausada, no gasta</strong>, pero te puede llegar un cobro después, que es por lo que se gastó antes de la pausa. Lo que de verdad se pierde con una pausa larga es otra cosa: según Meta, un conjunto de anuncios pausado <strong>7 días o más</strong> vuelve a la fase de aprendizaje cuando lo reactivás. Por eso, en una tienda online, apagar todo del 24 de diciembre al 4 de enero suele ser la peor de las opciones: la pausa corta, bajar el presupuesto con moderación o dejarlo andar suelen costar menos, y el anuncio de enero conviene dejarlo cargado con fecha de inicio.</p>
+<p>Acá tenés qué pasa con tu cuenta en cada caso, con las reglas del centro de ayuda de Meta, para que decidas con tu tienda y no por miedo al gasto. Nada de esto garantiza ventas: es cómo cortar unos días sin pagar el costo de volver de cero.</p>
+
+<figure class="viz" id="viz-pausa-fiestas">
+  <span class="viz-k">Tu caso en 3 pasos</span>
+  <h3>¿Qué le pasa a tu anuncio si cortás en las fiestas?</h3>
+  <p class="sub">Elegí dónde lo creaste, qué pensás hacer y las fechas. Te muestro qué dice Meta para tu caso. Nada se guarda ni se envía.</p>
+  <div class="viz-campo"><label>1. ¿Dónde creaste el anuncio?</label>
+    <div class="viz-opciones" data-p="donde"><button type="button" data-v="admin">En el Administrador de anuncios</button><button type="button" data-v="app">Lo promocioné desde la app de Instagram</button></div></div>
+  <div class="viz-campo" style="margin-top:16px"><label>2. ¿Qué pensás hacer en las fiestas?</label>
+    <div class="viz-opciones" data-p="plan"><button type="button" data-v="pausar">Pausarlo</button><button type="button" data-v="bajar">Bajar el presupuesto</button><button type="button" data-v="igual">Dejarlo igual</button><button type="button" data-v="cambiar">Cambiar el anuncio o el público</button></div></div>
+  <div class="viz-grid" id="pf-fechas" style="margin-top:16px">
+    <div class="viz-campo"><label for="pf-desde">3. Lo pauso el</label><select id="pf-desde"></select></div>
+    <div class="viz-campo"><label for="pf-hasta">Lo reactivo el</label><select id="pf-hasta"></select></div>
+  </div>
+  <div class="viz-res" id="pf-num">
+    <div><b id="pf-dias">–</b><span>días en pausa</span></div>
+    <div><b class="azul" id="pf-feriados">–</b><span>feriados nacionales en el medio (25/12 y 1/1)</span></div>
+  </div>
+  <div class="viz-veredicto" id="pf-res" aria-live="polite"><b>Elegí las opciones</b><span>y acá aparece qué pasa con tu anuncio, según Meta.</span></div>
+  <p class="viz-nota">Reglas de Meta: pausar un conjunto 7 días o más reinicia el aprendizaje al reactivarlo; un cambio grande de presupuesto puede reiniciarlo; cambiar creativo o segmentación lo reinicia y manda el anuncio a revisión (la mayoría se revisa en 24 horas). Feriados inamovibles: Ley 27.399.</p>
+</figure>
+<script>
+(() => {
+  const $ = id => document.getElementById(id), r = {}, box = $("pf-res");
+  const base = new Date(2026, 11, 20), dias = [];
+  for (let i = 0; i <= 21; i++) { const d = new Date(base); d.setDate(base.getDate() + i); dias.push(d); }
+  const sem = ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"];
+  const txt = d => sem[d.getDay()] + " " + d.getDate() + "/" + (d.getMonth() + 1);
+  const css = "background:var(--night);border:1px solid var(--edge);border-radius:10px;color:var(--text);font:500 16px var(--body);padding:10px 12px;width:100%;max-width:100%";
+  [["pf-desde", 4], ["pf-hasta", 15]].forEach(([id, def]) => {
+    const s = $(id); s.style.cssText = css;
+    dias.forEach((d, i) => { const o = document.createElement("option"); o.value = i; o.textContent = txt(d); if (i === def) o.selected = true; s.appendChild(o); });
+    s.addEventListener("change", decidir);
+  });
+  const marcar = (g, b) => g.querySelectorAll("button").forEach(x => x.style.cssText = x === b ? "background:var(--blue);border-color:var(--blue);color:#fff" : "");
+  function decidir() {
+    const a = +$("pf-desde").value, b = +$("pf-hasta").value, n = b - a;
+    const conPausa = r.plan === "pausar";
+    $("pf-fechas").style.display = conPausa || !r.plan ? "" : "none";
+    $("pf-num").style.display = conPausa || !r.plan ? "" : "none";
+    let fer = 0;
+    for (let i = a; i < b; i++) { const d = dias[i]; if ((d.getMonth() === 11 && d.getDate() === 25) || (d.getMonth() === 0 && d.getDate() === 1)) fer++; }
+    $("pf-dias").textContent = n > 0 ? n : "–"; $("pf-feriados").textContent = n > 0 ? fer : "–";
+    if (!r.donde || !r.plan) return;
+    let t, d;
+    if (r.donde === "app" && (r.plan === "pausar" || r.plan === "bajar")) {
+      t = "Desde la app, la opción es finalizar, no pausar";
+      d = "En la ayuda de Meta, desde la app de Instagram se puede finalizar el anuncio y solo subir el presupuesto de uno activo. Para bajarlo o retomarlo en enero vas a tener que crear uno nuevo, que pasa por revisión y arranca a aprender de cero. Si querés pausar y reactivar, manejalo desde el Administrador de anuncios.";
+    } else if (r.plan === "pausar") {
+      if (n <= 0) { t = "Revisá las fechas"; d = "El día en que lo reactivás tiene que ser posterior al día en que lo pausás."; }
+      else if (n >= 7) { t = n + " días: vuelve a la fase de aprendizaje"; d = "Meta toma una pausa de 7 días o más como cambio importante: al reactivarlo, el conjunto vuelve a aprender y los resultados suelen ser menos estables al principio. Si podés, acortá la pausa a menos de 7 días o dejalo con menos presupuesto. Mientras está pausado no suma gastos; si te llega un cobro, es por lo gastado antes."; }
+      else { t = n + " días: no está entre los cambios importantes"; d = "Una pausa de menos de 7 días no figura en la lista de Meta de cambios que reinician el aprendizaje, aunque todo cambio afecta algo la entrega. Mientras está pausado no suma gastos; si te llega un cobro en esos días, es por lo gastado antes de la pausa. Reactivar no manda el anuncio a revisión."; }
+    } else if (r.plan === "bajar") {
+      t = "Bajalo una vez y con moderación";
+      d = "Según Meta, un cambio chico de presupuesto en general no reinicia el aprendizaje y uno grande puede hacerlo (Meta no da un porcentaje exacto). Cambiar el presupuesto no manda el anuncio a revisión. Si lo cambiás a mitad de semana, Meta recalcula el tope para los días que quedan hasta el sábado.";
+    } else if (r.plan === "igual") {
+      t = "Meta ya reparte el gasto según las oportunidades";
+      d = "Con presupuesto diario, Meta puede gastar hasta 75 % más los días con mejores oportunidades y menos los otros, sin pasar de 7 veces el diario en la semana (de domingo a sábado). Dejarlo igual tiene sentido si podés despachar y responder esos días; si no, revisá qué promete el anuncio.";
+    } else {
+      t = "Es un cambio importante: revisión y aprendizaje";
+      d = "Cambiar el creativo o la segmentación manda el anuncio a revisión (la mayoría se revisa en 24 horas, a veces más) y hace volver el conjunto a la fase de aprendizaje. Si querés un anuncio distinto para enero, cargalo antes como anuncio nuevo con fecha de inicio, en vez de editar el que está andando en plenas fiestas.";
+    }
+    box.innerHTML = "<b>" + t + "</b><span>" + d + "</span>";
+    (window.dataLayer = window.dataLayer || []).push({ event: "viz_resultado", viz: "pausa_fiestas", resultado: t });
+  }
+  document.querySelectorAll("#viz-pausa-fiestas .viz-opciones").forEach(g => g.addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return; r[g.dataset.p] = b.dataset.v; marcar(g, b); decidir();
+  }));
+  decidir();
+})();
+</script>
+
+<h2 id="me-cobran">1. Si pausás, ¿te cobran?</h2>
+<p>Pausar (en el Administrador de anuncios, “desactivar”) le dice al sistema que deje de entregar el anuncio. Meta aclara que puede tardar unos minutos y que desactivar no borra nada: la campaña, los conjuntos y los anuncios quedan guardados para volver a prenderlos.</p>
+<p>Lo que confunde es el cobro. Según Meta, <strong>podés frenar un anuncio y que deje de sumar gastos en cualquier momento</strong>, pero te puede llegar una factura después. Esa factura es solo por lo que se gastó antes de la pausa y no quiere decir que el anuncio volvió a salir. Pasa por cómo cobra Meta cuando pagás con tarjeta o PayPal:</p>
+<ul>
+  <li><strong>Umbral de pago:</strong> cada vez que lo gastado llega a ese monto, te cobran.</li>
+  <li><strong>Fecha de facturación mensual:</strong> ese día te cobran lo que quedó pendiente, aunque no hayas llegado al umbral.</li>
+</ul>
+<p>Si pausás el 24 y el 28 ves un cobro, lo más probable es que sea lo acumulado antes. Para confirmarlo, mirá en la configuración de pagos qué período cubre. Si pagás con saldo prepago, como Mercado Pago, el gasto se descuenta del saldo cargado: en la guía de <a href="/guias/como-pagar-publicidad-instagram-argentina">cómo pagar la publicidad en Instagram en Argentina</a> está la diferencia entre los dos sistemas.</p>
+<p>Un detalle más: si al volver no podés reactivar el anuncio, Meta sugiere revisar si llegaste al límite de gasto de la cuenta o si hay un problema con el medio de pago. Cuando se alcanza ese límite, los anuncios se frenan aunque en el Administrador sigan figurando como activos.</p>
+
+<h2 id="que-se-pierde">2. Qué se pierde: la fase de aprendizaje</h2>
+<p>Cada vez que creás un conjunto de anuncios o le hacés un cambio importante, Meta lo pone en <strong>fase de aprendizaje</strong>: el sistema prueba cómo entregarlo, los resultados son menos estables y el costo por resultado suele ser más alto. Según Meta, un conjunto suele salir de esa fase después de unos 50 resultados en la semana posterior al último cambio importante. En una tienda online, donde el resultado suele ser una compra, juntar esos resultados lleva su tiempo.</p>
+<p>Estos son los cambios que Meta considera importantes, los que hacen volver a aprender:</p>
+<ul>
+  <li>Cualquier cambio en la segmentación o en el creativo.</li>
+  <li>Cambiar el evento de optimización.</li>
+  <li>Sumar un anuncio nuevo al conjunto.</li>
+  <li><strong>Pausar el conjunto 7 días o más</strong>: vuelve a aprender cuando lo reactivás.</li>
+</ul>
+<p>Y estos <strong>pueden</strong> reiniciarlo o no, según el tamaño del cambio: el presupuesto, el límite de gasto del conjunto y el objetivo de costo o de ROAS. Meta da un ejemplo claro: pasar de 100 a 101 no debería reiniciar el aprendizaje; pasar de 100 a 1000 puede hacerlo.</p>
+<p>Llevado al calendario: si pausás el jueves 24 a la noche y reactivás el lunes 4 de enero, son 11 días. Arrancás enero con el conjunto aprendiendo otra vez, justo cuando querés que venda. Si reactivás el martes 29 o el miércoles 30, quedás por debajo de los 7 días.</p>
+
+<h2 id="pausar-bajar-o-dejar">3. Pausar, bajar o dejar igual: cómo decidir</h2>
+<p>El 25 de diciembre y el 1 de enero son feriados nacionales inamovibles (Ley 27.399); en este cierre de año caen viernes. Pero que sean feriados no quiere decir que nadie compre: la tienda online sigue abierta. La pregunta útil es otra: <strong>¿podés cumplir lo que promete el anuncio esos días?</strong></p>
+<ul>
+  <li><strong>Dejalo igual</strong> si podés despachar o, al menos, tomar pedidos y avisar bien cuándo salen. Con presupuesto diario, Meta no gasta lo mismo todos los días: puede gastar hasta 75 % más los días con mejores oportunidades y menos los otros, sin pasar de 7 veces el diario en la semana, que para Meta va de domingo a sábado. No hace falta apagar el 25 “porque nadie compra”: el sistema ya mueve el gasto según lo que encuentra.</li>
+  <li><strong>Bajá el presupuesto</strong> si vas a despachar más lento o atender menos. Hacelo una sola vez y con moderación, no todos los días: cambiar el presupuesto no manda el anuncio a revisión, pero un cambio grande puede reiniciar el aprendizaje. Si lo cambiás a mitad de semana, Meta recalcula el tope de gasto para los días que quedan hasta el sábado.</li>
+  <li><strong>Pausá corto</strong> si de verdad no podés atender, por ejemplo del 24 a la noche al 28 o al 29. Menos de 7 días no figura entre los cambios importantes. Antes de pausar, dejá avisado en WhatsApp: en la guía de <a href="/guias/mensaje-ausencia-whatsapp-business-fiestas">mensaje de ausencia para las fiestas</a> está el paso a paso.</li>
+  <li><strong>Pausá largo</strong> solo si vas a cerrar la tienda o cambiar todo en enero. Asumí que al volver el conjunto aprende de nuevo.</li>
+</ul>
+<p>Lo que conviene evitar en estos días es <strong>editar el anuncio que está andando</strong>: cambiar la imagen, el texto o el público lo manda a revisión y lo hace volver a aprender, todo junto en la semana con menos margen. Y si lo que te preocupa es el gasto total, hay una herramienta más prolija que prender y apagar: el límite de gasto de la cuenta, que frena todos los anuncios cuando se llega al monto que elegiste.</p>
+<p>Si querés subir el presupuesto en días puntuales en lugar de bajarlo, eso está en la guía de <a href="/guias/mejor-dia-hora-publicidad-instagram">qué día y a qué hora conviene pagar publicidad</a>, con la programación del presupuesto.</p>
+
+<h2 id="desde-la-app">4. Si promocionaste desde la app de Instagram</h2>
+<p>Acá cambia la cosa. En la ayuda de Meta, para los anuncios creados con el botón Promocionar de la app, la opción que figura es <strong>finalizar</strong> el anuncio, no pausarlo. Cuando lo finalizás, pasa a tus anuncios anteriores y seguís viendo sus estadísticas. Además, desde la app solo se puede <strong>subir</strong> el presupuesto o extender la duración de un anuncio activo; para bajarlo, hay que finalizarlo y crear uno nuevo.</p>
+<p>En la práctica: si promocionaste desde el celular y querés cortar en las fiestas, finalizarlo y crear otro en enero es empezar de cero, con revisión y aprendizaje. Si vas a anunciar de forma seguida, conviene manejar los anuncios desde el Administrador de anuncios. En la guía de <a href="/guias/como-promocionar-publicacion-instagram">cómo promocionar una publicación en Instagram</a> están las diferencias entre cada forma.</p>
+
+<h2 id="volver-en-enero">5. Cómo volver en enero sin perder días</h2>
+<p>Volver no es solo prender el botón. Tres cosas que ayudan:</p>
+<ol>
+  <li><strong>Si vas a reactivar el mismo anuncio</strong>, hacelo en cuanto puedas atender: cuanto más corta la pausa, menos riesgo de que vuelva a aprender. Reactivar no lo manda a revisión.</li>
+  <li><strong>Si en enero querés un anuncio distinto</strong> (otra oferta, otra colección), cargalo antes de cortar como anuncio nuevo y con <strong>fecha de inicio</strong>. Según Meta, la mayoría de los anuncios se revisa en 24 horas, aunque a veces tarda más; un anuncio programado pasa la revisión y no se entrega hasta la fecha que elegiste. Así no dependés de que te lo aprueben el 2 de enero.</li>
+  <li><strong>No cambies todo junto al volver.</strong> Si reactivás, cambiás el creativo, el público y el presupuesto el mismo día, no vas a saber qué funcionó y vas a sumar aprendizaje sobre aprendizaje.</li>
+</ol>
+<p>Si el anuncio no aparece después de reactivarlo, en la guía de <a href="/guias/publicidad-instagram-no-aparece">qué revisar si pagaste publicidad y no aparece</a> están los estados de entrega y qué hacer con cada uno. Y si vas a querer escalar una vez que vuelva a vender, los pasos están en <a href="/guias/escalar-ventas-tienda-online-meta-ads">cómo escalar las ventas de tu tienda con Meta Ads</a>.</p>
+
+<h2 id="ejemplo">6. Un ejemplo de tienda online</h2>
+<p>Una tienda de ropa cierra el depósito del 24 al 27 y vuelve a despachar el lunes 28. Su primera idea era apagar todo el 23 y prender el 4 de enero “para no gastar en días muertos”. Con lo que vimos, decide distinto: deja la campaña de ventas andando hasta el 24 a la tarde, la pausa esa noche y la reactiva el lunes 28 a la mañana, con menos de 7 días de pausa. Antes de cortar, avisa en la web y en el mensaje de ausencia cuándo salen los pedidos, y deja cargado con fecha de inicio el anuncio de su promo de enero, para que pase la revisión mientras está de vacaciones. No sabe cuánto va a vender esos días, pero no empieza enero de cero.</p>
+
+<h2 id="que-hacer">Qué hacer en tu negocio</h2>
+<ul>
+  <li><strong>Pausar no te cobra los días pausados.</strong> Si llega un cobro después, es por lo gastado antes: miralo en la configuración de pagos.</li>
+  <li><strong>Contá los días.</strong> Pausar 7 días o más hace volver a aprender. Si podés, que la pausa sea más corta.</li>
+  <li><strong>Antes de apagar, preguntate si podés cumplir.</strong> Si podés despachar y responder, dejalo andar o bajá el presupuesto una vez, con moderación.</li>
+  <li><strong>No edites el anuncio en plenas fiestas.</strong> Creativo y público nuevos van en un anuncio nuevo, cargado antes y con fecha de inicio.</li>
+  <li><strong>Si promocionaste desde la app,</strong> sabé que ahí se finaliza, no se pausa.</li>
+  <li><strong>Revisá los resultados al volver</strong> con <a href="/recursos/metricas-meta-ads-en-10-minutos">la lista de métricas en 10 minutos</a> antes de tocar nada.</li>
+</ul>
+<p>Para lo que pasó antes en diciembre, tenés el <a href="/guias/publicidad-instagram-navidad-tienda-online">plan de publicidad de Navidad semana por semana</a> y la guía de <a href="/guias/aguinaldo-diciembre-2026-vender-tienda-online">la semana del aguinaldo</a>. Los cambios de Meta que afectan a tus anuncios los vamos sumando en <a href="/novedades-meta">las novedades de Meta</a>. Y si querés que miremos tu cuenta y tu tienda antes de cortar, eso es lo que hacemos en la <a href="/radiografia">radiografía</a>.</p>
+
+<h2 id="fuentes">Fuentes</h2>
+<ul>
+  <li>Meta: <a href="https://www.facebook.com/business/help/172764286113080" rel="noopener" target="_blank">Cómo activar o desactivar un anuncio en el Administrador de anuncios</a>.</li>
+  <li>Meta: <a href="https://www.facebook.com/business/help/190490051321426" rel="noopener" target="_blank">Información sobre el presupuesto diario</a> (pausar y cobros posteriores, flexibilidad del 75 %, tope semanal), <a href="https://www.facebook.com/business/help/214319341922580" rel="noopener" target="_blank">sobre los presupuestos</a> y <a href="https://www.facebook.com/business/help/525189242169568" rel="noopener" target="_blank">qué pasa si cambiás el presupuesto diario</a>.</li>
+  <li>Meta: <a href="https://www.facebook.com/business/help/105373712886516" rel="noopener" target="_blank">Cuándo te cobra Meta por los anuncios</a> y <a href="https://www.facebook.com/business/help/776240779095515" rel="noopener" target="_blank">umbral de pago</a>.</li>
+  <li>Meta: <a href="https://www.facebook.com/business/help/112167992830700" rel="noopener" target="_blank">La fase de aprendizaje</a> y <a href="https://www.facebook.com/business/help/316478108955072" rel="noopener" target="_blank">qué cambios la reinician</a>.</li>
+  <li>Meta: <a href="https://www.facebook.com/business/help/204798856225114" rel="noopener" target="_blank">Anuncios en revisión</a> (tiempos y qué cambios disparan otra revisión).</li>
+  <li>Meta: <a href="https://www.facebook.com/business/help/141820733085330" rel="noopener" target="_blank">Límite de gasto de la cuenta publicitaria</a>.</li>
+  <li>Meta: <a href="https://www.facebook.com/business/help/1512900943340651" rel="noopener" target="_blank">Finalizar o eliminar un anuncio de Instagram</a> y <a href="https://www.facebook.com/business/help/380757175862444" rel="noopener" target="_blank">editar un anuncio de Instagram</a>.</li>
+  <li>Ley 27.399, feriados nacionales: <a href="https://www.argentina.gob.ar/normativa/nacional/ley-27399-281835/texto" rel="noopener" target="_blank">texto en argentina.gob.ar</a>.</li>
+</ul>
+<p>Los nombres de los menús pueden cambiar según la versión y el país: verificalo en tu cuenta.</p>
