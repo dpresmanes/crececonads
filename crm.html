@@ -142,7 +142,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
       <label>Nombre<input id="f-nombre"></label>
       <label>Marca o empresa<input id="f-marca"></label>
       <label>Canal<select id="f-canal"><option value="">Sin canal</option><option value="instagram">Instagram</option><option value="linkedin">LinkedIn</option><option value="mail">Mail</option><option value="whatsapp">WhatsApp</option><option value="web">Web</option><option value="otro">Otro</option></select></label>
-      <label>Origen<select id="f-origen"><option value="pauta">Pauta</option><option value="prospeccion">Prospección</option><option value="web">Web</option><option value="referido">Referido</option><option value="otro">Otro</option></select></label>
+      <label>Origen<select id="f-origen"><option value="pauta">Pauta</option><option value="prospeccion">Prospección</option><option value="web">Web</option><option value="referido">Referido</option><option value="ia">IA (ChatGPT, Gemini…)</option><option value="otro">Otro</option></select></label>
       <label>Instagram<input id="f-instagram" placeholder="@usuario"></label>
       <label>LinkedIn<input id="f-linkedin" placeholder="https://www.linkedin.com/in/…"></label>
       <label>Web<input id="f-web"></label>
@@ -184,7 +184,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
   const ETAPAS = ["Nuevo", "Contactado", "Ideas enviadas", "Llamada", "Propuesta", "Ganado", "Perdido"];
   const ABIERTAS = ETAPAS.slice(0, 5);
   const CANAL_TXT = { instagram: "Instagram", linkedin: "LinkedIn", mail: "Mail", whatsapp: "WhatsApp", web: "Web", otro: "Otro" };
-  const ORIGEN_TXT = { pauta: "Pauta", prospeccion: "Prospección", web: "Web", referido: "Referido", otro: "Otro" };
+  const ORIGEN_TXT = { pauta: "Pauta", prospeccion: "Prospección", web: "Web", referido: "Referido", ia: "IA (ChatGPT, Gemini…)", otro: "Otro" };
   const $ = (s) => document.querySelector(s);
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const hoy = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10); // fecha de Argentina
