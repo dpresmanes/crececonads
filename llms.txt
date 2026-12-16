@@ -106,6 +106,7 @@ Página que se actualiza con cada cambio confirmado en fuentes oficiales: https:
 - [El pedido para armar la guía de regalos y 3 combos desde el archivo del catálogo de tu tienda](https://crececonads.site/recursos/pedido-ia-guia-regalos-catalogo): Cómo preparar el archivo del catálogo, el pedido listo para copiar y cómo revisar la guía y los combos antes de publicarlos.
 - [El paso a paso para cruzar el extracto con tus pedidos y el pedido para que la IA marque solo las diferencias](https://crececonads.site/recursos/pedido-ia-cruzar-transferencias): El paso a paso para preparar los dos archivos, el pedido listo para copiar y qué hacer con cada diferencia.
 - [La planilla "me queda por venta" para comparar cuotas, transferencia y descuento con tus números, y el pedido para que la IA la complete](https://crececonads.site/recursos/planilla-me-queda-por-venta): Las columnas y fórmulas de la planilla, de dónde sale cada número y el pedido para que la IA la complete con tus 3 productos más vendidos.
+- [El pedido para pasar tus notas de la visita a un aviso para portales e Instagram, y la lista de lo que la IA no puede inventar](https://crececonads.site/recursos/pedido-ia-aviso-propiedad): El pedido para portales e Instagram, qué anotar en la visita y la lista de lo que la IA no puede inventar.
 <!-- recursos:fin -->
 
 ## Contacto
