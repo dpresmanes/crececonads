@@ -2,6 +2,24 @@
   "_como_se_usa": "Una entrada por cambio confirmado en una fuente oficial de Meta (✅ en el documento del Vigía). Lo que está 'en observación' no entra. Las más nuevas arriba. Después de editar: python3 tools/build_contenido.py.",
   "novedades": [
     {
+      "fecha": "2026-12-21",
+      "titulo": "Eventos automáticos del píxel: Meta puede activarlos en tu píxel si no decís que no",
+      "que_cambio": "Los eventos automáticos usan IA para detectar, en lo que tu píxel ya registra de tu web, acciones que se parecen a eventos estándar (por ejemplo, iniciar el pago o comprar) y sumarlas sin tocar código. En algunos píxeles que ya existen (los que usaban la opción anterior de seguimiento automático sin código o los que Meta elige para una prueba), Meta manda un aviso y los activa 30 días después, salvo que elijas no participar antes de la fecha del aviso. Después, cada evento automático nuevo te llega por mail y, si no lo revisás en 7 días, se publica solo. Ojo: las compras que suma este sistema no traen valor ni moneda, y los eventos que ya configuraste no se tocan.",
+      "que_hacer": "Revisá tu mail y el Administrador de eventos por si te llegó el aviso. Si tu tienda ya manda bien sus eventos (por la integración de tu plataforma o con la API de Conversiones), decidí antes de la fecha del aviso si lo querés activado. Si lo activás, revisá cada evento nuevo dentro de los 7 días, y no uses las compras automáticas para medir ventas ni ROAS: el valor tiene que venir de tu configuración. Si ves más eventos en los reportes, no siempre son más ventas.",
+      "nota": "Que Meta ya está mandando estos avisos a anunciantes lo informó la prensa especializada desde el 14/12/2026; el centro de ayuda explica cómo funciona pero no da una fecha general.",
+      "fuentes": [
+        [
+          "Centro de ayuda de Meta: información sobre los eventos automáticos",
+          "https://www.facebook.com/business/help/1292598407460746"
+        ],
+        [
+          "Centro de ayuda de Meta: cómo configurar los eventos automáticos",
+          "https://www.facebook.com/business/help/555177831677798"
+        ]
+      ],
+      "slug": "eventos-automaticos-del-pixel-meta-puede-activarlos-en-tu-pixel-si-no"
+    },
+    {
       "fecha": "2026-12-14",
       "titulo": "Reglas de valor por ubicación: ahora el ajuste tiene un tope más bajo",
       "que_cambio": "Las reglas de valor le dicen a Meta cuánto más (o cuánto menos) vale para tu negocio un resultado que viene de cierta edad, género, lugar, dispositivo o ubicación, y Meta ajusta la puja según eso. El centro de ayuda de Meta ahora separa los topes: por público o por lugar de conversión podés subir la puja hasta un 1.000 % o bajarla hasta un 90 %, pero por ubicación (por ejemplo, Reels, Stories o el feed) solo podés subirla hasta un 300 % o bajarla hasta un 50 %. Siguen sin funcionar con la estrategia de objetivo de ROAS ni con el límite de puja.",
