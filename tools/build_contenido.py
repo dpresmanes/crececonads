@@ -120,7 +120,7 @@ def documento(meta, url, ld, cuerpo):
 <title>{esc(meta["titulo_seo"])}</title>
 <meta name="description" content="{esc(meta["descripcion"])}">
 <link rel="canonical" href="{url}">
-<meta name="robots" content="{"noindex, nofollow" if meta.get("oculta") else "index, follow, max-image-preview:large"}">
+<meta name="robots" content="{"noindex, nofollow" if meta.get("oculta") else "noindex, follow" if meta.get("sin_indexar") else "index, follow, max-image-preview:large"}">
 <meta name="author" content="Damián Presmanes">
 <meta name="theme-color" content="#0A0F1F">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -642,7 +642,9 @@ def novedad_pagina(cfg, n, h, archivo, ancla):
     url = f"{SITIO}/{cfg['slug']}/{n['slug']}"
     ruta = f"/{cfg['slug']}/{n['slug']}"
     desc = n["que_cambio"] if len(n["que_cambio"]) <= 155 else n["que_cambio"][:152].rsplit(" ", 1)[0] + "…"
-    meta = {"titulo": n["titulo"], "titulo_seo": f"{n['titulo']} | {cfg['nombre']} | CreceConAds", "descripcion": desc,
+    # Desde el 21/12 (decisión de Damián, tras la caída de Google del 13/12): cada novedad suelta queda fuera de Google
+    # (noindex, follow) y del sitemap; siguen en la web para los links de Threads. Los listados /novedades-* sí se indexan.
+    meta = {"sin_indexar": True, "titulo": n["titulo"], "titulo_seo": f"{n['titulo']} | {cfg['nombre']} | CreceConAds", "descripcion": desc,
             "og_tipo": "article", "og_imagen": f"/img/novedades/{archivo}",
             "barra": True, "barra_titulo": "¿Cómo te afecta este cambio?", "barra_texto": f"Hola, vengo de la novedad «{n['titulo']}»"}
     fuentes = " · ".join(f'<a href="{esc(u)}" rel="noopener" target="_blank">{esc(t)}</a>' for t, u in n["fuentes"])
@@ -814,8 +816,7 @@ def main():
         vigentes = set()
         for u, d, n in sueltas:
             (carpeta / f"{n['slug']}.html").write_text(d, encoding="utf-8")
-            vigentes.add(f"{n['slug']}.html")
-            urls.append((u, n.get("actualizado", n["fecha"])))
+            vigentes.add(f"{n['slug']}.html")  # fuera del sitemap: noindex desde el 21/12
         for viejo in carpeta.glob("*.html"):
             if viejo.name not in vigentes:
                 viejo.unlink()
