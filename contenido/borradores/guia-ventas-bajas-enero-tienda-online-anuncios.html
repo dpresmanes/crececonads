@@ -1,0 +1,166 @@
+<!--{
+"tipo": "guia",
+"slug": "ventas-bajas-enero-tienda-online-anuncios",
+"titulo": "Ventas bajas en enero: ¿apagás los anuncios de tu tienda online o seguís? Cómo saber qué bajó y qué hacer",
+"titulo_seo": "Ventas bajas en enero: ¿apagar los anuncios de tu tienda?",
+"descripcion": "Enero baja para casi todos, pero no por el mismo motivo. Cómo separar visitas, conversión y ticket, cuándo conviene seguir con los anuncios de Meta, qué hacer con el aprendizaje limitado y el anuncio de Navidad gastado. Con calculadora.",
+"respuesta": "Que en enero vendas menos que en diciembre es lo esperable: según CAME, en enero de 2026 las ventas minoristas pyme cayeron 4,2% contra diciembre y 4,8% contra enero de 2025. Antes de apagar los anuncios, fijate qué bajó: si llega menos gente, si la que llega compra menos o si gasta menos por compra. Si cada venta que trae Meta todavía te deja algo después de pagar el anuncio, apagar corta esas ventas; si te cuesta más de lo que te queda, no subas el presupuesto: cambiá el anuncio o la oferta, o bajá el presupuesto una vez y con moderación.",
+"fecha": "2027-01-04",
+"tag": "Meta Ads · Temporada",
+"temas": ["Tienda online", "Meta Ads", "Ventas bajas", "Enero", "Fase de aprendizaje"],
+"faq": [
+  ["¿Es normal vender menos en enero?", "Sí. Según el índice de ventas minoristas pyme de CAME, en enero de 2026 las ventas cayeron 4,2% respecto de diciembre (medido sin el efecto de la temporada) y 4,8% respecto de enero de 2025. En textil e indumentaria la caída interanual fue de 10,9%, y los comercios contaron que las ventas se concentraron en liquidaciones de fin de temporada. Lo que conviene mirar no es si bajaste, sino qué parte bajó: visitas, conversión o ticket."],
+  ["En enero no vendo nada, ¿apago la publicidad?", "Depende de una cuenta: cuánto te cuesta cada venta que trae Meta contra lo que te queda de esa venta antes de pagar publicidad. Si todavía te queda algo, apagar corta ventas que te dejaban plata. Si cada venta te cuesta más de lo que te queda, no subas el presupuesto: cambiá el anuncio o la oferta, o bajalo. Y tené en cuenta que, según Meta, un conjunto pausado 7 días o más vuelve a la fase de aprendizaje al reactivarlo."],
+  ["¿Por qué mis anuncios dicen “Aprendizaje limitado” en enero?", "Meta muestra ese estado cuando es poco probable que el conjunto junte unos 50 eventos de optimización (por ejemplo, compras) en la semana posterior al último cambio importante. En enero, con menos compras, es más fácil caer ahí. Meta propone combinar conjuntos y campañas, ampliar el público, subir el presupuesto, subir la puja o el control de costo, o elegir un evento más frecuente, como agregar al carrito."],
+  ["¿Puedo comparar enero con diciembre en el Administrador de anuncios?", "Podés, pero el resultado engaña. Meta recomienda tener en cuenta la estacionalidad al comparar, y pone de ejemplo que en diciembre el CPM suele ser más alto. Lo más justo es comparar con el mismo período del año anterior. Para las compras, usá los números de tu tienda: Meta cambió en 2026 cómo atribuye las conversiones, así que sus compras de enero 2026 y enero 2027 no se cuentan igual."],
+  ["¿Tengo que cambiar el anuncio de Navidad?", "Si sigue hablando de regalos o de fechas que ya pasaron, sí: el mensaje dejó de servir. Cargá un anuncio nuevo con una imagen o video realmente distinto. Meta sugiere hacerlo cuando aparece saturación del creativo y aclara que dejar el anuncio original activo puede dar mejores resultados que apagarlo. Sumar un anuncio al conjunto lo hace volver a aprender, así que hacelo una vez y con todo listo."]
+],
+"cta_titulo": "¿Miramos juntos qué bajó en tu tienda este enero?"
+}-->
+<p>Si en enero tu tienda online vende menos que en diciembre, no es solo tu tienda: según CAME, en enero de 2026 las ventas minoristas pyme cayeron <strong>4,2% contra diciembre y 4,8% contra enero de 2025</strong>. Pero “vender menos” puede ser tres problemas distintos: que llegue menos gente, que la que llega compre menos o que gaste menos por compra. Antes de apagar los anuncios, fijate cuál de los tres es. Si cada venta que trae Meta todavía te deja algo después de pagar el anuncio, apagarlos corta esas ventas; si te cuesta más de lo que te queda, no subas el presupuesto: <strong>cambiá el anuncio o la oferta</strong>, o bajá el presupuesto una vez y con moderación.</p>
+<p>En esta guía tenés cómo separar esos números, qué hacer con cada caso y qué pasa en tu cuenta de Meta cuando bajan las compras. Nada de esto garantiza ventas: es para que decidas con tus números y no por el susto de enero.</p>
+
+<figure class="viz" id="viz-enero">
+  <span class="viz-k">Tu enero en números</span>
+  <h3>¿Qué bajó en tu tienda y qué hacés con los anuncios?</h3>
+  <p class="sub">Cargá una semana de enero y una semana de referencia (mejor la misma semana de enero del año pasado). Te muestro qué parte bajó y qué dice Meta para tu caso. Nada se guarda ni se envía.</p>
+  <div class="viz-grid">
+    <div class="viz-campo"><label>Semana de referencia</label>
+      <label for="en-rv">Visitas a la tienda</label><input type="number" id="en-rv" min="0" inputmode="numeric" placeholder="ej. 2000">
+      <label for="en-rp">Pedidos</label><input type="number" id="en-rp" min="0" inputmode="numeric" placeholder="ej. 30">
+      <label for="en-rt">Ticket promedio ($)</label><input type="number" id="en-rt" min="0" inputmode="numeric" placeholder="ej. 40000">
+    </div>
+    <div class="viz-campo"><label>Esta semana de enero</label>
+      <label for="en-ev">Visitas a la tienda</label><input type="number" id="en-ev" min="0" inputmode="numeric" placeholder="ej. 1500">
+      <label for="en-ep">Pedidos</label><input type="number" id="en-ep" min="0" inputmode="numeric" placeholder="ej. 18">
+      <label for="en-et">Ticket promedio ($)</label><input type="number" id="en-et" min="0" inputmode="numeric" placeholder="ej. 36000">
+    </div>
+  </div>
+  <div class="viz-res" id="en-num">
+    <div><b id="en-ventas">–</b><span>ventas en pesos</span></div>
+    <div><b class="azul" id="en-vis">–</b><span>visitas</span></div>
+    <div><b class="azul" id="en-conv">–</b><span>conversión (pedidos ÷ visitas)</span></div>
+    <div><b class="azul" id="en-tic">–</b><span>ticket promedio</span></div>
+  </div>
+  <div class="viz-veredicto" id="en-tienda" aria-live="polite"><b>Cargá los seis números</b><span>y acá aparece qué parte de la venta bajó más.</span></div>
+  <div class="viz-grid" style="margin-top:20px">
+    <div class="viz-campo"><label for="en-cc">Costo por compra en Meta esta semana ($)</label><input type="number" id="en-cc" min="0" inputmode="numeric" placeholder="columna Costo por resultado"></div>
+    <div class="viz-campo"><label for="en-q">Lo que te queda por venta antes de publicidad ($)</label><input type="number" id="en-q" min="0" inputmode="numeric" placeholder="precio − costo − envío − comisiones"></div>
+    <div class="viz-campo"><label for="en-cm">Compras de Meta en la semana (el conjunto que más gasta)</label><input type="number" id="en-cm" min="0" inputmode="numeric" placeholder="columna Resultados"></div>
+  </div>
+  <div class="viz-veredicto" id="en-ads" aria-live="polite"><b>Sumá los datos de Meta</b><span>y te digo si conviene seguir, qué mirar del aprendizaje y qué cambiar.</span></div>
+  <p class="viz-nota">Ventas = visitas × conversión × ticket. Reglas de Meta: un conjunto queda en aprendizaje limitado si es poco probable que junte unos 50 eventos de optimización en la semana posterior al último cambio importante; pausar 7 días o más reinicia el aprendizaje. Datos de enero 2026: CAME.</p>
+</figure>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const v = id => { const n = parseFloat($(id).value); return isFinite(n) && n > 0 ? n : 0; };
+  const pct = x => (x >= 0 ? "+" : "−") + Math.abs(x * 100).toFixed(1).replace(".", ",") + " %";
+  const plata = n => "$ " + Math.round(n).toLocaleString("es-AR");
+  const tienda = $("en-tienda"), ads = $("en-ads");
+  function calcular() {
+    const rv = v("en-rv"), rp = v("en-rp"), rt = v("en-rt"), ev = v("en-ev"), ep = v("en-ep"), et = v("en-et");
+    let foco = "";
+    if (rv && rp && rt && ev && ep && et) {
+      const dv = ev / rv - 1, dc = (ep / ev) / (rp / rv) - 1, dt = et / rt - 1, dventas = (ep * et) / (rp * rt) - 1;
+      $("en-ventas").textContent = pct(dventas); $("en-vis").textContent = pct(dv); $("en-conv").textContent = pct(dc); $("en-tic").textContent = pct(dt);
+      $("en-ventas").className = dventas < 0 ? "rojo" : "";
+      const partes = [["visitas", Math.log(ev / rv)], ["conversion", Math.log(dc + 1)], ["ticket", Math.log(et / rt)]].sort((a, b) => a[1] - b[1]);
+      let t, d;
+      if (partes[0][1] >= 0) { foco = "nada"; t = "No bajó nada"; d = "Tus tres números están iguales o mejor que en la semana de referencia. Si igual sentís que vendés menos, probablemente estés comparando con diciembre, que no es una referencia justa."; }
+      else if (partes[0][0] === "visitas") { foco = "visitas"; t = "Lo que más bajó: la gente que llega"; d = "La tienda convierte parecido, pero entran menos personas. Es lo que más se parece a la temporada (CAME habla de baja afluencia por el receso de vacaciones). Mirá en el Administrador, con la comparación de fechas, si bajaron los clics de tus anuncios o si bajó el tráfico que no viene de anuncios. No es un problema de tu página."; }
+      else if (partes[0][0] === "conversion") { foco = "conversion"; t = "Lo que más bajó: la conversión"; d = "Llega gente, pero compra menos. Antes de tocar los anuncios, revisá la tienda: talles y stock de lo que anunciás, anuncios que siguen hablando de Navidad, tiempos de despacho por vacaciones y precios contra la competencia. Subir presupuesto acá trae más gente a la misma fuga."; }
+      else { foco = "ticket"; t = "Lo que más bajó: lo que gastan por compra"; d = "Compran casi igual, pero menos plata por pedido. Coincide con lo que midió CAME en Reyes 2026: más ventas que el año anterior, pero un ticket promedio 41,9% más bajo en términos reales. Revisá qué productos se llevan y si te conviene armar combos o un umbral de envío gratis."; }
+      tienda.innerHTML = "<b>" + t + "</b><span>" + d + "</span>";
+    } else {
+      ["en-ventas", "en-vis", "en-conv", "en-tic"].forEach(id => $(id).textContent = "–");
+      tienda.innerHTML = "<b>Cargá los seis números</b><span>y acá aparece qué parte de la venta bajó más.</span>";
+    }
+    const cc = v("en-cc"), q = v("en-q"), cm = $("en-cm").value === "" ? -1 : Math.max(0, parseFloat($("en-cm").value) || 0);
+    if (!cc || !q) { ads.innerHTML = "<b>Sumá los datos de Meta</b><span>y te digo si conviene seguir, qué mirar del aprendizaje y qué cambiar.</span>"; return; }
+    let t, d;
+    const resto = q - cc;
+    if (resto < 0) { t = "Cada venta de Meta te cuesta " + plata(-resto) + " más de lo que te queda"; d = "No subas el presupuesto: escalar una pérdida la agranda. Primero cambiá el anuncio o la oferta (un concepto nuevo, no solo otro texto). Si no podés cambiarlo ahora, bajá el presupuesto una vez y con moderación, o pausá sabiendo que con 7 días o más el conjunto vuelve a aprender."; }
+    else if (resto < q * 0.2) { t = "Te queda muy poco por venta: " + plata(resto); d = "Las ventas que trae Meta todavía dejan algo, pero el margen es finito. No subas el presupuesto hasta mejorar el anuncio o la oferta; si bajás, que sea una vez y con moderación, porque un cambio grande puede reiniciar el aprendizaje."; }
+    else { t = "Cada venta de Meta te deja " + plata(resto) + " después del anuncio"; d = "Apagar ahora corta ventas que te dejan plata. Si enero viene flojo, mantené el presupuesto o bajalo una vez y con moderación; evitá prender y apagar todos los días."; }
+    if (cm >= 0) {
+      if (cm < 50) d += " Con " + cm + " compras en la semana estás lejos de las ~50 que menciona Meta: es probable que el conjunto figure como Aprendizaje limitado. Meta propone juntar conjuntos y campañas, ampliar el público, subir el presupuesto o elegir un evento más frecuente, como agregar al carrito.";
+      else d += " Con " + cm + " compras en la semana el conjunto puede salir del aprendizaje: no lo toques más de lo necesario.";
+    }
+    if (foco === "conversion") d += " Ojo: tu caída principal está en la tienda, no en el anuncio.";
+    ads.innerHTML = "<b>" + t + "</b><span>" + d + "</span>";
+    (window.dataLayer = window.dataLayer || []).push({ event: "viz_resultado", viz: "enero_flojo", resultado: (resto < 0 ? "pierde" : resto < q * 0.2 ? "justo" : "deja") + "_" + (foco || "sin_tienda") });
+  }
+  document.querySelectorAll("#viz-enero input").forEach(i => i.addEventListener("input", calcular));
+  calcular();
+})();
+</script>
+
+<h2 id="que-pasa-en-enero">1. Qué pasa en enero (y por qué diciembre no es la vara)</h2>
+<p>El informe de ventas minoristas pyme de CAME de enero de 2026, hecho con 1.191 comercios, muestra la foto: <strong>−4,8% interanual</strong> a precios constantes y <strong>−4,2% contra diciembre</strong>, ya descontado el efecto de la temporada. Cinco de los siete rubros bajaron. En <strong>textil e indumentaria</strong> la caída fue de 10,9% y los comerciantes contaron que las ventas se concentraron en <strong>liquidaciones de fin de temporada y ofertas puntuales</strong>, con poca gente por las vacaciones.</p>
+<p>Y una fecha con trampa: en Reyes 2026 las ventas subieron 0,5% interanual, pero según CAME el ticket promedio fue 41,9% más bajo en términos reales. Más gente comprando, cada uno gastando menos.</p>
+<p>Por eso comparar enero con diciembre te va a dar siempre un número feo. Meta lo dice en su propia ayuda sobre cómo comparar resultados: hay que tener en cuenta la estacionalidad, y pone de ejemplo que en diciembre el CPM suele ser más alto. La referencia justa es <strong>la misma semana del año anterior</strong>, o una semana normal sin fechas especiales.</p>
+<p>Un detalle más si vas a mirar los números de Meta año contra año: durante 2026 Meta cambió cómo atribuye las conversiones (dejó de ofrecer las ventanas de 7 y 28 días después de ver el anuncio y sumó la atribución por interacción de 1 día). Las compras que te muestra el Administrador para enero de 2026 y para enero de 2027 no se cuentan igual. Para comparar años, usá las ventas de tu tienda.</p>
+
+<h2 id="tres-numeros">2. Separá la caída en tres números</h2>
+<p>Las ventas de tu tienda son <strong>visitas × conversión × ticket promedio</strong>. Si sabés cuál de los tres se movió, sabés dónde poner la energía:</p>
+<ul>
+  <li><strong>Bajaron las visitas:</strong> llega menos gente. Es lo más parecido a la temporada. Mirá en el Administrador si bajaron los clics de tus anuncios o si cayó el tráfico que no viene de anuncios (Instagram orgánico, Google, directo).</li>
+  <li><strong>Bajó la conversión:</strong> llega gente pero compra menos. Acá el problema suele estar en la tienda: falta de talles en lo que anunciás, envíos más lentos por vacaciones del correo o de tu depósito, un anuncio que sigue diciendo “ideal para regalar”. En la guía de <a href="/guias/por-que-mi-tienda-online-no-vende">por qué tu tienda online no vende</a> están los pasos para encontrar dónde se corta la compra.</li>
+  <li><strong>Bajó el ticket:</strong> compran parecido, pero gastan menos por pedido. Es lo que midió CAME en Reyes. Revisá qué productos se están llevando y si tiene sentido armar combos o un umbral de envío gratis.</li>
+</ul>
+<p>Los tres números están en las estadísticas de tu plataforma. Para los anuncios, el Administrador tiene una opción para <strong>comparar dos rangos de fechas</strong>: en el selector de fechas activás la comparación, elegís los dos períodos y la tabla te muestra la diferencia y el porcentaje de cambio de cada métrica.</p>
+
+<h2 id="apagar-o-seguir">3. ¿Apagar o seguir? La cuenta que decide</h2>
+<p>La pregunta “¿apago la publicidad?” no se responde mirando cuánto vendiste, sino <strong>cuánto te cuesta cada venta que trae Meta</strong> contra <strong>lo que te queda de esa venta</strong> antes de pagar publicidad (precio menos costo del producto, envío que absorbés y comisiones). Si no tenés ese número a mano, la <a href="/recursos/planilla-me-queda-por-venta">planilla de cuánto te queda por venta</a> lo calcula, y en <a href="/guias/cuanto-cuesta-publicidad-instagram-argentina">cuánto cuesta la publicidad en Instagram</a> está cómo se arma el costo por venta.</p>
+<ul>
+  <li><strong>Si cada venta todavía te deja algo:</strong> apagar corta ventas que te dejaban plata. En un mes flojo, mantené o bajá el presupuesto una vez y con moderación.</li>
+  <li><strong>Si cada venta te cuesta más de lo que te queda:</strong> subir el presupuesto agranda la pérdida. Primero cambiá el anuncio o la oferta; si no podés, bajá el presupuesto o pausá.</li>
+</ul>
+<p>Dos reglas de Meta que pesan en esta decisión: un cambio grande de presupuesto puede devolver el conjunto a la fase de aprendizaje (uno chico, en general, no), y <strong>un conjunto pausado 7 días o más vuelve a aprender</strong> cuando lo reactivás. Si te vas de vacaciones en enero, en la guía de <a href="/guias/pausar-publicidad-instagram-fiestas">qué pasa si pausás la publicidad</a> está qué se cobra y qué se pierde en cada caso.</p>
+<p>Y medí por semana, no por día. En su ayuda sobre el objetivo de costo por resultado, Meta aclara que el costo diario fluctúa, que conviene evaluar con promedios semanales y esperar al menos 7 días después de un ajuste antes de volver a evaluar. Un martes sin ventas en enero no es una tendencia.</p>
+
+<h2 id="aprendizaje-limitado">4. “Aprendizaje limitado”: por qué aparece en enero</h2>
+<p>Meta pone un conjunto en <strong>Aprendizaje limitado</strong> cuando es poco probable que junte unos <strong>50 eventos de optimización</strong> (en una tienda, en general, compras) en la semana posterior al último cambio importante. Meta aclara que no es una penalización. En enero, con menos compras, un conjunto que en noviembre salía del aprendizaje puede quedar trabado.</p>
+<p>Según Meta, las causas típicas son un público chico, un presupuesto bajo, una puja o control de costo bajo, mucha superposición entre tus propios conjuntos, un evento de optimización poco frecuente o demasiados anuncios al mismo tiempo. Las soluciones que propone:</p>
+<ol>
+  <li><strong>Juntar conjuntos y campañas.</strong> Si en diciembre abriste una campaña para Navidad, otra para el aguinaldo y otra para Reyes, en enero conviene consolidar: menos conjuntos, cada uno con más compras.</li>
+  <li><strong>Ampliar el público</strong>, para que haya más personas que puedan comprar.</li>
+  <li><strong>Subir el presupuesto</strong>, solo si la cuenta del punto 3 te da a favor.</li>
+  <li><strong>Subir la puja o el control de costo</strong>, si usás uno.</li>
+  <li><strong>Elegir un evento más frecuente</strong>, por ejemplo agregar al carrito en lugar de compra. Es un cambio importante y optimiza para algo que no es la venta: usalo con criterio.</li>
+</ol>
+<p>Para ver cuántos eventos junta cada conjunto, Meta sugiere sumar la columna de eventos de optimización desde la personalización de columnas del Administrador.</p>
+
+<h2 id="anuncio-de-navidad">5. El anuncio de Navidad no sirve en enero</h2>
+<p>Además del calendario, el anuncio se gasta. Meta marca la <strong>saturación del creativo</strong> en la columna de entrega cuando tu público vio demasiadas veces la misma imagen o video: “creative limited” si el costo por resultado supera al de tus anuncios anteriores pero no llega al doble, y “creative fatigue” si llega al doble o más. Meta mira todas las veces que se vio esa imagen o video, también en otras campañas de tu página. Ese aviso solo aparece en conjuntos con un único creativo y no en los anuncios de catálogo.</p>
+<p>La salida que propone Meta es <strong>crear otro anuncio con una imagen o video realmente distinto</strong>, y aclara que dejar el original activo, en vez de apagarlo, puede dar mejores resultados. En enero el cambio tiene un motivo extra: si el anuncio dice “llegá a Navidad” o “regalá”, ya no está diciendo nada útil. Lo que sí movió la venta en enero de 2026, según CAME, fueron las liquidaciones y las ofertas puntuales.</p>
+<p>Ideas para el anuncio nuevo, sin inventar urgencias: la liquidación de lo que te quedó de diciembre o lo que la gente compra en enero. Hoy el creativo es la principal señal para que Meta encuentre a quién mostrarle tu anuncio, así que cambiar solo el color o el texto no alcanza: en <a href="/recursos/angulos-anuncios-distintos">5 ángulos para que tus anuncios sean distintos de verdad</a> tenés cómo armar uno nuevo de verdad, y la novedad de <a href="/novedades-meta/andromeda-el-creativo-pesa-mas-que-la-segmentacion">Andromeda</a> explica por qué.</p>
+<p>Sumar un anuncio al conjunto también lo hace volver a aprender. Por eso, armalo una sola vez y con todo listo, en lugar de ir cambiando algo cada día. Para ver qué imagen o video está rindiendo dentro de un mismo anuncio, mirá la novedad sobre <a href="/novedades-meta/ya-podes-ver-como-rinde-cada-imagen-video-y-texto-dentro-de-un-mismo">cómo ver el rendimiento de cada imagen, video y texto</a>.</p>
+
+<h2 id="ejemplo">Un ejemplo de tienda online</h2>
+<p>Una tienda de ropa ve en la segunda semana de enero que vende bastante menos que en diciembre y su primer impulso es apagar todo. Antes compara con la misma semana del año anterior en sus estadísticas: las visitas están parecidas, pero la conversión bajó. Encuentra que el anuncio que más gasta sigue mostrando un conjunto de Navidad sin talles. En el Administrador, ese conjunto figura como Aprendizaje limitado y tiene otras dos campañas de diciembre todavía andando. Hace la cuenta: cada venta de Meta todavía le deja algo, así que no apaga. Junta las campañas en una, carga un anuncio nuevo con la liquidación de verano y deja de tocar el presupuesto por una semana. No sabe cuánto va a vender, pero dejó de pagar por mandar gente a un producto agotado.</p>
+
+<h2 id="que-hacer">Qué hacer en tu negocio</h2>
+<ul>
+  <li><strong>No compares con diciembre.</strong> Compará con la misma semana del año anterior y usá las ventas de tu tienda, no solo las compras de Meta.</li>
+  <li><strong>Separá visitas, conversión y ticket</strong> con la calculadora de arriba. Cada caída tiene un arreglo distinto.</li>
+  <li><strong>Hacé la cuenta antes de apagar:</strong> costo por compra en Meta contra lo que te queda por venta.</li>
+  <li><strong>Si ves Aprendizaje limitado,</strong> juntá campañas y conjuntos antes de subir el presupuesto.</li>
+  <li><strong>Sacá el mensaje de Navidad</strong> con un anuncio nuevo de verdad, cargado de una vez.</li>
+  <li><strong>Medí por semana</strong> y esperá 7 días después de cada cambio antes de sacar conclusiones.</li>
+  <li><strong>No te olvides de los que ya te compraron:</strong> en enero es más barato hablarle a quien te compró en diciembre. Tenés <a href="/recursos/mensajes-recompra-clientes">qué escribirle a quien ya te compró</a>.</li>
+</ul>
+<p>Si querés repasar cómo fue diciembre, tenés el <a href="/guias/publicidad-instagram-navidad-tienda-online">plan de publicidad de Navidad semana por semana</a>; y para revisar tus resultados sin perderte, <a href="/recursos/metricas-meta-ads-en-10-minutos">la lista de métricas en 10 minutos</a>. Cuando enero se acomode y quieras crecer, los pasos están en <a href="/guias/escalar-ventas-tienda-online-meta-ads">cómo escalar las ventas de tu tienda con Meta Ads</a>. Los cambios de Meta que afectan a tus anuncios los vamos sumando en <a href="/novedades-meta">las novedades de Meta</a>. Y si querés que miremos juntos tu cuenta y tu tienda, eso es lo que hacemos en la <a href="/radiografia">radiografía</a>.</p>
+
+<h2 id="fuentes">Fuentes</h2>
+<ul>
+  <li>CAME: <a href="https://www.redcame.org.ar/advf/documentos/2026/03/69a71faf72b50.pdf" rel="noopener" target="_blank">Índice de ventas minoristas pyme, enero 2026</a> (−4,8% interanual, −4,2% mensual desestacionalizado, rubros y liquidaciones).</li>
+  <li>CAME, vía Los Andes: <a href="https://www.losandes.com.ar/economia/reyes-magos-2026-leve-repunte-ventas-pero-tickets-mas-bajos-n5975936" rel="noopener" target="_blank">Reyes Magos 2026: ventas +0,5% y ticket promedio más bajo</a> (6/1/2026).</li>
+  <li>Meta: <a href="https://www.facebook.com/business/help/2322117214684326" rel="noopener" target="_blank">Ver los resultados en distintos rangos de fechas</a> y <a href="https://www.facebook.com/business/help/547354558789976" rel="noopener" target="_blank">comparar tus resultados con campañas anteriores</a> (estacionalidad y CPM de diciembre).</li>
+  <li>Meta: <a href="https://www.facebook.com/business/help/269269737396981" rel="noopener" target="_blank">Información sobre el aprendizaje limitado</a>, <a href="https://www.facebook.com/business/help/112167992830700" rel="noopener" target="_blank">la fase de aprendizaje</a> y <a href="https://www.facebook.com/business/help/316478108955072" rel="noopener" target="_blank">qué cambios la reinician</a>.</li>
+  <li>Meta: <a href="https://www.facebook.com/business/help/1346816142327858" rel="noopener" target="_blank">Recomendaciones sobre saturación del contenido</a> (creative limited y creative fatigue).</li>
+  <li>Meta: <a href="https://www.facebook.com/business/help/272336376749096" rel="noopener" target="_blank">Objetivo de costo por resultado</a> (evaluar por semana y esperar 7 días después de un ajuste).</li>
+  <li>Meta: <a href="https://www.facebook.com/business/help/1055388958765938" rel="noopener" target="_blank">Atribución por interacción (engage-through)</a>.</li>
+</ul>
+<p>Los nombres de los menús y de los estados pueden cambiar según la versión y el país: verificalo en tu cuenta.</p>
