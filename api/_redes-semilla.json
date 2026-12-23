@@ -1,0 +1,3194 @@
+[
+{
+"orden": 1,
+"tipo": "Guía",
+"fecha_web": "2026-11-12",
+"titulo": "Pagué publicidad en Instagram y no aparece: qué revisar",
+"url": "https://crececonads.site/guias/publicidad-instagram-no-aparece",
+"redes": {
+"threads": {
+"texto": "Pagaste una publicidad en Instagram y no la ves por ningún lado.\n\nMirá el estado del anuncio, no tu feed: que vos no lo veas no quiere decir que no esté saliendo.\n\nEn revisión: esperá y no lo toques.\nRechazado: corregilo o pedí otra revisión.\nAprobado pero no gasta: revisá pago, límite de gasto y audiencia.\n\nEstado por estado:\nhttps://crececonads.site/guias/publicidad-instagram-no-aparece?utm_source=threads&utm_medium=social&utm_campaign=no-aparece",
+"estado": "publicado",
+"fecha": "18/11/2026 10:34",
+"link": "https://www.threads.com/@crececonads/post/Df4n6iInMA6"
+},
+"x": {
+"texto": "Pagaste publicidad en Instagram y no aparece.\n\nPrimero mirá el estado del anuncio, no tu feed: que vos no lo veas no significa que no esté saliendo.\n\nQué hacer si está en revisión, rechazado o sin entrega 👇\nhttps://crececonads.site/guias/publicidad-instagram-no-aparece?utm_source=x&utm_medium=social&utm_campaign=no-aparece",
+"estado": "publicado"
+},
+"linkedin": {
+"texto": "\"Pagué publicidad en Instagram y no aparece.\"\n\nEs una de las consultas que más escucho de dueños de tiendas online. Y casi siempre tiene una explicación concreta, escrita en un solo lugar: el estado del anuncio.\n\nLo primero que aclaro siempre: que vos no veas tu anuncio en el feed no quiere decir que no esté saliendo. Meta lo muestra a la audiencia que elegiste, no necesariamente a vos.\n\nLo que reviso, en este orden:\n\n→ En revisión: Meta revisa la mayoría en 24 horas. No lo toques: si cambiás el texto, la imagen o la audiencia, la revisión empieza de nuevo.\n→ Preparando: ya está aprobado y el sistema lo está acomodando. Puede tardar hasta 24 horas en empezar a entregarse.\n→ Rechazado: no cumple alguna norma. Se corrige o se pide otra revisión.\n→ Aprobado pero sin entrega: acá está la mayoría de los casos. Pago rechazado, límite de gasto de la cuenta alcanzado, fechas mal programadas o una audiencia demasiado chica.\n\nUn detalle que confunde a muchos: si otra persona armó la campaña en el Administrador de anuncios, no la vas a ver en Meta Business Suite.\n\nArmé una guía con cada estado, qué significa y qué hacer, paso a paso. Te la dejo en el primer comentario.\n\n¿Te pasó alguna vez? ¿Qué estado tenía?",
+"comentario": "La guía completa 👉 https://crececonads.site/guias/publicidad-instagram-no-aparece?utm_source=linkedin&utm_medium=social&utm_campaign=no-aparece",
+"estado": "publicado"
+}
+}
+},
+{
+"orden": 2,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-11-18",
+"titulo": "Ya podés ver cuánto vende y cuánto gasta cada producto de tu catálogo",
+"url": "https://crececonads.site/novedades-meta/ya-podes-ver-cuanto-vende-y-cuanto-gasta-cada-producto-de-tu-catalogo",
+"redes": {
+"threads": {
+"texto": "Novedad de Meta Ads: ya podés ver, producto por producto, cuánto se gasta y cuánto vende cada uno de tu catálogo.\n\nSe llama Product insights, dentro de los informes del Administrador de anuncios. Está en beta: no aparece en todas las cuentas.\n\nPara que funcione, el píxel o la API de Conversiones tienen que mandar qué productos se compraron en cada venta.\n\nCómo verlo:\nhttps://crececonads.site/novedades-meta?utm_source=threads&utm_medium=social&utm_campaign=novedad-product-insights#n-2026-11-18-0",
+"estado": "publicado",
+"fecha": "19/11/2026 15:35",
+"link": "https://www.threads.com/@crececonads/post/Df7vgjlmDhO"
+},
+"x": {
+"texto": "Meta Ads ahora muestra cuánto se gasta y cuánto vende cada producto de tu catálogo: Product insights, en beta.\n\nDónde encontrarlo y qué tiene que mandar tu píxel 👇\nhttps://crececonads.site/novedades-meta?utm_source=x&utm_medium=social&utm_campaign=novedad-product-insights#n-2026-11-18-0",
+"estado": "publicado"
+},
+"linkedin": {
+"texto": "Si vendés con catálogo en Meta, hasta ahora era difícil saber qué producto se llevaba el gasto y cuál vendía de verdad.\n\nEso empieza a cambiar: Meta tiene una sección llamada Product insights.\n\nEstá dentro de los informes del Administrador de anuncios y muestra, producto por producto, cuántas veces se vio, cuántos clics recibió, cuántas compras sumó, cuánto se gastó en anuncios que lo muestran y cuántos pedidos se le atribuyen.\n\nLo que hay que saber:\n\n→ Está en beta: todavía no aparece en todas las cuentas.\n→ Se busca en Informes de anuncios, pestaña Product insights. También desde una campaña: Desglose y después ID del producto.\n→ Se puede filtrar por producto, marca o categoría, ver el rendimiento por conjunto de productos y compararse con negocios parecidos del mismo rubro y país.\n→ Para que funcione, el píxel o la API de Conversiones tienen que mandar en cada compra qué productos se compraron, con su ID y cantidad.\n→ Los números no van a coincidir con los del anuncio: un pedido puede tener varios productos y el gasto se asigna al primer producto que se vio.\n\nMi lectura: es una pregunta que escucho seguido en tiendas con catálogo grande. Antes de mirar los números, conviene revisar que el píxel esté mandando bien los productos de cada compra.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Sabés hoy qué productos de tu catálogo se llevan la mayor parte del gasto?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-meta/ya-podes-ver-cuanto-vende-y-cuanto-gasta-cada-producto-de-tu-catalogo?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-product-insights",
+"estado": "publicado"
+}
+}
+},
+{
+"orden": 3,
+"tipo": "Guía",
+"fecha_web": "2026-11-19",
+"titulo": "Cómo pagar publicidad en Instagram en Argentina",
+"url": "https://crececonads.site/guias/como-pagar-publicidad-instagram-argentina",
+"redes": {
+"threads": {
+"texto": "¿Querés pagar la publicidad de Instagram con Mercado Pago y no te aparece?\n\nMercado Pago, Rapipago y Pago Fácil solo aparecen si la cuenta es de Argentina, está en pesos y los elegiste al crearla.\n\nCon tarjeta, Meta cobra a medida que gastás. Con saldo, cargás antes y si se termina, los anuncios se frenan.\n\nY siempre se suma el IVA.\n\nMedio por medio:\nhttps://crececonads.site/guias/como-pagar-publicidad-instagram-argentina?utm_source=threads&utm_medium=social&utm_campaign=como-pagar",
+"estado": "publicado",
+"fecha": "20/11/2026 10:51",
+"link": "https://www.threads.com/@crececonads/post/Df9zepvm5MW"
+},
+"x": {
+"texto": "Para pagar publicidad de Instagram con Mercado Pago, Rapipago o Pago Fácil, la cuenta tiene que estar en pesos y tenés que elegirlo al crearla.\n\nTarjeta, saldo prepago e impuestos, explicados 👇\nhttps://crececonads.site/guias/como-pagar-publicidad-instagram-argentina?utm_source=x&utm_medium=social&utm_campaign=como-pagar",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "\"Quiero pagar la publicidad de Instagram con Mercado Pago y no me aparece.\"\n\nEs una consulta que escucho seguido. Y casi siempre la respuesta está en un paso que pasó hace rato: cómo se creó la cuenta publicitaria.\n\nEn Argentina, Meta acepta tres grupos de medios de pago:\n\n→ Tarjeta de crédito o débito (Visa, Mastercard, American Express). Meta te cobra a medida que gastás, cada vez que llegás al umbral de pago y en la fecha de facturación.\n→ PayPal, con la misma lógica de pago automático.\n→ Medios manuales: Mercado Pago, Rapipago, Pago Fácil y tarjetas locales. Cargás saldo antes y Meta lo va descontando. Cuando se termina, los anuncios se frenan.\n\nLa trampa: los medios manuales solo aparecen si la cuenta tiene Argentina como país, pesos como moneda y los elegiste al crearla. Si la armaste con tarjeta, es posible que después no te aparezcan.\n\nDos detalles más que conviene saber:\n\n→ Si cargás saldo desde la app en un iPhone, se suma una comisión de la App Store. Desde el navegador no.\n→ La publicidad comprada desde Argentina lleva IVA, y pueden sumarse otros impuestos según tu provincia. Cuánto te toca lo tiene que ver tu contador.\n\nMi criterio: si querés que los anuncios no se corten nunca, el pago automático es más cómodo. Si querés controlar cada peso, el saldo te ordena, pero hay que cargarlo con margen antes de las fechas fuertes.\n\nArmé una guía con cada medio, el paso a paso para cargarlo y los impuestos. Te la dejo en el primer comentario.\n\n¿Con qué pagás hoy tus anuncios?",
+"comentario": "La guía completa 👉 https://crececonads.site/guias/como-pagar-publicidad-instagram-argentina?utm_source=linkedin&utm_medium=social&utm_campaign=como-pagar",
+"estado": "publicado"
+}
+}
+},
+{
+"orden": 4,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-20",
+"titulo": "Google Vids guarda tus fotos, videos y audios para reusarlos al generar videos con IA",
+"url": "https://crececonads.site/novedades-ia/google-vids-guarda-tus-fotos-videos-y-audios-para-reusarlos-al",
+"redes": {
+"threads": {
+"texto": "Novedad de IA: Google Vids guarda las fotos, videos y audios que usás para generar videos con IA.\n\nQuedan en una sección nueva, Assets, y los volvés a elegir en los próximos videos del mismo proyecto. Viene activado, sin configurar.\n\nSi hacés videos de producto, subí una vez tus fotos, tu logo y tu música, y todos salen con la misma imagen de marca.\n\nPlanes y fechas:\nhttps://crececonads.site/novedades-ia?utm_source=threads&utm_medium=social&utm_campaign=novedad-vids-assets#n-2026-11-20-0",
+"estado": "publicado",
+"fecha": "21/11/2026 10:49",
+"link": "https://www.threads.com/@crececonads/post/DgAYFXYG9i8"
+},
+"x": {
+"texto": "Google Vids ahora guarda tus fotos, videos y audios para reusarlos cada vez que generás un video con IA en el mismo proyecto.\n\nQué planes lo tienen y desde cuándo 👇\nhttps://crececonads.site/novedades-ia/google-vids-guarda-tus-fotos-videos-y-audios-para-reusarlos-al?utm_source=x&utm_medium=social&utm_campaign=novedad-vids-assets",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si hacés videos de producto con IA, hay una tarea que se repite cada vez: volver a subir las mismas fotos, el logo y la música.\n\nGoogle Vids acaba de resolver eso.\n\nCuando generás videos con IA en Vids (con Gemini Omni), el material que usás ahora queda guardado en una sección nueva llamada Assets. Y lo podés volver a elegir como ingrediente en los próximos videos del mismo proyecto.\n\nLo que hay que saber:\n\n→ Acepta imágenes, videos y audio.\n→ Viene activado para todos, no hay que configurar nada.\n→ Se va habilitando de a poco: desde el 17/11 en las cuentas de Google Workspace con lanzamiento rápido y desde el 02/12 en el resto.\n→ Está en los planes Business Starter, Standard y Plus, Enterprise, y en cuentas personales de Google con Google AI Pro y Ultra.\n\nMi lectura: para una tienda que hace videos de producto o de promociones, lo valioso no es solo ahorrar tiempo. Es que todos los videos salgan con la misma imagen de marca. Lo que haría: subir una vez las fotos de los productos, el logo y la música que usás, y reusarlas en cada video nuevo del proyecto.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Ya estás usando IA para hacer los videos de tus productos?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/google-vids-guarda-tus-fotos-videos-y-audios-para-reusarlos-al?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-vids-assets",
+"estado": "publicado"
+}
+}
+},
+{
+"orden": 5,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-20",
+"titulo": "Claude ya puede usar las apps de tu computadora en los planes Team y Enterprise (beta)",
+"url": "https://crececonads.site/novedades-ia/claude-ya-puede-usar-las-apps-de-tu-computadora-en-los-planes-team-y",
+"redes": {
+"threads": {
+"texto": "Novedad de IA: Claude ya puede usar las apps de tu computadora en los planes Team y Enterprise. Está en beta.\n\nVe la pantalla, hace clics y escribe en las apps que vos le permitas. Viene apagado: lo prende el dueño de la cuenta.\n\nSi lo probás, empezá con una tarea repetida, en una compu sin datos sensibles, y permitile solo las apps que necesita.\n\nDetalles:\nhttps://crececonads.site/novedades-ia?utm_source=threads&utm_medium=social&utm_campaign=novedad-claude-computadora#n-2026-11-20-1",
+"estado": "publicado",
+"fecha": "22/11/2026 10:48",
+"link": "https://www.threads.com/@crececonads/post/DgC8vJHkTni"
+},
+"x": {
+"texto": "Claude ya puede usar las apps de tu computadora en los planes Team y Enterprise (beta): ve la pantalla, hace clics y escribe.\n\nCómo se activa y qué cuidar antes de probarlo 👇\nhttps://crececonads.site/novedades-ia?utm_source=x&utm_medium=social&utm_campaign=novedad-claude-computadora#n-2026-11-20-1",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Pasar datos de un mail a una planilla. Cargar pedidos en un sistema. Tareas que se hacen a mano, todos los días.\n\nClaude ahora puede hacerlas en tu computadora.\n\nAnthropic habilitó en beta el \"uso de la computadora\" para los planes Team y Enterprise de Claude. Claude ve la pantalla y trabaja en las apps de escritorio que vos le permitas: hace clics y escribe como lo harías vos.\n\nLo que hay que saber:\n\n→ Funciona desde Claude Desktop, en Mac (macOS 14 o posterior) y Windows.\n→ También se puede usar desde Claude en la web o en el celular, si la computadora tiene Claude Desktop abierto y el acceso activado.\n→ Viene apagado: lo prende el dueño de la cuenta en la configuración de la organización.\n→ Se va habilitando de a poco, así que puede que todavía no te aparezca.\n\nLo que advierte la propia Anthropic, y conviene leer dos veces:\n\n→ No hay una barrera entre Claude y tus apps: puede abrir, cambiar o borrar archivos a través de las apps que le permitas.\n→ Lo que aparece en pantalla, como un mail o una web, puede hacer que haga algo que no pediste.\n→ Las capturas de pantalla que toma quedan guardadas en el chat.\n\nMi lectura: si tu equipo usa Claude Team, elegí una sola tarea repetida y probala primero en una computadora sin datos sensibles. Permitile solo las apps que necesita y mirá lo que hace.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Qué tarea de tu compu le darías primero?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/claude-ya-puede-usar-las-apps-de-tu-computadora-en-los-planes-team-y?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-claude-computadora",
+"estado": "publicado"
+}
+}
+},
+{
+"orden": 6,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-11-23",
+"titulo": "Anuncios que llevan a WhatsApp: el período para responder gratis puede durar hasta 7 días",
+"url": "https://crececonads.site/novedades-meta/anuncios-que-llevan-a-whatsapp-el-periodo-para-responder-gratis-puede",
+"redes": {
+"threads": {
+"texto": "Novedad de Meta: en los anuncios que llevan a WhatsApp, el período en el que Meta no cobra tus mensajes ahora puede durar hasta 7 días. Antes eran 72 horas.\n\nEmpieza cuando respondés, no cuando te escribe el cliente. Aplica a la API de WhatsApp Business.\n\nRespondé rápido y usá esos días para el seguimiento.\n\nDetalles:\nhttps://crececonads.site/novedades-meta?utm_source=threads&utm_medium=social&utm_campaign=novedad-whatsapp-7-dias#n-2026-11-23-1",
+"estado": "publicado",
+"fecha": "23/11/2026 10:50",
+"link": "https://www.threads.com/@crececonads/post/DgFhxKUIIN7"
+},
+"x": {
+"texto": "Anuncios que llevan a WhatsApp: el período en el que Meta no cobra tus mensajes ahora puede durar hasta 7 días, no 72 horas.\n\nCuándo empieza y qué revisar 👇\nhttps://crececonads.site/novedades-meta/anuncios-que-llevan-a-whatsapp-el-periodo-para-responder-gratis-puede?utm_source=x&utm_medium=social&utm_campaign=novedad-whatsapp-7-dias",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si hacés anuncios que abren WhatsApp, hay un cambio que te da más tiempo para hacer seguimiento.\n\nEl período en el que Meta no cobra tus mensajes ahora puede durar hasta 7 días.\n\nCuando alguien te escribe desde un anuncio que abre WhatsApp y le respondés a tiempo, se abre un período en el que Meta no cobra los mensajes que mandás: ni los de marketing, ni los de utilidad, ni los de autenticación, ni los de servicio. Antes duraba 72 horas. Ahora puede quedar abierto hasta 7 días.\n\nLo que hay que saber:\n\n→ Empieza cuando respondés, no cuando te escribe el cliente.\n→ Aplica a la plataforma de WhatsApp Business (la API), cuando el cliente escribe desde la app del celular, Android o iPhone.\n→ Los mensajes que manda el agente de IA de Meta se siguen cobrando.\n→ Meta aclara que puede no estar disponible todavía para todas las cuentas, y algunos artículos de su centro de ayuda todavía dicen 72 horas.\n\nMi lectura: lo valioso no es solo el ahorro, es el tiempo extra para el seguimiento. Respondé rápido cada consulta que llega del anuncio y usá esos días para mandar la foto que te pidieron, recordar lo que quedó en el carrito o avisar cuando vuelve un talle. Antes de contar con los 7 días, fijate en WhatsApp Manager, en Estadísticas, cuántos mensajes te figuran como gratis.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Cuánto tardás hoy en responder una consulta que llega de un anuncio?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-meta/anuncios-que-llevan-a-whatsapp-el-periodo-para-responder-gratis-puede?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-whatsapp-7-dias",
+"estado": "publicado"
+}
+}
+},
+{
+"orden": 7,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-23",
+"titulo": "Power Automate saca el Copilot del diseñador de flujos y \"Describe it to design it\" el 30 de noviembre",
+"url": "https://crececonads.site/novedades-ia/power-automate-saca-el-copilot-del-disenador-de-flujos-y-describe-it",
+"redes": {
+"threads": {
+"texto": "Novedad de IA: el 30/11 Microsoft saca el Copilot del diseñador de Power Automate y la opción \"Describe it to design it\".\n\nTus flujos no se borran ni cambian: los seguís editando en el diseñador visual o con plantillas.\n\nSi en tu negocio usan Power Automate, revisá esta semana que alguien del equipo sepa editar los flujos a mano, sin el chat.\n\nDetalles:\nhttps://crececonads.site/novedades-ia?utm_source=threads&utm_medium=social&utm_campaign=novedad-power-automate#n-2026-11-23-0",
+"estado": "publicado",
+"fecha": "24/11/2026 10:49",
+"link": "https://www.threads.com/@crececonads/post/DgIGdDdINJQ"
+},
+"x": {
+"texto": "Power Automate saca el Copilot del diseñador de flujos y \"Describe it to design it\" el 30/11. Tus flujos no se borran.\n\nQué revisar esta semana 👇\nhttps://crececonads.site/novedades-ia/power-automate-saca-el-copilot-del-disenador-de-flujos-y-describe-it?utm_source=x&utm_medium=social&utm_campaign=novedad-power-automate",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si en tu negocio armaron automatizaciones en Power Automate pidiéndoselas a Copilot, esto te interesa.\n\nEl 30 de noviembre Microsoft saca esa ayuda del diseñador de flujos.\n\nMicrosoft confirmó en su documentación oficial que retira dos funciones de IA de Power Automate para todos los clientes: el Copilot del diseñador de flujos (el panel donde armabas o cambiabas un flujo chateando, resolvías errores y escribías expresiones) y \"Describe it to design it\", la opción para crear un flujo nuevo describiendo con palabras lo que querés automatizar.\n\nLo que hay que saber:\n\n→ Desde el 30/11 esas dos funciones no se van a poder usar.\n→ Tus flujos no se borran, no se mueven ni se cambian, aunque los hayas armado con Copilot.\n→ Vas a poder seguir creándolos, editándolos, probándolos y usándolos en el diseñador visual o a partir de plantillas.\n→ Para seguir armando flujos con lenguaje común, Microsoft propone usar el plugin de Power Automate en un asistente de IA aprobado por tu organización, como GitHub Copilot.\n\nMi lectura: el riesgo no está en los flujos, que siguen andando. Está en que nadie del equipo sepa tocarlos sin el chat. Esta semana revisaría que los flujos importantes funcionen, que alguien sepa editarlos a mano en el diseñador y actualizaría cualquier instructivo interno que diga \"pedíselo a Copilot\".\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Quién en tu equipo sabe editar hoy esas automatizaciones sin ayuda de la IA?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/power-automate-saca-el-copilot-del-disenador-de-flujos-y-describe-it?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-power-automate",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 8,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-24",
+"titulo": "Claude ya manda archivos a tus apps conectadas y los trae de ellas (beta)",
+"url": "https://crececonads.site/novedades-ia/claude-ya-manda-archivos-a-tus-apps-conectadas-y-los-trae-de-ellas",
+"redes": {
+"threads": {
+"texto": "Novedad de IA: Claude ya manda archivos a tus apps conectadas y también los trae de ellas. Está en beta.\n\nPor ejemplo, guarda en tu nube la presentación que te armó, o trae un contrato para revisarlo en el chat.\n\nSi lo probás, revisá los permisos de cada conector y conectá solo apps de confianza.\n\nPlanes y detalles:\nhttps://crececonads.site/novedades-ia/claude-ya-manda-archivos-a-tus-apps-conectadas-y-los-trae-de-ellas?utm_source=threads&utm_medium=social&utm_campaign=novedad-claude-archivos",
+"estado": "publicado",
+"fecha": "25/11/2026 10:50",
+"link": "https://www.threads.com/@crececonads/post/DgKrSNbIHrz"
+},
+"x": {
+"texto": "Claude ya manda archivos a tus apps conectadas y los trae de ellas (beta): guarda en tu nube lo que te armó o trae un archivo para revisarlo en el chat.\n\nPlanes y qué revisar 👇\nhttps://crececonads.site/novedades-ia/claude-ya-manda-archivos-a-tus-apps-conectadas-y-los-trae-de-ellas?utm_source=x&utm_medium=social&utm_campaign=novedad-claude-archivos",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Le pedís a la IA un presupuesto o una presentación, la descargás y la subís a mano a tu carpeta en la nube.\n\nEse paso intermedio empieza a desaparecer en Claude.\n\nAnthropic habilitó en beta que Claude mande un archivo a una app que tengas conectada (por ejemplo, guardar en tu nube la presentación que acaba de hacer) y que traiga un archivo de esa app para trabajarlo en el chat (por ejemplo, un contrato para revisarlo juntos).\n\nLo que hay que saber:\n\n→ Se está habilitando de a poco en los planes Pro, Max y Ultra. En Team y Enterprise viene apagado hasta que lo active el dueño de la cuenta. El plan gratis lo va a tener más adelante.\n→ Funciona en la web, Claude Desktop, el celular y Claude Code, pero no en chats de incógnito.\n→ Solo con apps del directorio de conectores que ya sumaron el soporte de archivos: los conectores propios no sirven.\n→ Claude pide permiso antes de mandar el primer archivo a cada app. Después puede mandar sin preguntar, según los permisos que configures.\n→ Los archivos pasan por los servidores de Anthropic, y borrar el chat no borra el archivo de la app conectada.\n\nMi lectura: probalo con una tarea que hoy hacés a mano, como guardar en tu carpeta el presupuesto que te armó. Pero antes revisá los permisos de cada conector y conectá solo apps de confianza: la propia Anthropic avisa que un archivo puede traer texto escrito para engañar a Claude.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Qué archivo te ahorraría más tiempo no tener que subir y bajar a mano?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/claude-ya-manda-archivos-a-tus-apps-conectadas-y-los-trae-de-ellas?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-claude-archivos",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 9,
+"tipo": "Guía",
+"fecha_web": "2026-11-26",
+"titulo": "Respuestas rápidas en WhatsApp Business: cómo crearlas, ejemplos y qué hacer si no funcionan",
+"url": "https://crececonads.site/guias/respuestas-rapidas-whatsapp-business",
+"redes": {
+"threads": {
+"texto": "Si escribís lo mismo veinte veces por día en WhatsApp, te faltan respuestas rápidas.\n\nEn WhatsApp Business: Herramientas → Respuestas rápidas → agregar. Mensaje, atajo y guardar. En el chat escribís / y la elegís.\n\nSi no se guarda, casi siempre es el atajo: sin espacios y hasta 25 caracteres. Máximo 50.\n\nPaso a paso y ejemplos:\nhttps://crececonads.site/guias/respuestas-rapidas-whatsapp-business?utm_source=threads&utm_medium=social&utm_campaign=respuestas-rapidas",
+"estado": "publicado",
+"fecha": "26/11/2026 10:49",
+"link": "https://www.threads.com/@crececonads/post/DgNQBlVnG53"
+},
+"x": {
+"texto": "¿Escribís lo mismo veinte veces por día en WhatsApp Business?\n\nArmá respuestas rápidas: un atajo, escribís / en el chat y listo. Si no se guarda, revisá que el atajo no tenga espacios.\n\nPaso a paso y ejemplos 👇\nhttps://crececonads.site/guias/respuestas-rapidas-whatsapp-business?utm_source=x&utm_medium=social&utm_campaign=respuestas-rapidas",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "\"¿Hacen envíos?\" \"¿Qué medios de pago aceptan?\" \"¿Tenés talle M?\"\n\nSi tenés una tienda, seguro respondés estas preguntas varias veces por día. Y cada vez las escribís de cero.\n\nPara eso están las respuestas rápidas de WhatsApp Business. Se crean en un minuto y te ahorran escribir lo mismo una y otra vez. Y lo más importante: te ayudan a responder más rápido, que es lo que más pesa cuando alguien te consulta por un producto.\n\nCómo se arman:\n\n→ Pestaña Herramientas, Respuestas rápidas y el botón para agregar una.\n→ Escribís el mensaje (puede llevar foto o video) y le ponés un atajo.\n→ En cualquier chat escribís / y elegís la respuesta. Queda en el campo de texto antes de enviarse, así sumás el nombre del cliente.\n\nSi no se guarda, casi siempre es el formato:\n\n→ El atajo no puede tener espacios ni pasar de 25 caracteres.\n→ El máximo es 50 respuestas guardadas.\n→ En WhatsApp Web y Escritorio las fotos y videos no funcionan, el texto sí.\n→ Una respuesta borrada no se recupera: guardá tus textos en una nota o una planilla.\n\nLo que recomiendo: mirá tus últimos 30 chats, anotá las 5 preguntas que más se repiten y empezá por esas. Escribilas como hablás vos y terminá cada una con una pregunta o un próximo paso.\n\nArmé una guía con el paso a paso, ejemplos para una tienda y un probador para chequear tus atajos antes de cargarlos. Te la dejo en el primer comentario.\n\n¿Cuál es la pregunta que más te repiten por WhatsApp?",
+"comentario": "La guía completa 👉 https://crececonads.site/guias/respuestas-rapidas-whatsapp-business?utm_source=linkedin&utm_medium=social&utm_campaign=respuestas-rapidas",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 10,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-24",
+"titulo": "Claude convierte lo que te arma en una app para tu computadora (beta)",
+"url": "https://crececonads.site/novedades-ia/claude-convierte-lo-que-te-arma-en-una-app-para-tu-computadora-beta",
+"redes": {
+"threads": {
+"texto": "Novedad de IA: Claude ya puede convertir lo que te arma en una app para tu Mac o tu PC. Está en beta.\n\nSe lo pedís con palabras, por ejemplo \"una app que renombre las fotos de una carpeta por fecha\", y la instalás con \"Install as app\".\n\nDale solo los permisos que necesita: Anthropic no revisa estas apps.\n\nDetalles:\nhttps://crececonads.site/novedades-ia/claude-convierte-lo-que-te-arma-en-una-app-para-tu-computadora-beta?utm_source=threads&utm_medium=social&utm_campaign=novedad-claude-app",
+"estado": "publicado",
+"fecha": "27/11/2026 10:49",
+"link": "https://www.threads.com/@crececonads/post/DgP02JAoFxo"
+},
+"x": {
+"texto": "Claude ya convierte lo que te arma en una app para tu Mac o tu PC (beta): se la pedís con palabras y la instalás desde Claude Desktop.\n\nPlanes y qué permisos cuidar 👇\nhttps://crececonads.site/novedades-ia/claude-convierte-lo-que-te-arma-en-una-app-para-tu-computadora-beta?utm_source=x&utm_medium=social&utm_campaign=novedad-claude-app",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Renombrar las fotos de productos una por una. Acordarte de mandar un recordatorio. Tareas chicas que se repiten todas las semanas en la computadora.\n\nAhora le podés pedir a Claude que te arme una app para eso.\n\nAnthropic habilitó en beta que un artefacto que te hace Claude se instale como app en tu Mac o en tu PC con Windows. Se pide en el chat con palabras, por ejemplo \"Hacé una app de Windows que renombre las fotos de una carpeta por fecha\", y después se instala con \"Install as app\".\n\nLo que hay que saber:\n\n→ Está llegando en beta a los planes Free, Pro, Max, Ultra, Team y Enterprise.\n→ Necesita Claude para Mac o Windows, versión 6.28899.0 o posterior.\n→ En Team viene activado, pero el acceso completo a la computadora queda apagado hasta que lo active un admin. En Enterprise está todo apagado hasta que lo active el dueño.\n→ La app pide permiso antes de mandar notificaciones, usar atajos de teclado, correr programas o leer y borrar archivos.\n→ Para abrirla tenés que tener la sesión iniciada en Claude Desktop.\n→ Anthropic no revisa las apps antes de que las instales.\n\nMi lectura: es útil para una tarea chica y repetida, como renombrar fotos o un contador. Dale solo los permisos que hagan falta y no le des acceso completo a la computadora a una app que no sepas quién escribió: con ese permiso puede correr programas y cambiar o borrar tus archivos.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Qué tarea chica de tu compu te gustaría dejar de hacer a mano?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/claude-convierte-lo-que-te-arma-en-una-app-para-tu-computadora-beta?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-claude-app",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 11,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-27",
+"titulo": "Make: los escenarios que usan un \"Reusable prompt\" de OpenAI dejan de funcionar el 30 de noviembre",
+"url": "https://crececonads.site/novedades-ia/make-los-escenarios-que-usan-un-reusable-prompt-de-openai-dejan-de",
+"redes": {
+"threads": {
+"texto": "Si tenés automatizaciones en Make con OpenAI, revisalas antes del 30 de noviembre.\n\nEse día OpenAI da de baja los prompts reutilizables de su API y los escenarios de Make que los usan dejan de correr.\n\nBuscá el módulo \"Generate a response\" con Prompt Type en \"Reusable prompt (deprecated)\" y pasalo a Text prompt.\n\nDetalle:\nhttps://crececonads.site/novedades-ia/make-los-escenarios-que-usan-un-reusable-prompt-de-openai-dejan-de?utm_source=threads&utm_medium=social&utm_campaign=novedad-make-openai",
+"estado": "publicado",
+"fecha": "28/11/2026 10:49",
+"link": "https://www.threads.com/@crececonads/post/DgSZnE2HAW8"
+},
+"x": {
+"texto": "El 30 de noviembre OpenAI da de baja los prompts reutilizables de su API: los escenarios de Make que los usan dejan de correr.\n\nQué módulo revisar y cómo cambiarlo antes de esa fecha 👇\nhttps://crececonads.site/novedades-ia/make-los-escenarios-que-usan-un-reusable-prompt-de-openai-dejan-de?utm_source=x&utm_medium=social&utm_campaign=novedad-make-openai",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si tenés automatizaciones en Make que usan OpenAI, hay una fecha para anotar: 30 de noviembre.\n\nEse día algunas pueden dejar de correr, y conviene revisarlas antes.\n\nMake avisó que el 30 de noviembre OpenAI da de baja los prompts reutilizables de su API. Después de esa fecha, los escenarios de Make que los usan dejan de funcionar. Hasta ese día siguen andando normal.\n\nLo que hay que saber:\n\n→ Afecta al módulo \"Generate a response\" de la app de OpenAI, cuando el campo \"Prompt Type\" está en \"Reusable prompt\". Ahora aparece como \"Reusable prompt (deprecated)\".\n→ No es una sorpresa: OpenAI tiene la baja anotada en su página oficial desde el 3 de junio de 2026.\n→ El arreglo es corto: copiás el texto de ese prompt desde tu cuenta de OpenAI, editás el módulo, cambiás \"Prompt Type\" a \"Text prompt\" o \"Advanced input\" y pegás el texto ahí.\n→ En la misma nota hay otro cambio: las conexiones de Salesforce y Salesforce Pardot ahora vencen después de 30 días seguidos sin uso. El escenario que usa una conexión vencida deja de correr hasta que la vuelvas a autorizar.\n→ Eso pega sobre todo en los escenarios que corren poco, como un informe mensual, o que están en pausa.\n\nMi lectura: lo incómodo de una automatización es que, cuando funciona, uno deja de mirarla. Por eso estos avisos conviene resolverlos el mismo día: buscar los escenarios afectados lleva pocos minutos.\n\nTe dejo la novedad completa, con las fuentes oficiales, en el primer comentario.\n\n¿Tenés anotado en algún lado qué automatizaciones dependen de OpenAI en tu negocio?",
+"comentario": "La novedad completa, con las fuentes oficiales 👉 https://crececonads.site/novedades-ia/make-los-escenarios-que-usan-un-reusable-prompt-de-openai-dejan-de?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-make-openai",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 12,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-27",
+"titulo": "Make suma un plugin para Claude: armás y manejás tus automatizaciones pidiéndolas en el chat",
+"url": "https://crececonads.site/novedades-ia/make-suma-un-plugin-para-claude-armas-y-manejas-tus-automatizaciones",
+"redes": {
+"threads": {
+"texto": "Novedad de IA: Make sumó un plugin para Claude. Armás y manejás tus automatizaciones pidiéndolas en el chat.\n\nLe describís la tarea y Make arma el escenario, conecta las apps y lo corre.\n\nAntes de dejarlo corriendo solo, revisá en Make qué hace en cada paso: cada ejecución gasta créditos de tu plan.\n\nDetalles:\nhttps://crececonads.site/novedades-ia/make-suma-un-plugin-para-claude-armas-y-manejas-tus-automatizaciones?utm_source=threads&utm_medium=social&utm_campaign=novedad-make-claude",
+"estado": "publicado",
+"fecha": "29/11/2026 10:49",
+"link": "https://www.threads.com/@crececonads/post/DgU-Y2LERQd"
+},
+"x": {
+"texto": "Make sumó un plugin para Claude: le describís la tarea en el chat y Make arma la automatización, conecta las apps y la corre.\n\nDónde funciona y qué revisar antes de dejarla corriendo sola 👇\nhttps://crececonads.site/novedades-ia/make-suma-un-plugin-para-claude-armas-y-manejas-tus-automatizaciones?utm_source=x&utm_medium=social&utm_campaign=novedad-make-claude",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Hay tareas que le pedís a Claude todas las semanas, siempre igual: pasar pedidos a una planilla, ordenar datos, armar un resumen.\n\nMake acaba de publicar un plugin para que eso quede armado como una automatización.\n\nEl plugin convierte en escenarios de Make (así se llaman sus automatizaciones) el trabajo repetido que hoy hacés en Claude. Le describís la tarea con tus palabras y Make arma el escenario, conecta las apps que hacen falta y lo corre.\n\nLo que hay que saber:\n\n→ Desde Claude también podés programar el escenario para que corra solo o correrlo cuando quieras.\n→ Podés buscar tus escenarios por nombre, carpeta o estado, y ver el historial de ejecuciones con sus resultados.\n→ Usa los permisos de tu cuenta de Make: los escenarios, las conexiones y los datos guardados quedan en tu organización de Make, donde tu equipo los puede revisar y manejar.\n→ Según Make, está disponible para usuarios de Claude en todos los planes de Make y funciona en Claude Chat, Claude Cowork y Claude Code.\n→ La nota no dice cuántos créditos de Make consume ni qué plan de Claude hace falta.\n\nMi lectura: si ya usás Make y Claude, probalo con una tarea chica y repetida, por ejemplo pasar los pedidos que llegan por mail a una planilla. Y antes de dejarlo corriendo solo, abrí el escenario en Make y revisá qué apps conectó y qué hace en cada paso. Cada ejecución gasta créditos de tu plan de Make, igual que cualquier otro escenario.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Qué tarea que hoy le pedís a la IA una y otra vez te gustaría dejar armada?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/make-suma-un-plugin-para-claude-armas-y-manejas-tus-automatizaciones?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-make-claude",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 13,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-11-30",
+"titulo": "Ya podés ver cómo rinde cada imagen, video y texto dentro de un mismo anuncio",
+"url": "https://crececonads.site/novedades-meta/ya-podes-ver-como-rinde-cada-imagen-video-y-texto-dentro-de-un-mismo",
+"redes": {
+"threads": {
+"texto": "Novedad de Meta Ads: ya podés ver cómo rinde cada imagen y video dentro de un mismo anuncio.\n\nEn el Administrador de anuncios: Desglose, Creativo, Contenido multimedia. Una fila por pieza.\n\nMeta no reparte las impresiones en partes iguales. Una pieza con una o dos ventas todavía no es la ganadora.\n\nDónde verlo:\nhttps://crececonads.site/novedades-meta/ya-podes-ver-como-rinde-cada-imagen-video-y-texto-dentro-de-un-mismo?utm_source=threads&utm_medium=social&utm_campaign=novedad-desglose-creativo",
+"estado": "publicado",
+"fecha": "30/11/2026 10:50",
+"link": "https://www.threads.com/@crececonads/post/DgXjRJ0m3Lq"
+},
+"x": {
+"texto": "Meta Ads ya muestra cómo rinde cada imagen y cada video dentro de un mismo anuncio, con un desglose nuevo en el Administrador de anuncios.\n\nDónde está y cómo leerlo sin sacar conclusiones apuradas 👇\nhttps://crececonads.site/novedades-meta/ya-podes-ver-como-rinde-cada-imagen-video-y-texto-dentro-de-un-mismo?utm_source=x&utm_medium=social&utm_campaign=novedad-desglose-creativo",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Subís cuatro fotos y dos videos a un mismo anuncio. Meta te muestra un solo número.\n\nHasta ahora, saber cuál de esas piezas se llevaba el gasto y cuál traía las ventas era difícil. Eso empieza a cambiar.\n\nEl Administrador de anuncios ahora puede mostrar los resultados de cada pieza por separado, dentro de un mismo anuncio.\n\nLo que hay que saber:\n\n→ Dónde está: Desglose, y dentro de Creative (creativo), la opción Media (contenido multimedia). Ves una fila por cada imagen o video que subiste.\n→ Los textos se ven aparte, en el desglose Dynamic creative element (elemento del contenido dinámico).\n→ Las imágenes o videos que sacaste del anuncio aparecen en el desglose Ad delivery (entrega del anuncio).\n→ Meta publica esos nombres en inglés: en tu cuenta pueden aparecer traducidos.\n→ No incluye lo que Meta mostró como carrusel o colección, ni las conversiones personalizadas, ni algunos eventos como Contactar, Suscribirse o Programar.\n→ Meta aclara que todavía puede no aparecer en todas las cuentas. Verificalo en la tuya.\n\nMi lectura: sirve para decidir qué preparar en la tanda siguiente, pero no es una prueba pareja. Meta no reparte las impresiones en partes iguales, así que una pieza con una o dos ventas todavía no es la ganadora. Yo miraría cuánto gastó cada una y cuántos resultados juntó antes de sacar conclusiones.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Cuántas piezas cargás hoy en un mismo anuncio?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-meta/ya-podes-ver-como-rinde-cada-imagen-video-y-texto-dentro-de-un-mismo?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-desglose-creativo",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 14,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-30",
+"titulo": "Make cambia cuántos créditos gasta su IA desde el 10 de diciembre: revisá tus agentes y escenarios",
+"url": "https://crececonads.site/novedades-ia/make-cambia-cuantos-creditos-gasta-su-ia-desde-el-10-de-diciembre",
+"redes": {
+"threads": {
+"texto": "Si usás la IA de Make, el 10 de diciembre cambia cuántos créditos gasta.\n\nLos modelos recomendados Small, Medium y Large se reemplazan por otros más nuevos, que gastan más. Y Make AI Web Search suma 10 créditos por cada búsqueda.\n\nAntes del 10, abrí cada agente y mirá en la pestaña Model cuál usa.\n\nLos números:\nhttps://crececonads.site/novedades-ia/make-cambia-cuantos-creditos-gasta-su-ia-desde-el-10-de-diciembre?utm_source=threads&utm_medium=social&utm_campaign=novedad-make-creditos",
+"estado": "publicado",
+"fecha": "01/12/2026 10:50",
+"link": "https://www.threads.com/@crececonads/post/DgaIGLVm620"
+},
+"x": {
+"texto": "Make cambia cuántos créditos gasta su IA desde el 10 de diciembre: los modelos recomendados Small, Medium y Large pasan a otros más nuevos, que gastan más.\n\nQué revisar en tus agentes antes de esa fecha 👇\nhttps://crececonads.site/novedades-ia/make-cambia-cuantos-creditos-gasta-su-ia-desde-el-10-de-diciembre?utm_source=x&utm_medium=social&utm_campaign=novedad-make-creditos",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si tenés automatizaciones en Make que usan su IA, el 10 de diciembre van a gastar distinto.\n\nMake avisó que ese día cambian dos cosas, porque OpenAI retira los modelos que usaba.\n\nLo que hay que saber:\n\n→ Make AI Web Search pasa a cobrar por separado lo que lee, lo que responde y la búsqueda. Cada vez que corre suma 10 créditos por la búsqueda y baja el costo por texto procesado: las búsquedas largas gastan menos y las cortas, más.\n→ Los modelos recomendados Small, Medium y Large, que se usan en Make AI Agent y Make AI Toolkit, se reemplazan por modelos más nuevos que gastan más créditos.\n→ Según Make, la misma ejecución gasta entre 1,25 y 2 veces más en Small y Medium, y entre 2,5 y 4 veces más en Large.\n→ Si no cambiás nada, el 10 de diciembre pasás solo al modelo nuevo de tu nivel.\n→ No te afecta el cambio de modelo si elegiste otro de la lista o usás uno propio.\n\nQué haría antes del 10: abrir cada agente y cada escenario, y mirar en la pestaña Model qué modelo usa. Si está en uno de los recomendados, hacer la cuenta de cuántos créditos más va a gastar por mes y decidir: dejarlo, elegir otro modelo de la lista o conectar uno propio (esto último, solo en planes pagos).\n\nY después del 10, probar los agentes. Make avisa que un modelo nuevo puede responder distinto.\n\nMi lectura: es un cambio que se nota recién cuando los créditos se terminan antes de lo esperado.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Sabés hoy qué modelo usa cada uno de tus agentes en Make?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/make-cambia-cuantos-creditos-gasta-su-ia-desde-el-10-de-diciembre?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-make-creditos",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 15,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-01",
+"titulo": "n8n: cuando una automatización falla, el asistente investiga y te deja el arreglo listo para aprobar (vista previa)",
+"url": "https://crececonads.site/novedades-ia/n8n-cuando-una-automatizacion-falla-el-asistente-investiga-y-te-deja",
+"redes": {
+"threads": {
+"texto": "Novedad de n8n: cuando una automatización falla, el asistente investiga solo y te deja el arreglo listo para aprobar.\n\nEstá en vista previa y se activa por proyecto.\n\nNada se publica solo: una persona aprueba o descarta el cambio.\n\nOjo: cada investigación gasta créditos de IA, se arregle o no.\n\nCómo probarlo:\nhttps://crececonads.site/novedades-ia/n8n-cuando-una-automatizacion-falla-el-asistente-investiga-y-te-deja?utm_source=threads&utm_medium=social&utm_campaign=novedad-n8n-arreglos",
+"estado": "publicado",
+"fecha": "02/12/2026 10:49",
+"link": "https://www.threads.com/@crececonads/post/DgcsxXbESJY"
+},
+"x": {
+"texto": "n8n suma flujos que se reparan (vista previa): si una automatización falla, el asistente investiga y te deja el arreglo listo para aprobar.\n\nNada se publica solo. Y cada investigación gasta créditos de IA, se arregle o no 👇\nhttps://crececonads.site/novedades-ia/n8n-cuando-una-automatizacion-falla-el-asistente-investiga-y-te-deja?utm_source=x&utm_medium=social&utm_campaign=novedad-n8n-arreglos",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Una automatización que falla un sábado a la noche y nadie se entera hasta el lunes.\n\nSi usás n8n, eso empieza a tener otra respuesta: los \"self-healing workflows\", flujos que se reparan.\n\nCuando un flujo publicado falla en una ejecución real, el asistente de n8n investiga solo: lee el error y los datos de esa ejecución, busca la causa y, si puede, prepara el arreglo. Después te llega a la bandeja una revisión con qué falló, qué encontró, qué quiere cambiar y qué pudo comprobar.\n\nLo que hay que saber:\n\n→ Está en vista previa, desde la versión 2.50.5, y necesita n8n Assistant.\n→ Se activa por proyecto: elegís qué flujos cubre y quién revisa.\n→ Hay tres resultados posibles: arreglo listo, necesita algo de vos (una credencial o una decisión) o no lo pudo arreglar, con la explicación de lo que probó.\n→ Nada se publica solo: una persona tiene que aprobar el cambio, abrirlo en el editor o descartarlo.\n→ No crea ni cambia credenciales ni tablas de datos.\n→ Cada investigación gasta créditos de IA de tu plan en n8n Cloud, o tokens de tu proveedor en una instalación propia. Y el gasto corre aunque no logre un arreglo.\n\nMi lectura: lo probaría con uno o dos flujos que importan y fallan cada tanto, como los que llaman a servicios de terceros o las sincronizaciones programadas que nadie mira hasta que se frenan. Y antes de aprobar un arreglo, leería el cambio completo.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Cómo te enterás hoy cuando una automatización tuya deja de funcionar?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/n8n-cuando-una-automatizacion-falla-el-asistente-investiga-y-te-deja?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-n8n-arreglos",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 16,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-12-03",
+"titulo": "Publicaciones con imágenes, videos o voces realistas hechas con IA: sin etiqueta pierden alcance",
+"url": "https://crececonads.site/novedades-meta/publicaciones-con-imagenes-videos-o-voces-realistas-hechas-con-ia-sin",
+"redes": {
+"threads": {
+"texto": "¿Publicás fotos, videos o voces hechas con IA que parecen reales?\n\nDesde el 2/12, sin la etiqueta de IA, Meta las deja fuera de las recomendaciones de Facebook e Instagram.\n\nAhora también cuentan las imágenes que parecen fotos reales.\nRetoques menores y dibujos: no hace falta.\nLos anuncios no cambiaron.\n\nQué hacer:\nhttps://crececonads.site/novedades-meta/publicaciones-con-imagenes-videos-o-voces-realistas-hechas-con-ia-sin?utm_source=threads&utm_medium=social&utm_campaign=novedad-etiqueta-ia",
+"estado": "publicado",
+"fecha": "03/12/2026 10:49",
+"link": "https://www.threads.com/@crececonads/post/DgfRibvm3pQ"
+},
+"x": {
+"texto": "Desde el 2/12, Meta deja fuera de las recomendaciones de Facebook e Instagram las publicaciones con imágenes, videos o voces realistas hechas con IA que no llevan la etiqueta de IA.\n\nQué etiquetar y qué no 👇\nhttps://crececonads.site/novedades-meta/publicaciones-con-imagenes-videos-o-voces-realistas-hechas-con-ia-sin?utm_source=x&utm_medium=social&utm_campaign=novedad-etiqueta-ia",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si usás IA para las fotos de producto, los modelos o las voces de tus publicaciones, hay un cambio de Meta que te toca.\n\nDesde el 2 de diciembre, lo que parece real y no lleva la etiqueta de IA pierde alcance.\n\nMeta deja fuera de las recomendaciones de Facebook e Instagram las publicaciones con imágenes o videos que parecen reales, o con audio que suena real, generados con IA y sin etiqueta. Cuando les agregás la etiqueta, vuelven a ser elegibles.\n\nLo que hay que saber:\n\n→ Ahora también se etiquetan las imágenes que parecen fotos reales. Antes la obligación era para video y audio.\n→ Si pasa seguido, puede quedar sin recomendaciones todo el perfil o la página.\n→ No hace falta etiquetar retoques menores con IA ni contenido claramente estilizado, como dibujos o animaciones.\n→ Meta dice que la etiqueta no baja el alcance y que, si se equivoca, podés pedir una revisión.\n→ En Facebook, las páginas que muestran habitualmente a una persona generada con IA tienen que usar la etiqueta nueva \"AI-generated Page\". Las marcas que solo usan IA como herramienta de trabajo, no.\n→ Meta habla de publicaciones comunes, no de anuncios: las reglas de los anuncios no cambiaron.\n\nMi lectura: si publicás contenido hecho con IA que parece real, conviene etiquetarlo al publicarlo, sobre todo el que después usás como anuncio. Y si notás que cae el alcance, mirá el estado de tu cuenta: ahí Meta indica qué contenido necesita la etiqueta.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Ya estás etiquetando lo que publicás hecho con IA?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-meta/publicaciones-con-imagenes-videos-o-voces-realistas-hechas-con-ia-sin?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-etiqueta-ia",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 17,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-03",
+"titulo": "Los GPT personalizados de ChatGPT se retiran el 11 de diciembre: pasalos a un plugin o a un proyecto",
+"url": "https://crececonads.site/novedades-ia/los-gpt-personalizados-de-chatgpt-se-retiran-el-11-de-diciembre",
+"redes": {
+"threads": {
+"texto": "Si tu negocio usa un GPT personalizado en ChatGPT, tenés hasta el 11 de diciembre.\n\nEse día se retiran en todos los planes. El reemplazo: quien lo creó entra a \"My GPTs\" y elige \"Migrate to plugin\".\n\nLos borradores y las acciones armadas a mano no pasan. Publicá la última versión antes y probá el plugin después.\n\nPaso a paso:\nhttps://crececonads.site/novedades-ia/los-gpt-personalizados-de-chatgpt-se-retiran-el-11-de-diciembre?utm_source=threads&utm_medium=social&utm_campaign=novedad-gpt-retiro",
+"estado": "publicado",
+"fecha": "04/12/2026 10:48",
+"link": "https://www.threads.com/@crececonads/post/Dgh2TtWFiag"
+},
+"x": {
+"texto": "Los GPT personalizados de ChatGPT se retiran el 11 de diciembre. Solo quien lo creó puede migrarlo a un plugin, y los borradores no pasan.\n\nQué revisar antes 👇\nhttps://crececonads.site/novedades-ia/los-gpt-personalizados-de-chatgpt-se-retiran-el-11-de-diciembre?utm_source=x&utm_medium=social&utm_campaign=novedad-gpt-retiro",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si en tu negocio alguien armó un GPT personalizado para responder consultas, hacer presupuestos o escribir publicaciones, esto te toca.\n\nEl 11 de diciembre OpenAI retira los GPT personalizados de ChatGPT, en todos los planes.\n\nEse día los GPT y sus páginas dejan de estar disponibles. Las conversaciones que ya tuviste quedan en el historial, pero el asistente deja de funcionar.\n\nLo que hay que saber:\n\n→ El reemplazo son los plugins. Quien creó el GPT entra a \"My GPTs\" y elige \"Migrate to plugin\". Solo el creador lo puede migrar.\n→ Las instrucciones pasan como una skill del plugin y los archivos de conocimiento se copian.\n→ No pasan: las acciones personalizadas (las conexiones a otros servicios armadas a mano), el modelo elegido, los borradores sin publicar ni la forma en que estaba compartido. El plugin arranca privado.\n→ La opción de migrar puede llegar en distintos momentos a cada cuenta, y el plugin puede responder distinto.\n\nLo que haría hoy:\n\n→ Hacer la lista de los GPT que usa el negocio y anotar quién creó cada uno.\n→ Publicar la última versión antes de migrar, copiar aparte las instrucciones y bajar los archivos.\n→ Después de migrar, probar el plugin con los pedidos de siempre y uno difícil.\n→ Si no aparece la opción, armar un proyecto de ChatGPT con las mismas instrucciones y archivos para no quedarse sin nada.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Tenés algún GPT armado que uses todos los días en tu negocio?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/los-gpt-personalizados-de-chatgpt-se-retiran-el-11-de-diciembre?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-gpt-retiro",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 18,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-04",
+"titulo": "Make: los escenarios que usan los modelos GPT-5 y o3 de OpenAI dejan de correr el 11 de diciembre",
+"url": "https://crececonads.site/novedades-ia/make-los-escenarios-que-usan-los-modelos-gpt-5-y-o3-de-openai-dejan",
+"redes": {
+"threads": {
+"texto": "Si tenés automatizaciones en Make que usan OpenAI, tenés hasta el 11 de diciembre.\n\nEse día OpenAI apaga 12 modelos de las familias GPT-5 y o3, y los escenarios que los usan dejan de correr.\n\nAbrí cada escenario y mirá el campo \"Model\": si dice \"(deprecated)\", cambialo y probalo con un caso real.\n\nQué modelo va por cuál:\nhttps://crececonads.site/novedades-ia/make-los-escenarios-que-usan-los-modelos-gpt-5-y-o3-de-openai-dejan?utm_source=threads&utm_medium=social&utm_campaign=novedad-make-gpt5",
+"estado": "publicado",
+"fecha": "05/12/2026 10:49",
+"link": "https://www.threads.com/@crececonads/post/DgkbIXxG8RM"
+},
+"x": {
+"texto": "Make: los escenarios que usan los modelos GPT-5 y o3 de OpenAI dejan de correr el 11 de diciembre.\n\nSi el campo \"Model\" dice \"(deprecated)\", hay que cambiarlo antes.\n\nQué modelo reemplaza a cuál 👇\nhttps://crececonads.site/novedades-ia/make-los-escenarios-que-usan-los-modelos-gpt-5-y-o3-de-openai-dejan?utm_source=x&utm_medium=social&utm_campaign=novedad-make-gpt5",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si en tu negocio hay automatizaciones en Make que usan OpenAI para responder consultas, clasificar mensajes o leer facturas, esto te toca.\n\nEl 11 de diciembre esos escenarios pueden dejar de correr.\n\nMake avisó en sus notas de versión del 4 de diciembre que OpenAI apaga para siempre 12 modelos de las familias GPT-5 y o3. Hasta ese día todo sigue funcionando. Después, los escenarios que tengan elegido uno de esos modelos se frenan.\n\nLo que hay que saber:\n\n→ Los modelos afectados ya aparecen en el campo \"Model\" con la etiqueta \"(deprecated)\" y su fecha de baja.\n→ Los módulos a revisar: \"Generate a response\", \"Generate a completion\", \"Analyze images\", \"Transform text to structured data\", \"Message an assistant\" y las ejecuciones pagas de \"Simple text prompt\".\n→ Reemplazos que recomienda Make: gpt-5 y o3 pasan a gpt-6.1-sol, gpt-5-mini a gpt-6.1-terra y gpt-5-nano a gpt-6-luna.\n→ Una excepción: \"Transform text to structured data\" no acepta gpt-6.1-sol. Ahí hay que elegir otro compatible, como gpt-6-sol o gpt-6.1-terra.\n→ Las imágenes no se cortan: los modelos viejos se redirigen solos al nuevo.\n\nLo que haría hoy:\n\n→ Abrir cada escenario, cambiar el modelo marcado y guardar.\n→ Correrlo una vez con un caso real y comparar con lo que daba antes: un modelo distinto puede responder distinto y gastar distinta cantidad de créditos.\n→ Si el escenario lo armó otra persona o una agencia, pasarle el aviso ya. Quedan pocos días.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Sabés qué modelo usa hoy cada una de tus automatizaciones?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/make-los-escenarios-que-usan-los-modelos-gpt-5-y-o3-de-openai-dejan?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-make-gpt5",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 19,
+"tipo": "Recurso",
+"fecha_web": "2026-11-27",
+"titulo": "Que la IA revise tu ficha como si fuera tu cliente.",
+"url": "https://crececonads.site/recursos/pedido-ia-revisar-ficha-producto",
+"redes": {
+"threads": {
+"texto": "Tu ficha de producto la conocés de memoria. Tu cliente no.\n\nAbrila desde el celular, sacá capturas y pasáselas a una IA con este pedido: que actúe como un cliente y liste las preguntas que le quedan sin responder antes de comprar.\n\nTalle, medidas, envío, cuotas, cambios. Lo que no esté, que lo marque como FALTA.\n\nEl pedido para copiar y un checklist de 10 puntos:\nhttps://crececonads.site/recursos/pedido-ia-revisar-ficha-producto?utm_source=threads&utm_medium=social&utm_campaign=revisar-ficha",
+"estado": "publicado",
+"fecha": "06/12/2026 10:49",
+"link": "https://www.threads.com/@crececonads/post/Dgm_6diFkkF"
+},
+"x": {
+"texto": "Tu ficha de producto la conocés de memoria. Tu cliente no.\n\nPasale capturas a una IA y pedile que la revise como si fuera un cliente desde el celular: qué preguntas le quedan sin responder.\n\nEl pedido para copiar 👇\nhttps://crececonads.site/recursos/pedido-ia-revisar-ficha-producto?utm_source=x&utm_medium=social&utm_campaign=revisar-ficha",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Tu ficha de producto la conocés de memoria.\nPor eso no ves lo que le falta.\n\nCuando armás una ficha, sabés el talle, el material, cuánto tarda el envío y cómo son los cambios. Quien entra desde el celular no sabe nada de eso, y cada duda que la ficha no responde es una pestaña que se cierra.\n\nHay una forma simple de mirarla con otros ojos: pedirle a una IA que la revise como si fuera un cliente.\n\nCómo lo hago:\n\n→ Abro la ficha desde el celular y saco capturas de arriba abajo.\n→ Se las paso a un asistente de IA que lea imágenes, junto con el texto, la tabla de talles, el envío y las cuotas.\n→ Le pido que actúe como un cliente y liste las preguntas que le quedarían sin responder antes de comprar: talle, medidas, envío, cuotas, cambios y tiempos de entrega.\n→ Para cada pregunta, que diga en qué parte de la ficha debería estar la respuesta.\n→ Y una regla: que no invente datos del producto. Si algo no está, lo marca como FALTA.\n\nLo que diga FALTA es lo primero que se corrige.\n\nMi criterio para empezar: no revisar todo el catálogo. Miro las 3 fichas con más visitas, anoto los FALTA y corrijo primero lo que se repite en las tres. Casi siempre es envío o talles.\n\nY un límite que conviene tener claro: la IA marca, vos corregís. Cada dato se revisa antes de publicar.\n\nArmé un recurso con el pedido listo para copiar, un checklist de 10 puntos para mirar la ficha desde el celular y un segundo pedido para reescribir la descripción sin inventar nada. Te lo dejo en el primer comentario.\n\n¿Qué pregunta te llega una y otra vez por mensaje que tu ficha debería estar respondiendo?",
+"comentario": "El recurso completo 👉 https://crececonads.site/recursos/pedido-ia-revisar-ficha-producto?utm_source=linkedin&utm_medium=social&utm_campaign=revisar-ficha",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 20,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-12-07",
+"titulo": "WhatsApp Business: la app deja de tener las herramientas de pedidos",
+"url": "https://crececonads.site/novedades-meta/whatsapp-business-la-app-deja-de-tener-las-herramientas-de-pedidos",
+"redes": {
+"threads": {
+"texto": "Si gestionás pedidos desde la app de WhatsApp Business: WhatsApp está quitando las herramientas de pedidos.\n\nSe va la pestaña Pedidos. El catálogo y los carritos siguen: te llegan como mensajes.\n\nLos pedidos que ya estaban activos se pueden terminar de gestionar hasta el 28/12. Antes, guardá los datos.\n\nQué hacer:\nhttps://crececonads.site/novedades-meta/whatsapp-business-la-app-deja-de-tener-las-herramientas-de-pedidos?utm_source=threads&utm_medium=social&utm_campaign=novedad-wa-pedidos",
+"estado": "publicado",
+"fecha": "07/12/2026 10:49",
+"link": "https://www.threads.com/@crececonads/post/Dgpky-JIDq3"
+},
+"x": {
+"texto": "WhatsApp está quitando las herramientas de pedidos de la app WhatsApp Business. El catálogo y los carritos siguen.\n\nSi usabas la pestaña Pedidos, guardá los datos antes del 28/12 👇\nhttps://crececonads.site/novedades-meta/whatsapp-business-la-app-deja-de-tener-las-herramientas-de-pedidos?utm_source=x&utm_medium=social&utm_campaign=novedad-wa-pedidos",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si tomás pedidos desde la app de WhatsApp Business, hay un cambio que conviene mirar antes de fin de año.\n\nWhatsApp está quitando las herramientas de pedidos de la app.\n\nEl cambio empezó el 15 de noviembre de 2026 y afecta a quienes usaban la app para ordenar sus ventas, no solo para chatear.\n\nLo que se va:\n\n→ La pestaña Pedidos.\n→ Crear pedidos para un cliente.\n→ Aceptar o rechazar carritos con un botón.\n→ Actualizar el estado del pedido o agregar el seguimiento.\n→ Crear cobros directos.\n\nLo que sigue igual:\n\n→ El catálogo, las colecciones y el perfil de empresa.\n→ Tus clientes pueden seguir mirando el catálogo y mandándote carritos. Te llegan como mensajes.\n\nLa fecha que importa: si tenías pedidos aceptados y activos cuando empezó el cambio, podés terminar de gestionarlos con esas herramientas hasta el 28 de diciembre de 2026.\n\nQué haría yo:\n\n→ Si usabas la pestaña Pedidos, guardar antes del 28 de diciembre los datos de cada pedido: cliente, productos, precios, estado del pago y entrega.\n→ De ahora en adelante, cuando llega un carrito, confirmar por chat los productos, el precio, la entrega y el pago.\n→ Avisar también por chat cada novedad del envío o cualquier cambio.\n→ Si en tu app no aparece la pestaña Pedidos, no tenés que hacer nada.\n\nMi lectura: el pedido pasa a vivir en la conversación. Y eso obliga a ser más ordenado con lo que se escribe, porque el chat es el registro.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Usabas la pestaña Pedidos o ya manejabas todo por chat?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-meta/whatsapp-business-la-app-deja-de-tener-las-herramientas-de-pedidos?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-wa-pedidos",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 21,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-07",
+"titulo": "Google Sheets: las mini apps que arma Gemini con tu planilla ya se piden en español",
+"url": "https://crececonads.site/novedades-ia/google-sheets-las-mini-apps-que-arma-gemini-con-tu-planilla-ya-se",
+"redes": {
+"threads": {
+"texto": "Novedad de Google Sheets: las mini apps que arma Gemini con tu planilla ya se piden en español.\n\nSe llama Sheets canvas: describís lo que querés ver (un tablero de ventas, un calendario de entregas) y lo arma con tus datos. Antes era solo en inglés.\n\nEstá en algunos planes y llega de a poco.\n\nCómo pedirlo:\nhttps://crececonads.site/novedades-ia/google-sheets-las-mini-apps-que-arma-gemini-con-tu-planilla-ya-se?utm_source=threads&utm_medium=social&utm_campaign=novedad-sheets-canvas",
+"estado": "publicado",
+"fecha": "08/12/2026 10:48",
+"link": "https://www.threads.com/@crececonads/post/DgsJdNLlZ_t"
+},
+"x": {
+"texto": "Google Sheets: las mini apps que arma Gemini con tu planilla (tableros, calendarios) ya se piden en español.\n\nEn qué planes está y cómo pedirlo 👇\nhttps://crececonads.site/novedades-ia/google-sheets-las-mini-apps-que-arma-gemini-con-tu-planilla-ya-se?utm_source=x&utm_medium=social&utm_campaign=novedad-sheets-canvas",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si llevás tus ventas, pedidos o turnos en una planilla de Google, hay una novedad que te ahorra trabajo.\n\nLas mini apps que arma Gemini con tus datos ya se piden en español.\n\nLa función se llama Sheets canvas. Convierte los datos de una planilla en mini apps interactivas (tableros, tableros de tareas, calendarios) a partir de un pedido escrito con palabras comunes. Hasta ahora solo funcionaba en inglés. Google avisó el 7 de diciembre que suma 28 idiomas, entre ellos el español.\n\nLo que hay que saber:\n\n→ Describís lo que querés en tu idioma y la mini app sale en ese idioma, con sus títulos, etiquetas y controles.\n→ Los datos de la planilla aparecen tal cual están: no se traducen.\n→ Las fechas, los números y las monedas siguen la configuración regional de la planilla.\n→ Está en Google Workspace Business Standard y Plus, Enterprise Standard y Plus, y en Google AI Pro y Ultra, entre otros planes.\n→ Se habilita de a poco: puede tardar hasta 15 días en aparecer.\n→ Crear y editar estas mini apps tiene límites de uso por usuario.\n\nQué haría yo:\n\n→ Abrir la planilla y pedirle a Gemini algo concreto, por ejemplo: \"armame un tablero con las ventas por semana y por producto\".\n→ Revisar que la planilla tenga la configuración regional de Argentina (Archivo > Configuración), porque de ahí salen el formato de las fechas y de la moneda.\n→ Antes de decidir algo con el resultado, comparar dos o tres números del tablero contra la planilla.\n\nMi lectura: muchos negocios ya tienen los datos cargados, lo que falta es verlos ordenados. Esto acorta ese paso, siempre que después controles los números.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Qué te gustaría ver de tu planilla en un tablero?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/google-sheets-las-mini-apps-que-arma-gemini-con-tu-planilla-ya-se?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-sheets-canvas",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 22,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-12-09",
+"titulo": "Meta puede pedirte que verifiques quién anuncia y quién paga, y limitar tus anuncios si no lo hacés",
+"url": "https://crececonads.site/novedades-meta/meta-puede-pedirte-que-verifiques-quien-anuncia-y-quien-paga-y",
+"redes": {
+"threads": {
+"texto": "Meta puede pedirte que verifiques quién anuncia y quién paga. Si no lo hacés, puede limitar o pausar tus anuncios.\n\nTe avisa en el Administrador de anuncios, en Business Suite y por mail, a veces con un plazo.\n\nMirá el estado de tu cuenta en Business Suite y tené a mano tu documento o los papeles del negocio.\n\nQué hacer:\nhttps://crececonads.site/novedades-meta/meta-puede-pedirte-que-verifiques-quien-anuncia-y-quien-paga-y?utm_source=threads&utm_medium=social&utm_campaign=novedad-verificacion",
+"estado": "publicado",
+"fecha": "09/12/2026 10:49",
+"link": "https://www.threads.com/@crececonads/post/DguuUUoG6wu"
+},
+"x": {
+"texto": "Meta puede pedirte que verifiques quién anuncia y quién paga. Si se te pasa el plazo, tus anuncios pueden quedar limitados o pausados.\n\nDónde mirar el estado de tu cuenta 👇\nhttps://crececonads.site/novedades-meta/meta-puede-pedirte-que-verifiques-quien-anuncia-y-quien-paga-y?utm_source=x&utm_medium=social&utm_campaign=novedad-verificacion",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si hacés publicidad en Instagram o Facebook, hay un aviso de Meta que no conviene dejar para después.\n\nMeta puede pedirte que verifiques quién anuncia y quién paga los anuncios.\n\nEl centro de ayuda de Meta lo explica así: la verificación del anunciante confirma la identidad de las personas y los negocios que publican anuncios. Si tu cuenta la necesita, te avisa en el Administrador de anuncios, en Meta Business Suite y por mail.\n\nQué pasa si es obligatoria o se te pasa el plazo:\n\n→ El rendimiento de tus anuncios puede quedar limitado.\n→ Los anuncios pueden pausarse.\n→ Puede que no te deje publicar anuncios nuevos hasta que verifiques.\n→ En algunos casos, la cuenta queda restringida.\n\nCómo funciona:\n\n→ Se verifica al anunciante y a quien paga, que casi siempre son la misma persona o el mismo negocio.\n→ Una persona lo hace con su documento oficial. Un negocio, con sus datos o con documentos de la empresa.\n→ Meta informa el resultado dentro de 2 días hábiles.\n→ Puede volver a pedírtela más adelante, por ejemplo si cambian los datos del negocio.\n\nQué haría yo:\n\n→ Entrar a Meta Business Suite, buscar la sección de autorizaciones y verificaciones y mirar en qué estado está la cuenta.\n→ Si hay un aviso con fecha, completarla antes de esa fecha.\n→ Si no hay fecha, hacerla igual: Meta recomienda adelantarse para que los anuncios no se corten más adelante.\n→ Antes de empezar, tener a mano el documento o los papeles del negocio. Hace falta al menos acceso parcial a la cuenta publicitaria.\n\nMi lectura: conviene resolverlo con tiempo y no en plena campaña de diciembre.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Ya revisaste en qué estado está la verificación de tu cuenta?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-meta/meta-puede-pedirte-que-verifiques-quien-anuncia-y-quien-paga-y?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-verificacion",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 23,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-09",
+"titulo": "Claude con Microsoft 365: las herramientas para mandar mails y crear archivos se empiezan a activar solas (planes Team y Enterprise)",
+"url": "https://crececonads.site/novedades-ia/claude-con-microsoft-365-las-herramientas-para-mandar-mails-y-crear",
+"redes": {
+"threads": {
+"texto": "¿En tu empresa usan Claude (Team o Enterprise) con Microsoft 365? Revisá esto.\n\nLas herramientas para mandar mails y crear archivos se empiezan a activar solas. Claude pide permiso cada vez.\n\nLo que estaba bloqueado sigue bloqueado.\n\nMi consejo: bloqueá lo que no querés que haga nunca.\n\nDónde se revisa:\nhttps://crececonads.site/novedades-ia/claude-con-microsoft-365-las-herramientas-para-mandar-mails-y-crear?utm_source=threads&utm_medium=social&utm_campaign=novedad-claude-m365",
+"estado": "publicado",
+"fecha": "10/12/2026 10:49",
+"link": "https://www.threads.com/@crececonads/post/DgxTGskkUGd"
+},
+"x": {
+"texto": "Claude con Microsoft 365 (Team y Enterprise): las herramientas para mandar mails y crear archivos se empiezan a activar solas, pidiendo permiso cada vez.\n\nQué conviene revisar y bloquear 👇\nhttps://crececonads.site/novedades-ia/claude-con-microsoft-365-las-herramientas-para-mandar-mails-y-crear?utm_source=x&utm_medium=social&utm_campaign=novedad-claude-m365",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si en tu empresa usan Claude conectado a Microsoft 365, hay un ajuste que conviene mirar esta semana.\n\nLas herramientas con las que Claude manda mails y crea archivos se empiezan a activar solas.\n\nAnthropic lo avisó el 9 de diciembre. El conector de Microsoft 365 tiene herramientas de lectura (buscar en Outlook, OneDrive, SharePoint y Teams) y de escritura: mandar mails, manejar borradores y eventos del calendario, crear y modificar archivos, mandar mensajes en Teams en nombre de la persona.\n\nLo que hay que saber:\n\n→ A quién le toca: organizaciones con plan Team o Enterprise que agregaron el conector antes del 9 de noviembre de 2026. Si usás Claude con una cuenta personal, no es para vos.\n→ Las herramientas de escritura que venían apagadas y ningún administrador bloqueó se van activando de a poco en modo \"Always ask\": Claude pide permiso cada vez antes de usarlas.\n→ Lo que ya estaba en \"Blocked\" sigue bloqueado.\n→ Ojo con \"Always allow\": con esa opción Claude usa la herramienta sin preguntarle a nadie, incluso en algunas tareas programadas.\n→ Se revisa en Organization settings > Connectors > Microsoft 365, herramienta por herramienta.\n\nMi criterio: dejaría en \"Always ask\" lo que querés que Claude haga con tu confirmación, como armar un borrador o crear un evento. Y pondría en \"Blocked\" lo que no querés que haga nunca, como mandar mails o mensajes de Teams a clientes.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿En tu empresa alguien revisa qué puede hacer la IA en el correo y los archivos del equipo?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/claude-con-microsoft-365-las-herramientas-para-mandar-mails-y-crear?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-claude-m365",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 24,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-10",
+"titulo": "Claude Duet sale de la vista previa: un agente que revisa tu mail y tu agenda y arranca tareas sin que se lo pidas (planes pagos, disponible en Argentina)",
+"url": "https://crececonads.site/novedades-ia/claude-duet-sale-de-la-vista-previa-un-agente-que-revisa-tu-mail-y-tu",
+"redes": {
+"threads": {
+"texto": "Novedad de IA: Claude Duet salió de la vista previa y ya no tiene lista de espera.\n\nRevisa tu mail y tu agenda, manda un resumen cada mañana y deja borradores listos.\n\nEstá en los planes Pro, Max, Ultra y Team, y Argentina figura en la lista.\n\nOjo: lo que hace solo gasta tu límite semanal.\n\nQué conectarle primero:\nhttps://crececonads.site/novedades-ia/claude-duet-sale-de-la-vista-previa-un-agente-que-revisa-tu-mail-y-tu?utm_source=threads&utm_medium=social&utm_campaign=novedad-claude-duet",
+"estado": "publicado",
+"fecha": "11/12/2026 10:50",
+"link": "https://www.threads.com/@crececonads/post/Dgz4Fd-oNTc"
+},
+"x": {
+"texto": "Claude Duet salió de la vista previa: un agente que revisa tu mail y tu agenda y arranca tareas sin que se lo pidas. Planes pagos, y Argentina está en la lista.\n\nQué hace solo, qué te pregunta antes y cuánto gasta de tu límite 👇\nhttps://crececonads.site/novedades-ia/claude-duet-sale-de-la-vista-previa-un-agente-que-revisa-tu-mail-y-tu?utm_source=x&utm_medium=social&utm_campaign=novedad-claude-duet",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Un asistente de IA que empieza el trabajo antes de que se lo pidas.\nEso es Claude Duet, y desde el 10 de diciembre ya no tiene lista de espera.\n\nAnthropic avisó que salió de la vista previa. Es una app aparte de Claude: le escribís en una sola conversación continua y revisa cada pocas horas las apps que le conectaste, como el mail, el calendario y los documentos.\n\nLo que hay que saber:\n\n→ Cada mañana manda un resumen con las prioridades del día, avisa qué es urgente y deja borradores listos para que los revises.\n→ Trabaja en una computadora propia en la nube: sigue aunque cierres la app, y podés tomar el control cuando quieras.\n→ Está para los planes Pro, Max, Ultra y Team. Argentina figura en la lista de países. El plan Free no lo tiene.\n→ No tiene costo aparte, pero lo que hace por su cuenta cuenta para el límite semanal de tu plan.\n→ Está diseñado para pedir aprobación antes de acciones importantes, como mandar un mail, pero puede hacer cambios chicos sin consultar, como guardar un borrador.\n→ En el plan Team se activa solo el 17 de diciembre, salvo que un Owner lo active antes o elija dejarlo apagado.\n\nMi lectura: conviene arrancar con una sola tarea concreta, conectando primero el mail y el calendario, y leer cada borrador antes de aceptar. Y no darle reglas del tipo \"hacelo sin preguntar\" para nada que salga hacia clientes hasta haberlo visto trabajar unos días.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Qué tarea le darías primero a un asistente que trabaja mientras no estás?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/claude-duet-sale-de-la-vista-previa-un-agente-que-revisa-tu-mail-y-tu?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-claude-duet",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 25,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-11",
+"titulo": "ChatGPT suma GPT-6.3 Astra: ahora le podés subir un video o un audio y preguntarle qué pasa (planes pagos)",
+"url": "https://crececonads.site/novedades-ia/chatgpt-suma-gpt-6-3-astra-ahora-le-podes-subir-un-video-o-un-audio-y",
+"redes": {
+"threads": {
+"texto": "ChatGPT ahora entiende video y audio: le subís una grabación y le preguntás qué pasa.\n\nLlegó con GPT-6.3 Astra y se activa de a poco en los planes pagos.\n\nSirve para resumir una reunión con los minutos de cada tema.\n\nOjo: puede saltearse detalles. Revisá lo importante contra la grabación.\n\nCómo probarlo:\nhttps://crececonads.site/novedades-ia/chatgpt-suma-gpt-6-3-astra-ahora-le-podes-subir-un-video-o-un-audio-y?utm_source=threads&utm_medium=social&utm_campaign=novedad-gpt-astra",
+"estado": "publicado",
+"fecha": "12/12/2026 10:50",
+"link": "https://www.threads.com/@crececonads/post/Dg2c3JPIWfE"
+},
+"x": {
+"texto": "ChatGPT suma GPT-6.3 Astra: en los planes pagos ya le podés subir un video o un audio y preguntarle qué pasa.\n\nSe activa de a poco y puede saltearse detalles: revisá lo importante.\n\nCómo probarlo 👇\nhttps://crececonads.site/novedades-ia/chatgpt-suma-gpt-6-3-astra-ahora-le-podes-subir-un-video-o-un-audio-y?utm_source=x&utm_medium=social&utm_campaign=novedad-gpt-astra",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Hasta ahora, para que ChatGPT te ayudara con una reunión grabada, primero había que pasarla a texto.\n\nEso cambió: ahora le subís el video o el audio y le preguntás directamente qué pasa.\n\nOpenAI presentó el 11 de diciembre GPT-6.3 Astra, su nuevo modelo principal. Lo que cambia en el uso de todos los días es que entiende video y audio: adjuntás una grabación y le hacés preguntas sobre lo que se ve y lo que se escucha.\n\nLo que hay que saber:\n\n→ Se está activando de a poco en los planes Plus, Pro, Business, Edu y Enterprise. El anuncio no nombra a los planes Free ni Go.\n→ Video: archivos MP4 o WebM de hasta 512 MB.\n→ Se elige en el selector de modelos, dentro de Work. No funciona en los chats temporales.\n→ En las cuentas de empresa depende de lo que haya configurado el administrador.\n→ OpenAI aclara que puede revisar solo partes de una grabación y pasar por alto hechos breves, movimientos rápidos o texto chico. Los minutos que marca y quién dice qué pueden estar incompletos o equivocados.\n\nDónde lo probaría primero en un negocio:\n\n→ La grabación de una reunión con un cliente, para sacar el resumen y los pendientes.\n→ Un video de pantalla de un error del sistema, para ver qué pasó antes del aviso.\n→ El video de un producto, para que proponga textos de venta.\n\nMi criterio: pedile siempre los minutos y revisá los datos importantes contra la grabación original antes de usarlos. Y subí solo grabaciones que tengas permiso para compartir: si aparecen clientes o empleados, avisales antes.\n\nTe dejo la novedad completa, con las fuentes oficiales, en el primer comentario.\n\n¿Qué grabación de tu negocio le pasarías primero?",
+"comentario": "La novedad completa, con las fuentes oficiales 👉 https://crececonads.site/novedades-ia/chatgpt-suma-gpt-6-3-astra-ahora-le-podes-subir-un-video-o-un-audio-y?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-gpt-astra",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 26,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-11",
+"titulo": "Claude Cowork retira Dispatch: las tareas programadas que creaste ahí dejan de correr y hay que guardar los datos",
+"url": "https://crececonads.site/novedades-ia/claude-cowork-retira-dispatch-las-tareas-programadas-que-creaste-ahi",
+"redes": {
+"threads": {
+"texto": "Si usabas Dispatch en Claude Cowork: las tareas programadas que creaste ahí dejaron de correr.\n\nAnthropic lo retiró el 11/12. Las que ya estaban en la nube siguen.\n\nLa memoria y los chats no se mudan solos: en Claude Desktop, Settings > Desktop app, elegí \"Download files\". Hacelo ahora.\n\nQué hacer:\nhttps://crececonads.site/novedades-ia/claude-cowork-retira-dispatch-las-tareas-programadas-que-creaste-ahi?utm_source=threads&utm_medium=social&utm_campaign=novedad-dispatch",
+"estado": "publicado",
+"fecha": "13/12/2026 10:50",
+"link": "https://www.threads.com/@crececonads/post/Dg5BpctHDgk"
+},
+"x": {
+"texto": "Claude Cowork retiró Dispatch: las tareas programadas que creaste ahí ya no corren y la memoria y los chats hay que guardarlos a mano.\n\nCómo descargarlos y con qué reemplazarlo 👇\nhttps://crececonads.site/novedades-ia/claude-cowork-retira-dispatch-las-tareas-programadas-que-creaste-ahi?utm_source=x&utm_medium=social&utm_campaign=novedad-dispatch",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si en algún momento le pediste a Claude desde el celular que te armara una tarea programada con Dispatch, revisala hoy.\n\nAnthropic retiró Dispatch el 11 de diciembre, y esas tareas dejaron de correr.\n\nDispatch era una beta limitada de Claude Cowork: le mandabas mensajes a Claude desde el celular y trabajaba en tu computadora. Ahora quedó retirada para todos.\n\nLo que hay que saber:\n\n→ Ya no se le pueden mandar mensajes ni vincular celulares nuevos, y no llegan más sus notificaciones.\n→ Las tareas programadas que se crearon en Dispatch y seguían en tu computadora dejan de correr. Las que ya habían pasado a la nube siguen funcionando.\n→ La memoria, los chats y la lista de tareas no se mudan solos. Se guardan desde Claude Desktop, en Settings > Desktop app: \"Download files\" (un zip) o \"Copy to project\" (solo Pro, Max y Ultra).\n→ Esas opciones quedan disponibles por lo menos 30 días desde que te apareció el aviso. No hay fecha fija.\n→ La lista de tareas que se guarda es solo una descripción: no vuelve a ejecutar nada.\n\nMi lectura: lo que más me preocupa no es el chat, son las tareas que alguien dejó corriendo para el negocio, como un informe semanal o un control de mails, y que ahora frenaron sin hacer ruido. Antes de rearmarlas en Claude Cowork, conviene revisar las tareas actuales para no duplicar las que ya estaban en la nube.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Tenías alguna tarea del negocio corriendo con Dispatch?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/claude-cowork-retira-dispatch-las-tareas-programadas-que-creaste-ahi?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-dispatch",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 27,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-12-14",
+"titulo": "Reglas de valor por ubicación: ahora el ajuste tiene un tope más bajo",
+"url": "https://crececonads.site/novedades-meta/reglas-de-valor-por-ubicacion-ahora-el-ajuste-tiene-un-tope-mas-bajo",
+"redes": {
+"threads": {
+"texto": "¿Usás reglas de valor en Meta Ads para pagar menos en una ubicación? Revisá el porcentaje.\n\nPor público podés bajar la puja hasta un 90 %. Por ubicación (Reels, Stories, feed), ahora solo hasta un 50 %.\n\nSi no querés salir en una ubicación, usá las exclusiones de ubicación de la cuenta.\n\nQué cambió:\nhttps://crececonads.site/novedades-meta/reglas-de-valor-por-ubicacion-ahora-el-ajuste-tiene-un-tope-mas-bajo?utm_source=threads&utm_medium=social&utm_campaign=novedad-reglas-valor-ubicacion",
+"estado": "publicado",
+"fecha": "14/12/2026 10:50",
+"link": "https://www.threads.com/@crececonads/post/Dg7mZv9lUIp"
+},
+"x": {
+"texto": "Meta Ads: en las reglas de valor por ubicación (Reels, Stories, feed) ahora solo podés bajar la puja hasta un 50 %. Por público sigue el tope del 90 %.\n\nQué revisar en tus campañas 👇\nhttps://crececonads.site/novedades-meta/reglas-de-valor-por-ubicacion-ahora-el-ajuste-tiene-un-tope-mas-bajo?utm_source=x&utm_medium=social&utm_campaign=novedad-reglas-valor-ubicacion",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si usás reglas de valor para pagar menos en alguna ubicación de Meta Ads, conviene revisar el porcentaje.\n\nMeta cambió el tope del ajuste por ubicación.\n\nLas reglas de valor le dicen a Meta cuánto más (o cuánto menos) vale para tu negocio un resultado que viene de cierta edad, género, lugar, dispositivo o ubicación. Con eso, Meta ajusta la puja.\n\nLo que dice ahora el centro de ayuda de Meta:\n\n→ Por público o por lugar de conversión: podés subir la puja hasta un 1.000 % o bajarla hasta un 90 %.\n→ Por ubicación (Reels, Stories, el feed): solo podés subirla hasta un 300 % o bajarla hasta un 50 %.\n→ Siguen sin funcionar con la estrategia de objetivo de ROAS ni con el límite de puja.\n→ Meta no publicó la fecha del cambio. Según la prensa especializada, hasta principios de diciembre el tope para bajar por ubicación también era del 90 %.\n\nQué haría yo:\n\n→ Si tenés una regla que baja la puja en una ubicación que no te vende, fijate que no pase del 50 %.\n→ Si lo que querés es que tus anuncios directamente no salgan ahí, usá las exclusiones de ubicación de la configuración de la cuenta, no una regla de valor.\n→ Empezá con ajustes chicos y mirá el costo por resultado, que puede subir.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Usás reglas de valor en tus campañas o todavía no las probaste?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-meta/reglas-de-valor-por-ubicacion-ahora-el-ajuste-tiene-un-tope-mas-bajo?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-reglas-valor-ubicacion",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 28,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-15",
+"titulo": "Make: llega Make Knowledge, una biblioteca de información de tu negocio para tus agentes y automatizaciones (beta abierta)",
+"url": "https://crececonads.site/novedades-ia/make-llega-make-knowledge-una-biblioteca-de-informacion-de-tu-negocio",
+"redes": {
+"threads": {
+"texto": "Novedad de Make: llega Make Knowledge, en beta abierta.\n\nLa info de tu negocio en un solo lugar, sincronizada con Drive o Notion, para tus agentes y escenarios.\n\nOjo: si tu agente ya tenía archivos cargados, pasan ahí y cuentan para los límites de tu plan.\n\nQué revisar:\nhttps://crececonads.site/novedades-ia/make-llega-make-knowledge-una-biblioteca-de-informacion-de-tu-negocio?utm_source=threads&utm_medium=social&utm_campaign=novedad-make-knowledge",
+"estado": "publicado",
+"fecha": "15/12/2026 10:50",
+"link": "https://www.threads.com/@crececonads/post/Dg-LO2HkX1w"
+},
+"x": {
+"texto": "Make lanzó Make Knowledge (beta abierta): la info de tu negocio en un solo lugar, sincronizada con Drive o Notion, para tus agentes y escenarios.\n\nSi tu agente ya tenía archivos, pasan ahí y cuentan para los límites del plan 👇\nhttps://crececonads.site/novedades-ia/make-llega-make-knowledge-una-biblioteca-de-informacion-de-tu-negocio?utm_source=x&utm_medium=social&utm_campaign=novedad-make-knowledge",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si tenés un agente de Make que responde consultas, hay un cambio que conviene mirar hoy.\n\nMake lanzó Make Knowledge, en beta abierta: una biblioteca con la información de tu negocio para tus agentes y automatizaciones.\n\nEs un lugar único donde guardás lo que sabe tu empresa, para que lo usen las personas del equipo, los agentes de IA de Make, los escenarios y asistentes conectados como Claude o ChatGPT.\n\nLo que hay que saber:\n\n→ Se abre desde \"Knowledge\" en el menú de la izquierda.\n→ Podés importar desde Google Drive, Notion, Confluence, GitHub y sitios web, subir archivos o crear documentos dentro de Make.\n→ Lo importado puede quedar sincronizado con su origen, según el plan.\n→ Guardás el contenido a nivel equipo u organización para controlar quién lo usa.\n→ Reemplaza la forma anterior de cargarles conocimiento a los agentes: los archivos que ya tenían pasan a Make Knowledge y cuentan para sus límites.\n→ Los límites son de la beta y pueden cambiar.\n\nMi lectura: lo más útil es la sincronización. Si cargás precios, envíos y políticas de cambio desde la carpeta de Drive donde ya los tenés, el agente no queda desactualizado cuando cambiás algo. Como es beta, lo probaría primero con un agente interno o con pocas consultas antes de dejarlo atendiendo clientes.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Qué información de tu negocio contestás a mano todos los días?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/make-llega-make-knowledge-una-biblioteca-de-informacion-de-tu-negocio?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-make-knowledge",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 29,
+"tipo": "Guía",
+"fecha_web": "2026-12-15",
+"titulo": "Biblioteca de anuncios de Meta: cómo ver los anuncios de tu competencia y qué no te muestra",
+"url": "https://crececonads.site/guias/biblioteca-anuncios-meta-competencia",
+"redes": {
+"threads": {
+"texto": "¿Querés ver qué anuncios tiene prendidos tu competencia? Es gratis y público.\n\nEntrás a la Biblioteca de anuncios de Meta, elegís Argentina y buscás la marca: ves cada anuncio activo, su texto y desde cuándo corre.\n\nLo que no ves: cuánto gastan, a cuánta gente llegan ni lo que ya apagaron.\n\nNo copies: buscá el ángulo que nadie usa.\n\nPaso a paso:\nhttps://crececonads.site/guias/biblioteca-anuncios-meta-competencia?utm_source=threads&utm_medium=social&utm_campaign=biblioteca-anuncios",
+"estado": "publicado",
+"fecha": "16/12/2026 10:50",
+"link": "https://www.threads.com/@crececonads/post/DhAv934lVm1"
+},
+"x": {
+"texto": "Los anuncios activos de tu competencia se ven gratis en la Biblioteca de anuncios de Meta.\n\nLo que no te muestra: cuánto gastan, a cuánta gente llegan ni lo que ya apagaron.\n\nCómo buscar y qué mirar 👇\nhttps://crececonads.site/guias/biblioteca-anuncios-meta-competencia?utm_source=x&utm_medium=social&utm_campaign=biblioteca-anuncios",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "\"¿Cómo hago para ver qué anuncios está pasando mi competencia?\"\n\nSe puede, es gratis y es público. Pero conviene saber bien qué te muestra y qué no.\n\nLa herramienta es la Biblioteca de anuncios de Meta. Entrás a facebook.com/ads/library, elegís el país, buscás el nombre de la marca o una palabra, y ves todos sus anuncios activos en Facebook e Instagram: la imagen o el video, el texto y la fecha en que empezó cada uno.\n\nLo que casi nadie aclara: para los anuncios comerciales que no salen en Europa, que es el caso de casi todas las tiendas online de Argentina, la Biblioteca no muestra cuánto gastan, a cuánta gente llegan, a quién apuntan ni los anuncios que ya se apagaron.\n\nComo no ves números, el valor está en leer bien lo que sí ves. Lo que me pregunto cuando reviso una marca:\n\n→ ¿Qué productos empuja? Si muchos anuncios repiten el mismo, está apostando ahí.\n→ ¿Qué formatos usa? Video corto, foto de producto, carrusel.\n→ ¿Qué ángulo usa? Precio y cuotas, envío gratis, calidad, testimonio.\n→ ¿Desde cuándo está activo? Mucho tiempo prendido es una pista, no una prueba.\n→ ¿Adónde lleva? A la tienda, a WhatsApp o a un formulario.\n\nMi criterio: mirá antes de armar tu campaña, no copies y buscá el hueco que nadie está usando. Y guardá capturas, porque lo que se apaga desaparece.\n\nArmé una guía con el paso a paso y la tabla de qué muestra según el tipo de anuncio. Te la dejo en el primer comentario.\n\n¿Revisás los anuncios de tu competencia antes de armar los tuyos?",
+"comentario": "La guía completa 👉 https://crececonads.site/guias/biblioteca-anuncios-meta-competencia?utm_source=linkedin&utm_medium=social&utm_campaign=biblioteca-anuncios",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 30,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-16",
+"titulo": "Google Workspace: los planes Business (Starter, Standard y Plus) ahora incluyen Gemini para empresas, con el agente que hace tareas de varios pasos",
+"url": "https://crececonads.site/novedades-ia/google-workspace-los-planes-business-starter-standard-y-plus-ahora",
+"redes": {
+"threads": {
+"texto": "Novedad de IA: los planes Business de Google Workspace ahora incluyen Gemini para empresas.\n\nEn Standard y Plus, el agente trabaja en Gmail, Docs y Drive y hace tareas de varios pasos.\n\nLo activa el administrador. Todavía no está confirmado para Argentina.\n\nDónde fijarte:\nhttps://crececonads.site/novedades-ia/google-workspace-los-planes-business-starter-standard-y-plus-ahora?utm_source=threads&utm_medium=social&utm_campaign=novedad-gemini-workspace-business",
+"estado": "publicado",
+"fecha": "17/12/2026 10:51",
+"link": "https://www.threads.com/@crececonads/post/DhDU1eXFYkR"
+},
+"x": {
+"texto": "Google Workspace: los planes Business ahora incluyen Gemini para empresas, con un agente que hace tareas de varios pasos en Gmail, Docs y Drive.\n\nLo activa el administrador. Dónde fijarte 👇\nhttps://crececonads.site/novedades-ia/google-workspace-los-planes-business-starter-standard-y-plus-ahora?utm_source=x&utm_medium=social&utm_campaign=novedad-gemini-workspace-business",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si tu negocio usa Google Workspace con plan Business, hay un cambio que conviene mirar esta semana.\n\nGemini para empresas pasa a estar incluido en el plan, sin licencias aparte.\n\nGoogle lo anunció el 16 de diciembre. Es su asistente y agente de IA para empresas, con controles de administrador.\n\nLo que hay que saber:\n\n→ En Business Standard y Plus, el agente funciona dentro de Gmail, Docs, Drive, Calendar y Workspace Studio. Puede convertir cadenas de mails y archivos de Drive en informes, hacer tareas de varios pasos y tareas programadas.\n→ En Business Starter, llega Gemini para empresas en la web y el celular.\n→ Cada usuario tiene un límite de uso incluido según el plan. Los créditos por uso y los modelos de otras empresas arrancan apagados.\n→ Si ya tenías Workspace, el administrador lo tiene que activar una vez. El despliegue sigue hasta enero de 2027.\n→ Google no publica lista de países: no está confirmado que ya llegue a la Argentina.\n\nMi lectura: si sos el administrador, entrá a admin.google.com y buscá Gemini for business. Si aparece la opción, ya está habilitado. Probalo con algo concreto: que lea los mails de un proveedor y los archivos de ese pedido y te arme un resumen con lo pendiente. Y dejá apagados los créditos por uso hasta ver cuánto usa tu equipo.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Qué tarea de tu mail le darías primero a un agente?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/google-workspace-los-planes-business-starter-standard-y-plus-ahora?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-gemini-workspace-business",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 31,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-17",
+"titulo": "Claude Sheets sale de beta: Claude te arma planillas con fórmulas (presupuestos, seguimientos, modelos) en todos los planes, incluido el gratis",
+"url": "https://crececonads.site/novedades-ia/claude-sheets-sale-de-beta-claude-te-arma-planillas-con-formulas",
+"redes": {
+"threads": {
+"texto": "Novedad de IA: Claude Sheets salió de beta y se está habilitando en todos los planes, incluido el gratis.\n\nLe pedís en el chat un presupuesto o un seguimiento de pedidos y te arma una planilla con pestañas y fórmulas.\n\nAntes de decidir con esos números, hacé clic en un total y mirá de qué fórmula sale.\n\nCómo probarlo:\nhttps://crececonads.site/novedades-ia/claude-sheets-sale-de-beta-claude-te-arma-planillas-con-formulas?utm_source=threads&utm_medium=social&utm_campaign=novedad-claude-sheets",
+"estado": "publicado",
+"fecha": "18/12/2026 10:50",
+"link": "https://www.threads.com/@crececonads/post/DhF5l6dkVo5"
+},
+"x": {
+"texto": "Claude Sheets salió de beta: Claude te arma planillas con fórmulas en todos los planes, incluido el gratis.\n\nQué suma y un pedido para probarlo hoy 👇\nhttps://crececonads.site/novedades-ia/claude-sheets-sale-de-beta-claude-te-arma-planillas-con-formulas?utm_source=x&utm_medium=social&utm_campaign=novedad-claude-sheets",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "¿Llevás los pedidos o el presupuesto del mes en una planilla que armaste a mano?\n\nDesde el 17 de diciembre, Claude te la puede armar con fórmulas, en todos los planes. Incluido el gratis.\n\nAnthropic avisó que Claude Sheets salió de beta y se está habilitando de a poco. Le pedís en cualquier chat un seguimiento, un presupuesto o un modelo de costos, y Claude arma una planilla con pestañas y fórmulas que vos, tu equipo y Claude pueden seguir editando.\n\nLo que suma al salir de beta:\n\n→ Planillas conectadas: una pestaña se llena con datos de un conector y se actualiza con un clic, sin volver a exportar.\n→ Planillas dinámicas: probás escenarios moviendo controles deslizantes y ves de qué fórmula sale cada número.\n→ Gráficos que describís con palabras.\n→ Tablas dinámicas, vistas filtradas y lugar para planillas más grandes.\n→ En Enterprise se activa solo el 6 de enero para las organizaciones elegibles que no eligieron una opción.\n\nMi lectura: lo probaría con algo que hoy llevo a mano. Por ejemplo: \"armame una planilla para seguir los pedidos de diciembre, con cliente, producto, monto, seña y saldo, y un total por semana\".\n\nEso sí: antes de decidir con esos números, hacé clic en un total y mirá de dónde sale. Y no pegues datos sensibles de clientes si no hace falta.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Qué planilla te gustaría dejar de armar a mano?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/claude-sheets-sale-de-beta-claude-te-arma-planillas-con-formulas?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-claude-sheets",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 32,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-18",
+"titulo": "n8n: los agentes que armás en n8n ahora pueden tener reglas fijas (guardrails) para no pasar datos, no salirse del tema y pedir permiso antes de actuar (vista previa)",
+"url": "https://crececonads.site/novedades-ia/n8n-los-agentes-que-armas-en-n8n-ahora-pueden-tener-reglas-fijas",
+"redes": {
+"threads": {
+"texto": "¿Tenés un agente de n8n atendiendo clientes?\n\nn8n suma reglas fijas (guardrails): no pasar datos personales, no salirse del tema y pedir aprobación antes de usar una herramienta.\n\nOjo: está en vista previa y pide n8n 3.7, que hoy es beta. Tus agentes no cambian hasta que les sumás reglas.\n\nCuáles sumaría primero:\nhttps://crececonads.site/novedades-ia/n8n-los-agentes-que-armas-en-n8n-ahora-pueden-tener-reglas-fijas?utm_source=threads&utm_medium=social&utm_campaign=novedad-n8n-guardrails",
+"estado": "publicado",
+"fecha": "19/12/2026 10:51",
+"link": "https://www.threads.com/@crececonads/post/DhIeartllSO"
+},
+"x": {
+"texto": "n8n suma guardrails para sus agentes: reglas fijas para no pasar datos personales, no salirse del tema y pedir aprobación antes de actuar.\n\nVista previa, desde n8n 3.7 (hoy beta).\n\nQué reglas sumar primero 👇\nhttps://crececonads.site/novedades-ia/n8n-los-agentes-que-armas-en-n8n-ahora-pueden-tener-reglas-fijas?utm_source=x&utm_medium=social&utm_campaign=novedad-n8n-guardrails",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si tenés un agente de IA atendiendo clientes por WhatsApp, la pregunta no es solo qué responde.\nEs qué no tiene que hacer nunca.\n\nn8n anunció el 18 de diciembre los guardrails para sus agentes: reglas fijas que revisan lo que entra y lo que sale, sin depender de que el modelo \"se acuerde\" de las instrucciones.\n\nLo que hay que saber:\n\n→ Vienen siete reglas listas: palabras bloqueadas, datos personales, claves y tokens, links fuera de tu lista, intentos de saltarse las instrucciones, contenido inapropiado y preguntas fuera de tema.\n→ Para cada regla elegís qué pasa: frenar el pedido, tachar lo que encontró y seguir, o mandarlo a revisión de una persona.\n→ Se puede pedir aprobación (en Slack, Teams o un flujo) antes de que el agente use una herramienta, y fijar un tope de gasto por conversación y otro mensual.\n→ Está desde n8n 3.7, que hoy es beta, y en vista previa: n8n aconseja no depender de esto en producción.\n→ Los agentes que ya tenés no cambian hasta que les agregás reglas.\n\nMi lectura: cuando tu n8n esté en la 3.7, yo arrancaría con dos reglas (datos personales en lo que el agente manda a sus herramientas, y tema, para que solo hable de tu negocio), aprobación en devoluciones o cambios de precio, y después intentaría \"romperlo\" en el chat de prueba.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Qué es lo que más te preocupa que haga un agente de IA con tus clientes?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/n8n-los-agentes-que-armas-en-n8n-ahora-pueden-tener-reglas-fijas?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-n8n-guardrails",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 33,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-17",
+"titulo": "Google Vids: convertí un documento o un PDF en un video de resumen, de venta o de paso a paso, eligiendo duración y estilo (Workspace Business y Google AI)",
+"url": "https://crececonads.site/novedades-ia/google-vids-converti-un-documento-o-un-pdf-en-un-video-de-resumen-de",
+"redes": {
+"threads": {
+"texto": "Novedad de IA: Google Vids ahora convierte un Doc o un PDF en video, y vos elegís cómo.\n\nTipo: resumen, venta o paso a paso. Duración: 30 segundos, 1 minuto o de 2 a 3. Y el estilo visual.\n\nProbalo con la ficha de un producto para un video corto de venta, y revisá precios y datos antes de mandarlo.\n\nCómo usarlo:\nhttps://crececonads.site/novedades-ia/google-vids-converti-un-documento-o-un-pdf-en-un-video-de-resumen-de?utm_source=threads&utm_medium=social&utm_campaign=novedad-vids-doc-video",
+"estado": "publicado",
+"fecha": "20/12/2026 10:49",
+"link": "https://www.threads.com/@crececonads/post/DhLDHSHFnKv"
+},
+"x": {
+"texto": "Google Vids ahora convierte un Doc o un PDF en un video de resumen, de venta o paso a paso, y elegís duración (30 s a 3 min) y estilo.\n\nQué planes lo tienen y cómo probarlo 👇\nhttps://crececonads.site/novedades-ia/google-vids-converti-un-documento-o-un-pdf-en-un-video-de-resumen-de?utm_source=x&utm_medium=social&utm_campaign=novedad-vids-doc-video",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Tenés la ficha de un producto o el instructivo para hacer un pedido en un documento.\nAhora Google Vids lo puede convertir en un video, y vos elegís cómo.\n\nGoogle avisó el 17 de diciembre una mejora en la función de Vids que transforma un Google Doc o un PDF en video.\n\nLo que cambió:\n\n→ Elegís el tipo de video: un resumen, una presentación de venta, una guía paso a paso, o usar el texto del documento como guion.\n→ Elegís la duración: 30 segundos, 1 minuto o de 2 a 3 minutos.\n→ Elegís el estilo visual: ilustración 3D, \"graphic pop\", minimalismo de mitad de siglo, o una imagen de referencia propia.\n→ Vids pasa al video las imágenes del documento que sirven, para que se parezca al material original.\n→ Se usa desde Google Vids y desde Google Docs.\n\nEstá en los planes Business Starter, Standard y Plus de Google Workspace, en Enterprise y en Google AI Plus, Pro y Ultra para cuentas personales, entre otros. Se está habilitando de a poco desde el 10 de diciembre y puede tardar hasta 15 días en aparecer.\n\nMi lectura: es una forma rápida de sacarle un video a material que ya tenés escrito. Yo lo probaría con la ficha de un producto para un video corto de venta de 30 segundos. Eso sí: antes de mandarlo a clientes, revisá precios, datos y que las imágenes sean las correctas.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Qué documento de tu negocio convertirías primero en video?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-ia/google-vids-converti-un-documento-o-un-pdf-en-un-video-de-resumen-de?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-vids-doc-video",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 34,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-12-21",
+"titulo": "Eventos automáticos del píxel: Meta puede activarlos en tu píxel si no decís que no",
+"url": "https://crececonads.site/novedades-meta/eventos-automaticos-del-pixel-meta-puede-activarlos-en-tu-pixel-si-no",
+"redes": {
+"threads": {
+"texto": "Revisá tu mail: Meta puede activar los eventos automáticos en tu píxel si no decís que no.\n\nManda un aviso y los activa 30 días después. Cada evento nuevo se publica solo si no lo revisás en 7 días.\n\nOjo: las compras que suma no traen valor ni moneda. No las uses para medir ventas ni ROAS.\n\nQué revisar:\nhttps://crececonads.site/novedades-meta/eventos-automaticos-del-pixel-meta-puede-activarlos-en-tu-pixel-si-no?utm_source=threads&utm_medium=social&utm_campaign=novedad-eventos-automaticos-pixel",
+"estado": "publicado",
+"fecha": "21/12/2026 10:50",
+"link": "https://www.threads.com/@crececonads/post/DhNn8FFESX2"
+},
+"x": {
+"texto": "Meta puede activar los eventos automáticos en tu píxel si no decís que no: avisa por mail y los prende a los 30 días. Las compras que suman no traen valor.\n\nQué revisar antes de la fecha del aviso 👇\nhttps://crececonads.site/novedades-meta/eventos-automaticos-del-pixel-meta-puede-activarlos-en-tu-pixel-si-no?utm_source=x&utm_medium=social&utm_campaign=novedad-eventos-automaticos-pixel",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Si tenés el píxel de Meta en tu tienda, revisá tu mail.\n\nMeta puede activar los eventos automáticos en tu píxel si no decís que no.\n\nLos eventos automáticos usan IA para detectar, en lo que tu píxel ya registra de tu web, acciones que se parecen a eventos estándar (iniciar el pago, comprar) y sumarlas sin tocar código.\n\nLo que dice el centro de ayuda de Meta:\n\n→ En algunos píxeles que ya existen (los que usaban el seguimiento automático sin código anterior o los que Meta elige para una prueba), Meta manda un aviso y los activa 30 días después, salvo que elijas no participar antes.\n→ Después, cada evento automático nuevo te llega por mail. Si no lo revisás en 7 días, se publica solo.\n→ Las compras que suma este sistema no traen valor ni moneda.\n→ Los eventos que ya configuraste no se tocan.\n\nQué haría yo:\n\n→ Revisar el mail y el Administrador de eventos por si llegó el aviso.\n→ Si tu tienda ya manda bien sus eventos (por la integración de tu plataforma o con la API de Conversiones), decidir antes de la fecha si lo querés activado.\n→ Si lo activás, revisar cada evento nuevo dentro de los 7 días y no usar esas compras para medir ventas ni ROAS.\n→ Si ves más eventos en los reportes, no dar por hecho que son más ventas.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.\n\n¿Sabés hoy de dónde salen los eventos que mide tu píxel?",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-meta/eventos-automaticos-del-pixel-meta-puede-activarlos-en-tu-pixel-si-no?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-eventos-automaticos-pixel",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 35,
+"tipo": "Recurso",
+"fecha_web": "2026-12-13",
+"titulo": "Tus carritos abandonados, uno a uno y con tu mensaje.",
+"url": "https://crececonads.site/recursos/carritos-abandonados-link-3-mensajes",
+"redes": {
+"threads": {
+"texto": "Si tenés Tiendanube, tus carritos abandonados ya están en una lista. Abrila antes de automatizar nada.\n\nVentas > Carritos abandonados. Elegí los de más monto y los más recientes, copiá el link y escribile por WhatsApp a quien dejó su celular.\n\nCon tu mensaje, su producto y su nombre. Dos mensajes como máximo.\n\nLos 3 mensajes modelo:\nhttps://crececonads.site/recursos/carritos-abandonados-link-3-mensajes?utm_source=threads&utm_medium=social&utm_campaign=carritos-abandonados",
+"estado": "publicado",
+"fecha": "21/12/2026 12:12",
+"link": "https://www.threads.com/@crececonads/post/DhNxWsJFcpQ"
+},
+"x": {
+"texto": "Tus carritos abandonados de Tiendanube ya están en una lista: Ventas > Carritos abandonados.\n\nCopiá el link de cada uno y escribí por WhatsApp con tu mensaje. Dos como máximo.\n\nLos 3 mensajes modelo 👇\nhttps://crececonads.site/recursos/carritos-abandonados-link-3-mensajes?utm_source=x&utm_medium=social&utm_campaign=carritos-abandonados",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Antes de automatizar los carritos abandonados, abrí la lista.\n\nEn Tiendanube ya está en tu panel, y la mayoría no la mira.\n\nEn octubre de 2026, el abandono de checkout en Tiendanube subió de 47,8 % a 50,3 %, según su Radar D2C. Son muchas compras que quedaron a un paso.\n\nCómo lo haría yo, uno a uno:\n\n→ Entrá a Ventas > Carritos abandonados. Muestra los de los últimos 30 días.\n→ Elegí los de más monto y los de los últimos días.\n→ En cada carrito, tocá Copiar link.\n→ Si el cliente dejó un celular con WhatsApp, escribile desde tu teléfono, con su nombre, su producto y el link.\n→ Un segundo mensaje como máximo. Después, dejalo.\n\nPor qué copiar el link y no usar el botón de enviar por WhatsApp: ese texto no se puede editar. Con el link, el mensaje es tuyo.\n\nLo que no haría:\n\n→ Escribirle a quien no dejó su teléfono.\n→ Mandar la misma frase a todos.\n→ Inventar descuentos o urgencias que no existen.\n\nArmé 3 mensajes modelo (recordatorio, duda de envío o pago, último día de despacho) y un pedido para que la IA los adapte a cada carrito. Te lo dejo en el primer comentario.\n\n¿Revisás tus carritos abandonados o los dejás pasar?",
+"comentario": "Los 3 mensajes y el pedido para la IA 👉 https://crececonads.site/recursos/carritos-abandonados-link-3-mensajes?utm_source=linkedin&utm_medium=social&utm_campaign=carritos-abandonados",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 36,
+"tipo": "Guía",
+"fecha_web": "2026-12-17",
+"titulo": "¿Qué tienda online es mejor en Argentina para vender con Meta Ads? Tiendanube o Shopify",
+"url": "https://crececonads.site/guias/que-tienda-online-es-mejor-argentina-meta-ads",
+"redes": {
+"threads": {
+"texto": "¿Tiendanube o Shopify para vender con Meta Ads? Las dos cumplen lo básico.\n\nConectan el píxel, la API de Conversiones y el catálogo desde el panel, sin programar.\n\nLa diferencia en Argentina está en cómo cobrás: Shopify Payments no está disponible acá.\n\nSi ya tenés tienda y vende, no migres: revisá la integración.\n\nLa guía, con un test:\nhttps://crececonads.site/guias/que-tienda-online-es-mejor-argentina-meta-ads?utm_source=threads&utm_medium=social&utm_campaign=tienda-online-mejor",
+"estado": "publicado",
+"fecha": "21/12/2026 12:12",
+"link": "https://www.threads.com/@crececonads/post/DhNxXmdlYYa"
+},
+"x": {
+"texto": "¿Tiendanube o Shopify para vender con Meta Ads? Las dos conectan píxel, API de Conversiones y catálogo sin programar.\n\nLa diferencia en Argentina es el cobro.\n\nQué revisar antes de elegir 👇\nhttps://crececonads.site/guias/que-tienda-online-es-mejor-argentina-meta-ads?utm_source=x&utm_medium=social&utm_campaign=tienda-online-mejor",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "\"¿Qué tienda online me conviene para vender con publicidad?\"\n\nCasi todas las comparaciones hablan de plantillas y diseño. Para Meta Ads, lo que pesa es otra cosa.\n\nHay tres cosas que le dicen a Meta quién compra:\n\n→ El píxel, que registra desde el navegador lo que hace cada persona en tu tienda.\n→ La API de Conversiones, que manda esos mismos eventos desde el servidor, sin depender del navegador ni de los bloqueadores.\n→ El catálogo sincronizado, para que los anuncios muestren precio y stock al día.\n\nTiendanube y Shopify tienen integración oficial con Meta: las dos conectan las tres cosas desde el panel, sin programar.\n\nDónde está la diferencia en Argentina:\n\n→ Cobro: Tiendanube tiene su propio medio de cobro. Shopify Payments no está disponible en el país, así que en Shopify necesitás un proveedor de pagos externo.\n→ En Tiendanube, al conectar el portfolio, la API de Conversiones se activa sola. Si solo pegaste el píxel, sin la integración, todo va por el navegador.\n\nMi recomendación: si ya tenés tienda y vende, no migres por los anuncios. Revisá que la integración con Meta esté completa.\n\nArmé una guía con el paso a paso de cada plataforma y un test de 4 preguntas para decidir. Te la dejo en el primer comentario.\n\n¿En qué plataforma está tu tienda hoy?",
+"comentario": "La guía completa, con el test 👉 https://crececonads.site/guias/que-tienda-online-es-mejor-argentina-meta-ads?utm_source=linkedin&utm_medium=social&utm_campaign=tienda-online-mejor",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 37,
+"tipo": "Recurso",
+"fecha_web": "2026-12-12",
+"titulo": "De tus notas de la visita a un aviso que no suena a todos.",
+"url": "https://crececonads.site/recursos/pedido-ia-aviso-propiedad",
+"redes": {
+"threads": {
+"texto": "Si tu aviso dice \"luminoso\" y \"excelente ubicación\", suena igual a todos.\n\nLo que lo hace distinto ya lo viste en la visita: hacia dónde da el living, a cuántas cuadras está el subte, cuántos metros tiene.\n\nGrabá un audio al salir y pedile a la IA que lo ordene sin inventar: lo que falta, que lo marque como FALTA.\n\nEl pedido para copiar:\nhttps://crececonads.site/recursos/pedido-ia-aviso-propiedad?utm_source=threads&utm_medium=social&utm_campaign=aviso-propiedad",
+"estado": "publicado",
+"fecha": "22/12/2026 10:49",
+"link": "https://www.threads.com/@crececonads/post/DhQMuPcoACE"
+},
+"x": {
+"texto": "Un aviso que dice \"luminoso\" y \"excelente ubicación\" suena igual a todos.\n\nAnotá lo concreto en la visita y pedile a la IA que lo ordene sin inventar: lo que falta, que lo marque como FALTA.\n\nEl pedido para copiar 👇\nhttps://crececonads.site/recursos/pedido-ia-aviso-propiedad?utm_source=x&utm_medium=social&utm_campaign=aviso-propiedad",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "\"Luminoso\", \"excelente ubicación\", \"oportunidad\".\nLo dicen todos los avisos de propiedades, así que no dicen nada.\n\nLo que hace distinto un aviso es lo concreto, y eso ya lo viste en la visita. El trabajo es anotarlo y que la IA lo ordene sin agregarle nada.\n\nCómo lo haría yo:\n\n→ Grabá un audio al salir de la visita, mientras te acordás: orientación, ruido, estado, distancias a pie, expensas, antigüedad.\n→ Sumá un detalle que te llamó la atención y que no está en las fotos.\n→ Pasale esas notas a la IA y pedile dos versiones: una para portales y otra para Instagram.\n→ Aclarale que use solo tus datos. Si falta uno clave, que lo liste al final como FALTA en lugar de inventarlo.\n\nLas frases gastadas se cambian por datos:\n\n→ \"Luminoso\" pasa a ser \"sol de mañana en el living\".\n→ \"Excelente ubicación\" pasa a ser \"a 4 cuadras del subte y a 2 de la plaza\".\n→ \"Muy buen estado\" pasa a ser \"pisos de madera originales, baño a nuevo\".\n\nLo que nunca dejaría en manos de la IA: los metros, las expensas, la antigüedad y si es apto crédito. Eso sale de la documentación o de quien corresponda. Un metro de más en el aviso es un problema en la visita.\n\nAntes de publicar, leé el aviso con tus notas al lado: cada dato tiene que estar ahí.\n\nArmé un recurso gratis con el pedido para copiar, la lista de qué anotar y un ejemplo para practicar. Te lo dejo en el primer comentario.\n\n¿Qué frase ves repetida en todos los avisos de propiedades?",
+"comentario": "El pedido para copiar y la lista para la visita 👉 https://crececonads.site/recursos/pedido-ia-aviso-propiedad?utm_source=linkedin&utm_medium=social&utm_campaign=aviso-propiedad",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 38,
+"tipo": "Guía",
+"fecha_web": "2026-12-22",
+"titulo": "¿Se puede hacer publicidad en Instagram con colaboradores? Cómo armar un anuncio de colaboración para tu tienda online",
+"url": "https://crececonads.site/guias/anuncios-colaboracion-instagram",
+"redes": {
+"threads": {
+"texto": "¿Le mandaste producto a una creadora y querés usar su reel como anuncio?\n\nSe puede: Meta lo llama anuncio de colaboración. Vos pagás y manejás la campaña, y en el encabezado pueden salir las dos cuentas.\n\nLo que no podés saltear es su permiso. Lo más simple: que te pase el código de anuncio de ese reel.\n\nAcordalo antes de mandar el producto.\n\nEl paso a paso:\nhttps://crececonads.site/guias/anuncios-colaboracion-instagram?utm_source=threads&utm_medium=social&utm_campaign=anuncios-colaboracion",
+"estado": "publicado",
+"fecha": "23/12/2026 10:50",
+"link": "https://www.threads.com/@crececonads/post/DhSxid1Ec1_"
+},
+"x": {
+"texto": "¿Querés usar el reel de un creador como anuncio de tu tienda?\n\nMeta lo llama anuncio de colaboración: vos pagás y pueden salir las dos cuentas. Necesitás su permiso, por ejemplo con un código de anuncio.\n\nPaso a paso 👇\nhttps://crececonads.site/guias/anuncios-colaboracion-instagram?utm_source=x&utm_medium=social&utm_campaign=anuncios-colaboracion",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "Le mandaste producto a una creadora, el reel quedó muy bien y ahora querés usarlo como anuncio.\nSe puede, pero primero hace falta su permiso.\n\nMeta tiene un formato para esto: el anuncio de colaboración. Tu tienda paga y maneja la campaña, y en el encabezado puede salir tu cuenta, la del creador o las dos.\n\nLo que hay que saber antes de armarlo:\n\n→ Necesitás el permiso del creador. Puede ser por publicación, con un código de anuncio, o a nivel de cuenta.\n→ Para arrancar, el código suele ser lo más simple: el creador elige qué se promociona y vos no necesitás más acceso.\n→ La etiqueta de colaboración pagada es otra cosa: avisa que el posteo es pago o por canje, pero no lo convierte en anuncio. Son permisos separados.\n→ El creador necesita cuenta profesional en Instagram.\n→ Si después apaga el código, no se pueden crear anuncios nuevos, pero los activos siguen corriendo.\n\nPor ese último punto, mi consejo es acordar todo antes de pagar o mandar producto: qué publicación se puede promocionar y por cuánto tiempo, por escrito.\n\nY un criterio más: usá el video del creador como un ángulo más de tu cuenta, no como el único.\n\nArmé una guía con los pasos del creador, los de tu tienda en el Administrador de anuncios y 3 preguntas para saber qué permiso pedir. Te la dejo en el primer comentario.\n\n¿Ya trabajaste con creadores en tu tienda? ¿Cómo acordaron el uso del contenido?",
+"comentario": "La guía completa, paso a paso 👉 https://crececonads.site/guias/anuncios-colaboracion-instagram?utm_source=linkedin&utm_medium=social&utm_campaign=anuncios-colaboracion",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 39,
+"tipo": "Guía",
+"fecha_web": "2027-01-04",
+"titulo": "Ventas bajas en enero: ¿apagás los anuncios de tu tienda online o seguís? Cómo saber qué bajó y qué hacer",
+"url": "https://crececonads.site/guias/ventas-bajas-enero-tienda-online-anuncios",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 40,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-15",
+"titulo": "ChatGPT: el mail del dot llega a Plus, y ahora el dot puede escribirle a otras personas por vos (Plus, Pro y Business)",
+"url": "https://crececonads.site/novedades-ia/chatgpt-el-mail-del-dot-llega-a-plus-y-ahora-el-dot-puede-escribirle",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 41,
+"tipo": "Guía",
+"fecha_web": "2026-12-15",
+"titulo": "¿Pausar la publicidad en Instagram en las fiestas? Si te cobran, qué se pierde y cómo volver en enero",
+"url": "https://crececonads.site/guias/pausar-publicidad-instagram-fiestas",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 42,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-15",
+"titulo": "La app de Gemini para Windows suma chat flotante, compartir una ventana y trabajar con carpetas de tu compu; en Mac arma archivos listos para usar",
+"url": "https://crececonads.site/novedades-ia/la-app-de-gemini-para-windows-suma-chat-flotante-compartir-una",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 43,
+"tipo": "Recurso",
+"fecha_web": "2026-12-11",
+"titulo": "Cuotas, transferencia o descuento: cuánto te queda por venta.",
+"url": "https://crececonads.site/recursos/planilla-me-queda-por-venta",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 44,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-14",
+"titulo": "ChatGPT junta Chat y Work en una sola conversación y comparte el límite de uso con Codex (Plus, Pro y Business)",
+"url": "https://crececonads.site/novedades-ia/chatgpt-junta-chat-y-work-en-una-sola-conversacion-y-comparte-el",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 45,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-14",
+"titulo": "Skydive: ChatGPT ve la pantalla de tu Mac y te muestra cómo hacer algo o lo hace por vos (Pro y Business con licencia Premium)",
+"url": "https://crececonads.site/novedades-ia/skydive-chatgpt-ve-la-pantalla-de-tu-mac-y-te-muestra-como-hacer-algo",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 46,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-14",
+"titulo": "Gemini Live ahora hace tareas por vos mientras hablás y sigue trabajando después de cortar (gratis, también en Argentina)",
+"url": "https://crececonads.site/novedades-ia/gemini-live-ahora-hace-tareas-por-vos-mientras-hablas-y-sigue",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 47,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-14",
+"titulo": "Google Workspace Studio: ahora podés pedir que un flujo automático espere tu aprobación antes de un paso",
+"url": "https://crececonads.site/novedades-ia/google-workspace-studio-ahora-podes-pedir-que-un-flujo-automatico",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 48,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-14",
+"titulo": "n8n: los agentes que armás en n8n ya pueden atender a tus clientes por WhatsApp (vista previa)",
+"url": "https://crececonads.site/novedades-ia/n8n-los-agentes-que-armas-en-n8n-ya-pueden-atender-a-tus-clientes-por",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 49,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-10",
+"titulo": "Gemini suma plugins: paquetes de apps conectadas y skills, con uno de negocios pensado para dueños de pymes",
+"url": "https://crececonads.site/novedades-ia/gemini-suma-plugins-paquetes-de-apps-conectadas-y-skills-con-uno-de",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 50,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-10",
+"titulo": "Gemini en Chrome: ahora las skills se arman charlando, aceptan archivos de referencia y se aplican solas",
+"url": "https://crececonads.site/novedades-ia/gemini-en-chrome-ahora-las-skills-se-arman-charlando-aceptan-archivos",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 51,
+"tipo": "Recurso",
+"fecha_web": "2026-12-10",
+"titulo": "Quién te pagó por transferencia, sin revisar pedido por pedido.",
+"url": "https://crececonads.site/recursos/pedido-ia-cruzar-transferencias",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 52,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-09",
+"titulo": "Claude estrena Explore (beta): una página para encontrar y copiar lo que armaron tus compañeros (planes Team y Enterprise)",
+"url": "https://crececonads.site/novedades-ia/claude-estrena-explore-beta-una-pagina-para-encontrar-y-copiar-lo-que",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 53,
+"tipo": "Guía",
+"fecha_web": "2026-12-10",
+"titulo": "Anuncios de catálogo en Meta Ads: cómo armarlos para tu tienda online, paso a paso",
+"url": "https://crececonads.site/guias/anuncios-catalogo-meta-ads-tienda-online",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 54,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-12-09",
+"titulo": "En las campañas de Ventas, Meta puede elegir a qué página de tu tienda manda a cada persona",
+"url": "https://crececonads.site/novedades-meta/en-las-campanas-de-ventas-meta-puede-elegir-a-que-pagina-de-tu-tienda",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 55,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-12-09",
+"titulo": "En Argentina ya se puede cargar saldo para anuncios con stablecoins",
+"url": "https://crececonads.site/novedades-meta/en-argentina-ya-se-puede-cargar-saldo-para-anuncios-con-stablecoins",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 56,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-08",
+"titulo": "ChatGPT: ahora le podés mandar tareas a tu dot por mail (planes Pro y Business)",
+"url": "https://crececonads.site/novedades-ia/chatgpt-ahora-le-podes-mandar-tareas-a-tu-dot-por-mail-planes-pro-y",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 57,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-08",
+"titulo": "Claude Tag sale de beta: Claude trabaja en los canales de Slack de tu equipo (planes Team y Enterprise)",
+"url": "https://crececonads.site/novedades-ia/claude-tag-sale-de-beta-claude-trabaja-en-los-canales-de-slack-de-tu",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 58,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-08",
+"titulo": "Gemini estrena Nano Banana 3: fondos transparentes, edición por objeto y estilos propios para tus imágenes",
+"url": "https://crececonads.site/novedades-ia/gemini-estrena-nano-banana-3-fondos-transparentes-edicion-por-objeto",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 59,
+"tipo": "Guía",
+"fecha_web": "2026-12-08",
+"titulo": "Mensaje de ausencia en WhatsApp Business para las fiestas: cómo programarlo del 24 al 1 y qué poner",
+"url": "https://crececonads.site/guias/mensaje-ausencia-whatsapp-business-fiestas",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 60,
+"tipo": "Guía",
+"fecha_web": "2026-12-08",
+"titulo": "WhatsApp Business en dos celulares con el mismo número: cómo vincularlo y qué no podés hacer",
+"url": "https://crececonads.site/guias/whatsapp-business-dos-celulares-mismo-numero",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 61,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-12-07",
+"titulo": "Ofertas a cambio del email: tus anuncios pueden dar un código de descuento a quien deja su mail",
+"url": "https://crececonads.site/novedades-meta/ofertas-a-cambio-del-email-tus-anuncios-pueden-dar-un-codigo-de",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 62,
+"tipo": "Recurso",
+"fecha_web": "2026-12-01",
+"titulo": "Tus reseñas sin responder, con borradores que revisás vos.",
+"url": "https://crececonads.site/recursos/pedido-ia-responder-resenas",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 63,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-02",
+"titulo": "Tiendanube estrena el Nuevo Editor con IA: diseñás tu tienda a mano, con Lumi o desde Claude y ChatGPT",
+"url": "https://crececonads.site/novedades-ia/tiendanube-estrena-el-nuevo-editor-con-ia-disenas-tu-tienda-a-mano",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 64,
+"tipo": "Recurso",
+"fecha_web": "2026-12-02",
+"titulo": "Tu catálogo, convertido en guía de regalos.",
+"url": "https://crececonads.site/recursos/pedido-ia-guia-regalos-catalogo",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 65,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-01",
+"titulo": "Claude Design pasa adentro de Claude: el sitio aparte cierra el 14 de diciembre y hay que llevarse los proyectos",
+"url": "https://crececonads.site/novedades-ia/claude-design-pasa-adentro-de-claude-el-sitio-aparte-cierra-el-14-de",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 66,
+"tipo": "Guía",
+"fecha_web": "2026-12-03",
+"titulo": "Qué es Meta Ads y cómo funciona: las 3 partes de una campaña y qué objetivo elegir",
+"url": "https://crececonads.site/guias/que-es-meta-ads-como-funciona",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 67,
+"tipo": "Recurso",
+"fecha_web": "2026-11-30",
+"titulo": "Diciembre en 4 semanas: qué anuncio va en cada una.",
+"url": "https://crececonads.site/recursos/calendario-anuncios-navidad-4-semanas",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 68,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-02",
+"titulo": "ChatGPT Plus ya incluye un dot: un asistente que sigue trabajando aunque cierres el chat",
+"url": "https://crececonads.site/novedades-ia/chatgpt-plus-ya-incluye-un-dot-un-asistente-que-sigue-trabajando",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 69,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-02",
+"titulo": "n8n 3 ya es la versión estable: si lo alojás vos, fijá la versión antes de que se actualice solo",
+"url": "https://crececonads.site/novedades-ia/n8n-3-ya-es-la-version-estable-si-lo-alojas-vos-fija-la-version-antes",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 70,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-02",
+"titulo": "Microsoft 365 Copilot: los prompts programados de antes dejan de correr el 31 de diciembre",
+"url": "https://crececonads.site/novedades-ia/microsoft-365-copilot-los-prompts-programados-de-antes-dejan-de",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 71,
+"tipo": "Guía",
+"fecha_web": "2026-12-14",
+"titulo": "Aguinaldo de diciembre 2026: cuándo se cobra y cómo aprovechar esa semana para vender en tu tienda online",
+"url": "https://crececonads.site/guias/aguinaldo-diciembre-2026-vender-tienda-online",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 72,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-30",
+"titulo": "Claude estrena proyectos nuevos en Team y Enterprise: le das el trabajo en un chat y lo reparte en hilos (beta)",
+"url": "https://crececonads.site/novedades-ia/claude-estrena-proyectos-nuevos-en-team-y-enterprise-le-das-el",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 73,
+"tipo": "Novedad IA",
+"fecha_web": "2026-12-01",
+"titulo": "Zapier: ahora tu asistente de IA arma las automatizaciones y Zapier las deja corriendo (beta abierta)",
+"url": "https://crececonads.site/novedades-ia/zapier-ahora-tu-asistente-de-ia-arma-las-automatizaciones-y-zapier",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 74,
+"tipo": "Guía",
+"fecha_web": "2026-12-01",
+"titulo": "¿Por qué mi tienda online no vende? Cómo encontrar en qué paso se corta la compra",
+"url": "https://crececonads.site/guias/por-que-mi-tienda-online-no-vende",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 75,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-11-30",
+"titulo": "Públicos de personas que vieron tus videos: ahora hay 3 opciones en lugar de 7",
+"url": "https://crececonads.site/novedades-meta/publicos-de-personas-que-vieron-tus-videos-ahora-hay-3-opciones-en",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 76,
+"tipo": "Guía",
+"fecha_web": "2026-11-24",
+"titulo": "Cómo promocionar una publicación en Instagram: desde la app, desde la compu o desde Meta",
+"url": "https://crececonads.site/guias/como-promocionar-publicacion-instagram",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 77,
+"tipo": "Guía",
+"fecha_web": "2026-12-07",
+"titulo": "Alquileres de verano: cómo responder las consultas de WhatsApp de tu inmobiliaria sin perder reservas",
+"url": "https://crececonads.site/guias/whatsapp-inmobiliaria-alquileres-verano",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 78,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-11-23",
+"titulo": "WhatsApp: cada número tiene 1.000 mensajes de servicio gratis por mes",
+"url": "https://crececonads.site/novedades-meta/whatsapp-cada-numero-tiene-1-000-mensajes-de-servicio-gratis-por-mes",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 79,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-20",
+"titulo": "ChatGPT Space llega al plan Plus: páginas y presentaciones que se actualizan solas y se arman en equipo",
+"url": "https://crececonads.site/novedades-ia/chatgpt-space-llega-al-plan-plus-paginas-y-presentaciones-que-se",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 80,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-18",
+"titulo": "Gemini Notebook arma sitios interactivos con tus notas y archivos: tableros, seguimientos de tareas y más",
+"url": "https://crececonads.site/novedades-ia/gemini-notebook-arma-sitios-interactivos-con-tus-notas-y-archivos",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 81,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-16",
+"titulo": "Automatizaciones en Google Sheets y Gmail pidiéndoselas a Gemini en castellano, sin saber programar",
+"url": "https://crececonads.site/novedades-ia/automatizaciones-en-google-sheets-y-gmail-pidiendoselas-a-gemini-en",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 82,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-16",
+"titulo": "Las skills de Gemini ahora se comparten con tu equipo y pueden usar archivos de Drive",
+"url": "https://crececonads.site/novedades-ia/las-skills-de-gemini-ahora-se-comparten-con-tu-equipo-y-pueden-usar",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 83,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-11-17",
+"titulo": "Ahora podés pedir videos vistos de 6 segundos, no solo de 15",
+"url": "https://crececonads.site/novedades-meta/ahora-podes-pedir-videos-vistos-de-6-segundos-no-solo-de-15",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 84,
+"tipo": "Guía",
+"fecha_web": "2026-11-17",
+"titulo": "Qué día y a qué hora pagar publicidad en Instagram",
+"url": "https://crececonads.site/guias/mejor-dia-hora-publicidad-instagram",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 85,
+"tipo": "Guía",
+"fecha_web": "2026-11-30",
+"titulo": "Publicidad en Instagram para Navidad, semana a semana",
+"url": "https://crececonads.site/guias/publicidad-instagram-navidad-tienda-online",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 86,
+"tipo": "Recurso",
+"fecha_web": "2026-11-15",
+"titulo": "Qué escribirle a quien ya te compró.",
+"url": "https://crececonads.site/recursos/mensajes-recompra-clientes",
+"redes": {
+"threads": {
+"texto": "Conseguir un cliente nuevo cuesta mucho más que volver a venderle al que ya te compró.\n\nY la mayoría de las tiendas, después de la venta, no le vuelve a escribir nunca.\n\nArmé 12 mensajes para copiar: después de la entrega, a los 30 días y en fechas especiales. Gratis:\nhttps://crececonads.site/recursos/mensajes-recompra-clientes?utm_source=threads&utm_medium=social&utm_campaign=recompra",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "Tu próxima venta puede venir de alguien que ya te compró, sin pagar otro anuncio.\n\n12 mensajes para escribirle después de la entrega, a los 30 días y en fechas especiales. Gratis 👇\nhttps://crececonads.site/recursos/mensajes-recompra-clientes?utm_source=x&utm_medium=social&utm_campaign=recompra",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "La mayoría de las tiendas online gasta casi todo su esfuerzo en conseguir clientes nuevos.\n\nY al que ya compró, después de la entrega, no le vuelve a escribir nunca.\n\nEs plata que queda en la mesa. Esa persona ya confió en vos, ya conoce el producto y ya pasó por el checkout. Volver a venderle no necesita otro anuncio: necesita un mensaje bien escrito, en el momento justo.\n\nLos 4 momentos que uso:\n\n1. Después de la entrega: confirmar que llegó bien y dar un consejo de uso. Sin vender. Es el mensaje que genera confianza.\n2. A los 30 días: algo que combine con lo que compró, siempre con una pregunta, nunca con un catálogo.\n3. En fechas especiales: su cumpleaños, fin de año o el aniversario de su primera compra. Corto y personal.\n4. Para que vuelva: un beneficio solo para clientes o el acceso antes que el resto.\n\nY una regla para no molestar: un mensaje por vez, nunca más de uno por semana, y si alguien pide que no le escribas, no le escribís más.\n\nDejé los 12 mensajes listos para copiar en una plantilla gratis. El link, en el primer comentario.\n\n¿Le escribís a tus clientes después de que te compran?",
+"comentario": "Los 12 mensajes 👉 https://crececonads.site/recursos/mensajes-recompra-clientes?utm_source=linkedin&utm_medium=social&utm_campaign=recompra",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 87,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-11-12",
+"titulo": "Una audiencia para cada creativo dentro del mismo conjunto de anuncios",
+"url": "https://crececonads.site/novedades-meta/una-audiencia-para-cada-creativo-dentro-del-mismo-conjunto-de-anuncios",
+"redes": {
+"threads": {
+"texto": "Novedad de Meta Ads: ahora podés elegir una audiencia distinta para cada creativo dentro del mismo conjunto de anuncios.\n\nEjemplo: el suéter de mujer para mujeres y el de hombre para hombres, sin armar un conjunto para cada público.\n\nNo reemplaza tener ideas de anuncio realmente distintas. Detalles:\nhttps://crececonads.site/novedades-meta/una-audiencia-para-cada-creativo-dentro-del-mismo-conjunto-de-anuncios?utm_source=threads&utm_medium=social&utm_campaign=novedad-audiencia-creativo",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "Meta Ads ahora deja elegir una audiencia por cada creativo dentro del mismo conjunto.\n\nSirve si vendés productos distintos por género o edad. Cómo activarlo y qué tener en cuenta 👇\nhttps://crececonads.site/novedades-meta/una-audiencia-para-cada-creativo-dentro-del-mismo-conjunto-de-anuncios?utm_source=x&utm_medium=social&utm_campaign=novedad-audiencia-creativo",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "Meta sumó un ajuste que a las tiendas con productos para públicos distintos les va a servir: \"Elegir una audiencia por cada creativo\".\n\nQué hace: dentro de un mismo conjunto de anuncios, cada imagen o video puede ir dirigido a la edad y el género para los que es más adecuado. El suéter de mujer, a mujeres. El de hombre, a hombres. Sin armar un conjunto para cada público.\n\nLo que hay que saber antes de activarlo:\n\n→ Se activa en la sección Audiencia del conjunto de anuncios.\n→ Mientras está prendido, la edad y el género del conjunto quedan ocultos.\n→ Meta aclara que el anuncio puede llegar también a otras personas con probabilidad de responder.\n→ Según la prensa especializada, el conjunto tiene que quedar abierto y no se combina con la audiencia Advantage+. Eso no figura en el centro de ayuda: conviene verificarlo en la cuenta.\n\nMi lectura: es útil, pero no reemplaza lo que más pesa hoy en Meta, que es tener ideas de anuncio realmente distintas. Lo ideal es combinar las dos cosas.\n\nTe dejo la novedad completa, con la fuente oficial, en el primer comentario.",
+"comentario": "La novedad completa, con la fuente oficial 👉 https://crececonads.site/novedades-meta/una-audiencia-para-cada-creativo-dentro-del-mismo-conjunto-de-anuncios?utm_source=linkedin&utm_medium=social&utm_campaign=novedad-audiencia-creativo",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 88,
+"tipo": "Guía",
+"fecha_web": "2026-11-07",
+"titulo": "Herramientas para automatizar procesos con IA: cuál elegir",
+"url": "https://crececonads.site/guias/herramientas-automatizar-procesos-ia",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 89,
+"tipo": "Recurso",
+"fecha_web": "2026-11-15",
+"titulo": "Anuncios a WhatsApp optimizados por compras, paso a paso",
+"url": "https://crececonads.site/recursos/anuncios-whatsapp-optimizar-compras",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 90,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-12",
+"titulo": "Claude se suma a tus reuniones de Google Meet: toma notas y arma documentos en vivo",
+"url": "https://crececonads.site/novedades-ia/claude-se-suma-a-tus-reuniones-de-google-meet-toma-notas-y-arma",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 91,
+"tipo": "Guía",
+"fecha_web": "2026-11-03",
+"titulo": "Cómo activar o desactivar el agente de IA de WhatsApp Business",
+"url": "https://crececonads.site/guias/activar-desactivar-agente-ia-whatsapp-business",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 92,
+"tipo": "Recurso",
+"fecha_web": "2026-11-14",
+"titulo": "¿Qué tarea automatizar primero? Hacé este inventario.",
+"url": "https://crececonads.site/recursos/inventario-tareas-automatizar",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 93,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-11",
+"titulo": "Google Sheets: las mini apps que arma Gemini con tu planilla ahora se comparten con un link",
+"url": "https://crececonads.site/novedades-ia/google-sheets-las-mini-apps-que-arma-gemini-con-tu-planilla-ahora-se",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 94,
+"tipo": "Guía",
+"fecha_web": "2026-11-02",
+"titulo": "Meta Ads: cambios de noviembre 2026 y qué hacer",
+"url": "https://crececonads.site/guias/cambios-meta-ads-noviembre-2026",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 95,
+"tipo": "Recurso",
+"fecha_web": "2026-11-14",
+"titulo": "La prueba de 3 tareas para elegir qué IA pagar",
+"url": "https://crececonads.site/recursos/prueba-elegir-ia-negocio",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 96,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-11-10",
+"titulo": "El píxel suma un ajuste que mide conversiones en los dispositivos de los clientes",
+"url": "https://crececonads.site/novedades-meta/el-pixel-suma-un-ajuste-que-mide-conversiones-en-los-dispositivos-de",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 97,
+"tipo": "Guía",
+"fecha_web": "2026-11-02",
+"titulo": "Cuánto cuesta la publicidad en Instagram en Argentina",
+"url": "https://crececonads.site/guias/cuanto-cuesta-publicidad-instagram-argentina",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 98,
+"tipo": "Recurso",
+"fecha_web": "2026-11-13",
+"titulo": "Del formulario a la planilla con avisos, paso a paso",
+"url": "https://crececonads.site/recursos/formulario-planilla-avisos",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 99,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-10",
+"titulo": "Gemini en Gmail llega a todas las cuentas de Google Workspace",
+"url": "https://crececonads.site/novedades-ia/gemini-en-gmail-llega-a-todas-las-cuentas-de-google-workspace",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 100,
+"tipo": "Guía",
+"fecha_web": "2026-11-02",
+"titulo": "Automatizar procesos administrativos con IA en una pyme",
+"url": "https://crececonads.site/guias/automatizar-procesos-administrativos-ia-pyme",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 101,
+"tipo": "Recurso",
+"fecha_web": "2026-11-13",
+"titulo": "Antes de prender un anuncio a WhatsApp, revisá estas 12 cosas.",
+"url": "https://crececonads.site/recursos/checklist-anuncios-whatsapp",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 102,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-10",
+"titulo": "ChatGPT abre perfiles para negocios: cómo aparece tu marca cuando alguien pregunta",
+"url": "https://crececonads.site/novedades-ia/chatgpt-abre-perfiles-para-negocios-como-aparece-tu-marca-cuando",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 103,
+"tipo": "Guía",
+"fecha_web": "2026-11-02",
+"titulo": "Agente de IA de WhatsApp Business: Meta o propio",
+"url": "https://crececonads.site/guias/agente-ia-whatsapp-business-meta-o-propio",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 104,
+"tipo": "Recurso",
+"fecha_web": "2026-11-12",
+"titulo": "Cómo responder los audios de tus clientes sin perder ventas",
+"url": "https://crececonads.site/recursos/responder-audios-clientes-whatsapp",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 105,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-11-09",
+"titulo": "En las campañas de Ventas, Meta puede mostrar tu anuncio en otros dispositivos",
+"url": "https://crececonads.site/novedades-meta/en-las-campanas-de-ventas-meta-puede-mostrar-tu-anuncio-en-otros",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 106,
+"tipo": "Guía",
+"fecha_web": "2026-10-30",
+"titulo": "Escalar ventas con Meta Ads sin quemar presupuesto",
+"url": "https://crececonads.site/guias/escalar-ventas-tienda-online-meta-ads",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 107,
+"tipo": "Recurso",
+"fecha_web": "2026-11-12",
+"titulo": "4 tareas para delegarle a la IA esta semana.",
+"url": "https://crececonads.site/recursos/tareas-delegar-ia-semana",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 108,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-09",
+"titulo": "Skills en Google Workspace: que Gemini escriba con las reglas de tu negocio",
+"url": "https://crececonads.site/novedades-ia/skills-en-google-workspace-que-gemini-escriba-con-las-reglas-de-tu",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 109,
+"tipo": "Guía",
+"fecha_web": "2026-10-30",
+"titulo": "Agente de IA para WhatsApp en tu tienda online",
+"url": "https://crececonads.site/guias/agente-ia-whatsapp-tienda-online",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 110,
+"tipo": "Recurso",
+"fecha_web": "2026-11-11",
+"titulo": "La cuenta para saber cuánto invertir en publicidad en Instagram",
+"url": "https://crececonads.site/recursos/cuenta-inversion-publicidad-instagram",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 111,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-09",
+"titulo": "Seguimientos automáticos sin código: Workspace Studio suma el paso \"Wait until\"",
+"url": "https://crececonads.site/novedades-ia/seguimientos-automaticos-sin-codigo-workspace-studio-suma-el-paso",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 112,
+"tipo": "Recurso",
+"fecha_web": "2026-11-11",
+"titulo": "Diciembre se vende en noviembre.",
+"url": "https://crececonads.site/recursos/checklist-tienda-diciembre",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 113,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-11-07",
+"titulo": "Los nuevos términos de publicidad del 20/11 quedaron en pausa",
+"url": "https://crececonads.site/novedades-meta/los-nuevos-terminos-de-publicidad-del-20-11-quedaron-en-pausa",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 114,
+"tipo": "Recurso",
+"fecha_web": "2026-11-10",
+"titulo": "Checklist: los cambios de Meta de noviembre en tu cuenta",
+"url": "https://crececonads.site/recursos/checklist-cambios-meta-noviembre-2026",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 115,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-11-06",
+"titulo": "Ubicaciones automáticas en las campañas de Ventas, Clientes potenciales y Promoción de app",
+"url": "https://crececonads.site/novedades-meta/ubicaciones-automaticas-en-las-campanas-de-ventas-clientes",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 116,
+"tipo": "Recurso",
+"fecha_web": "2026-11-10",
+"titulo": "Antes de poner IA en tu WhatsApp, respondé estas 12 preguntas.",
+"url": "https://crececonads.site/recursos/preguntas-antes-ia-whatsapp",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 117,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-11-06",
+"titulo": "Ofertas detectadas: Meta puede mostrar en tus anuncios promociones de tu web",
+"url": "https://crececonads.site/novedades-meta/ofertas-detectadas-meta-puede-mostrar-en-tus-anuncios-promociones-de",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 118,
+"tipo": "Recurso",
+"fecha_web": "2026-11-09",
+"titulo": "Qué responder cuando te dicen \"lo pienso\".",
+"url": "https://crececonads.site/recursos/respuestas-objeciones-whatsapp",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 119,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-11-04",
+"titulo": "Anuncios en los Estados de WhatsApp: qué se sabe y si ya están en Argentina",
+"url": "https://crececonads.site/novedades-meta/anuncios-en-los-estados-de-whatsapp-que-se-sabe-y-si-ya-estan-en",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 120,
+"tipo": "Recurso",
+"fecha_web": "2026-11-09",
+"titulo": "5 ángulos para que tus anuncios sean distintos de verdad",
+"url": "https://crececonads.site/recursos/angulos-anuncios-distintos",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 121,
+"tipo": "Novedad IA",
+"fecha_web": "2026-11-04",
+"titulo": "Images 2.6 de OpenAI: imágenes más rápidas, GIF y edición más precisa",
+"url": "https://crececonads.site/novedades-ia/images-2-6-de-openai-imagenes-mas-rapidas-gif-y-edicion-mas-precisa",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 122,
+"tipo": "Recurso",
+"fecha_web": "2026-11-08",
+"titulo": "Leé tus métricas de Meta Ads en 10 minutos.",
+"url": "https://crececonads.site/recursos/metricas-meta-ads-en-10-minutos",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 123,
+"tipo": "Novedad IA",
+"fecha_web": "2026-10-29",
+"titulo": "La app de Gemini crea y edita documentos, PDF y planillas dentro del chat",
+"url": "https://crececonads.site/novedades-ia/la-app-de-gemini-crea-y-edita-documentos-pdf-y-planillas-dentro-del",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 124,
+"tipo": "Recurso",
+"fecha_web": "2026-11-07",
+"titulo": "El prompt para que la IA responda con tu tono.",
+"url": "https://crececonads.site/recursos/prompt-ia-con-tu-tono",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 125,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-10-28",
+"titulo": "Andromeda: el creativo pesa más que la segmentación",
+"url": "https://crececonads.site/novedades-meta/andromeda-el-creativo-pesa-mas-que-la-segmentacion",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 126,
+"tipo": "Recurso",
+"fecha_web": "2026-11-06",
+"titulo": "Vender por redes sin problemas legales.",
+"url": "https://crececonads.site/recursos/vender-por-redes-sin-problemas-legales",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 127,
+"tipo": "Novedad IA",
+"fecha_web": "2026-10-27",
+"titulo": "n8n 3.0: si tus automatizaciones corren en n8n, revisá antes de actualizar",
+"url": "https://crececonads.site/novedades-ia/n8n-3-0-si-tus-automatizaciones-corren-en-n8n-revisa-antes-de",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 128,
+"tipo": "Recurso",
+"fecha_web": "2026-11-05",
+"titulo": "10 mensajes de seguimiento que se responden.",
+"url": "https://crececonads.site/recursos/mensajes-de-seguimiento",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 129,
+"tipo": "Novedad IA",
+"fecha_web": "2026-10-20",
+"titulo": "Gemini suma herramientas para pequeños negocios: marca, finanzas y apps conectadas",
+"url": "https://crececonads.site/novedades-ia/gemini-suma-herramientas-para-pequenos-negocios-marca-finanzas-y-apps",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 130,
+"tipo": "Recurso",
+"fecha_web": "2026-11-04",
+"titulo": "¿Cuánto te cuesta cada cliente?",
+"url": "https://crececonads.site/recursos/cuanto-te-cuesta-cada-cliente",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 131,
+"tipo": "Novedad Meta",
+"fecha_web": "2026-10-19",
+"titulo": "GenRecs: Meta lee el texto y la imagen de tu anuncio para entender qué vendés",
+"url": "https://crececonads.site/novedades-meta/genrecs-meta-lee-el-texto-y-la-imagen-de-tu-anuncio-para-entender-que",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "no_va",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "no_va"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "no_va"
+}
+}
+},
+{
+"orden": 132,
+"tipo": "Recurso",
+"fecha_web": "2026-11-03",
+"titulo": "¿Dónde se te pierden las consultas?",
+"url": "https://crececonads.site/recursos/checklist-consultas-perdidas",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+},
+{
+"orden": 133,
+"tipo": "Recurso",
+"fecha_web": "2026-11-02",
+"titulo": "Tus 20 respuestas frecuentes para WhatsApp.",
+"url": "https://crececonads.site/recursos/plantilla-respuestas-whatsapp",
+"redes": {
+"threads": {
+"texto": "",
+"estado": "pendiente",
+"fecha": "",
+"link": ""
+},
+"x": {
+"texto": "",
+"estado": "pendiente"
+},
+"linkedin": {
+"texto": "",
+"comentario": "",
+"estado": "pendiente"
+}
+}
+}
+]

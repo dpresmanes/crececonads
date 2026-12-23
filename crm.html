@@ -27,6 +27,10 @@ h2{font-family:var(--display);font-size:18px;margin:0 0 10px}
 .btn.l{background:transparent;box-shadow:inset 0 0 0 1.5px var(--edge);color:var(--text)}
 .btn.peligro{background:var(--bad-bg);color:var(--bad);box-shadow:inset 0 0 0 1.5px rgba(255,122,112,.4)}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--blue-2);outline-offset:2px}
+.sectores{display:flex;gap:4px;margin:0 0 14px;border-bottom:1px solid var(--edge)}
+.sectores button{background:none;border:0;border-bottom:3px solid transparent;padding:10px 16px;min-height:44px;cursor:pointer;font-weight:700;color:var(--soft);font-size:16px}
+.sectores button[aria-selected=true]{color:var(--text);border-bottom-color:var(--blue)}
+.acc-ventas{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .vistas{display:flex;gap:6px;margin:0 0 12px}
 .vistas button{border:1px solid var(--edge);background:var(--night-2);border-radius:999px;padding:8px 16px;min-height:44px;cursor:pointer;font-weight:700}
 .vistas button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
@@ -180,6 +184,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
 </dialog>
 
 <script src="/assets/recorrido.js"></script>
+<script src="/assets/crm-redes.js"></script>
 <script>
 (() => {
   const ETAPAS = ["Nuevo", "Contactado", "Ideas enviadas", "Llamada", "Propuesta", "Ganado", "Perdido"];
@@ -309,10 +314,16 @@ label input,label select,label textarea{background:var(--night);border:1px solid
   function armar() {
     $("#app").innerHTML = `
       <div class="top"><h1>CRM · CreceConAds</h1><div class="acc">
-        <button class="btn" id="nuevo" type="button">Agregar contacto</button>
-        <label class="btn l" style="cursor:pointer">Importar pipeline (CSV)<input id="csv" type="file" accept=".csv" class="sr"></label>
         <button class="btn l" id="salir" type="button">Salir</button></div></div>
+      <div class="sectores" role="tablist" aria-label="Sector">
+        <button type="button" role="tab" id="tab-ventas" aria-controls="ventas" aria-selected="true">Ventas</button>
+        <button type="button" role="tab" id="tab-redes" aria-controls="redes" aria-selected="false">Redes</button></div>
       <div id="aviso" class="aviso" role="status" aria-live="polite" hidden></div>
+      <div id="redes" role="tabpanel" aria-labelledby="tab-redes" hidden></div>
+      <div id="ventas" role="tabpanel" aria-labelledby="tab-ventas">
+      <div class="acc-ventas">
+        <button class="btn" id="nuevo" type="button">Agregar contacto</button>
+        <label class="btn l" style="cursor:pointer">Importar pipeline (CSV)<input id="csv" type="file" accept=".csv" class="sr"></label></div>
       <div class="kpis" id="kpis"></div>
       <div class="vistas" role="group" aria-label="Vista"><button type="button" data-vista="hoy">Hoy</button><button type="button" data-vista="tablero">Tablero</button></div>
       <div class="filtros">
@@ -321,7 +332,19 @@ label input,label select,label textarea{background:var(--night);border:1px solid
         <label class="sr" for="cal">Califica</label><select id="cal"><option value="">Califica: todos</option><option value="si">Califica</option><option value="no">No califica</option></select>
         <label class="sr" for="can">Canal</label><select id="can"><option value="">Todos los canales</option>${Object.entries(CANAL_TXT).map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select>
       </div>
-      <div id="contenido"></div>`;
+      <div id="contenido"></div>
+      </div>`;
+    // Sectores: Ventas (contactos) y Redes (cola de publicaciones, assets/crm-redes.js, datos aparte en /api/redes).
+    const sector = (cual) => {
+      $("#ventas").hidden = cual !== "ventas"; $("#redes").hidden = cual !== "redes";
+      $("#tab-ventas").setAttribute("aria-selected", cual === "ventas"); $("#tab-redes").setAttribute("aria-selected", cual === "redes");
+      try { sessionStorage.setItem("crm-sector", cual); } catch (e) {}
+      if (cual === "redes" && window.CRM_REDES) window.CRM_REDES.abrir($("#redes"), clave, avisar);
+    };
+    $("#tab-ventas").onclick = () => sector("ventas");
+    $("#tab-redes").onclick = () => sector("redes");
+    let guardado = ""; try { guardado = sessionStorage.getItem("crm-sector") || ""; } catch (e) {}
+    if (guardado === "redes") setTimeout(() => sector("redes"));
     $("#nuevo").onclick = () => abrir(null);
     $("#salir").onclick = () => { try { sessionStorage.removeItem("crm-clave"); } catch (e) {} location.reload(); };
     $("#q").oninput = (e) => { estado.q = e.target.value; pintar(); };
