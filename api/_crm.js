@@ -4,7 +4,7 @@ const crypto = require("crypto");
 
 const PREFIJO = "crm/contactos/";
 const ETAPAS = ["Nuevo", "Contactado", "Ideas enviadas", "Llamada", "Propuesta", "Ganado", "Perdido"];
-const ORIGENES = ["pauta", "prospeccion", "web", "referido", "ia", "otro"];
+const ORIGENES = ["pauta", "instagram", "google", "ia", "referido", "prospeccion", "web", "otro"];
 const CANALES = ["instagram", "linkedin", "mail", "whatsapp", "web", "otro"];
 const CAMPOS = ["nombre", "marca", "web", "instagram", "email", "whatsapp", "vende", "inversion", "notas",
   "proximo_paso", "proximo_fecha", "valor", "motivo_perdida", "linkedin", "mensaje", "asunto", "radiografia_url",

@@ -67,6 +67,9 @@
     Object.keys(rep).forEach(function (k) { if (rep[k]) t = t.split(k).join(rep[k]); });
     return t;
   }
+  // Primer mensaje: si no sabemos de dónde vino (no es pauta, IA ni prospección), se pregunta.
+  var PREGUNTA_ORIGEN = " Y una pregunta rápida: ¿cómo nos conociste?";
+  function origenDesconocido(c) { return ["", "web", "otro"].indexOf(String(c.origen || "")) !== -1; }
   function falta(texto) { return /\[(nombre|web|marca|link|número|día)\]/.test(String(texto || "")); }
 
   function paso(c) {
@@ -85,7 +88,7 @@
     var base = { recorrido: r, paso: "1", entrega_prevista: entrega, calificado: calificado ? "si" : "no" };
     return Object.assign(base, {
       proximo_paso: "Enviar confirmación", proximo_fecha: f,
-      mensaje: armar(r + "1", c, { dias: [diaTexto(entrega)] }),
+      mensaje: armar(r + "1", c, { dias: [diaTexto(entrega)] }) + (origenDesconocido(c) ? PREGUNTA_ORIGEN : ""),
     });
   }
 
@@ -131,5 +134,5 @@
     return { paso: "", espera: "", mensaje: "", etapa: "Perdido", motivo_perdida: "sin respuesta", proximo_paso: "Volver a escribir", proximo_fecha: sumar(hoy(), 90) };
   }
 
-  return { cerrarSinRespuesta: cerrarSinRespuesta, PLANTILLAS: PLANTILLAS, PASOS: PASOS, armar: armar, falta: falta, paso: paso, textoPaso: textoPaso, inicio: inicio, mensajeEntrega: mensajeEntrega, siguiente: siguiente, sumarHabiles: sumarHabiles, diaTexto: diaTexto, hoy: hoy };
+  return { PREGUNTA_ORIGEN: PREGUNTA_ORIGEN, origenDesconocido: origenDesconocido, cerrarSinRespuesta: cerrarSinRespuesta, PLANTILLAS: PLANTILLAS, PASOS: PASOS, armar: armar, falta: falta, paso: paso, textoPaso: textoPaso, inicio: inicio, mensajeEntrega: mensajeEntrega, siguiente: siguiente, sumarHabiles: sumarHabiles, diaTexto: diaTexto, hoy: hoy };
 });

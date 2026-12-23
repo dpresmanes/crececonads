@@ -6,6 +6,8 @@
   const qs = new URLSearchParams(location.search);
   const utm = {};
   ["utm_source", "utm_medium", "utm_campaign", "utm_content", "fbclid", "gclid"].forEach((k) => { if (qs.get(k)) utm[k.replace("utm_", "")] = qs.get(k); });
+  // Si en esta pestaña llegó antes desde una IA (lo anota assets/wa-origen.js), que el CRM lo sepa.
+  try { const ia = sessionStorage.getItem("cca_ia"); if (ia && !utm.source) { utm.source = ia; utm.medium = "ai-assistant"; } } catch (e) { /* sin sessionStorage */ }
   const error = (t) => { err.textContent = t; err.hidden = !t; };
   const galleta = (n) => { const m = document.cookie.match(new RegExp("(?:^|; )" + n + "=([^;]*)")); return m ? decodeURIComponent(m[1]) : ""; };
   // Mismo id en el píxel y en la API de Conversiones: Meta cuenta el Lead una sola vez.

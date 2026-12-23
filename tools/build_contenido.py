@@ -149,6 +149,7 @@ def documento(meta, url, ld, cuerpo):
 {cuerpo}
 </main>
 {barra_wa(meta) if meta.get("barra") else ""}{PIE}
+<script src="/assets/wa-origen.js" defer></script>
 {f'<script src="{meta["js"]}" defer></script>\n' if meta.get("js") else ""}</body>
 </html>
 '''

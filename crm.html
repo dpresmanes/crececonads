@@ -67,6 +67,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .c-mail{background:var(--night-3);color:var(--text)}
 .c-whatsapp{background:var(--green-bg);color:var(--green)}
 .c-web{background:rgba(242,193,78,.14);color:var(--warn)}
+.tag.o-ia{background:var(--green-bg);color:var(--green)}
 .tag.cal-si{background:var(--green-bg);color:var(--green)}
 .tag.cal-no{background:var(--night-3);color:var(--soft)}
 .falta{color:var(--warn);font-size:13px;margin:0}
@@ -142,7 +143,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
       <label>Nombre<input id="f-nombre"></label>
       <label>Marca o empresa<input id="f-marca"></label>
       <label>Canal<select id="f-canal"><option value="">Sin canal</option><option value="instagram">Instagram</option><option value="linkedin">LinkedIn</option><option value="mail">Mail</option><option value="whatsapp">WhatsApp</option><option value="web">Web</option><option value="otro">Otro</option></select></label>
-      <label>Origen<select id="f-origen"><option value="pauta">Pauta</option><option value="prospeccion">Prospección</option><option value="web">Web</option><option value="referido">Referido</option><option value="ia">IA (ChatGPT, Gemini…)</option><option value="otro">Otro</option></select></label>
+      <label>Origen<select id="f-origen"><option value="pauta">Pauta Meta</option><option value="instagram">Instagram orgánico</option><option value="google">Google</option><option value="ia">ChatGPT / IA</option><option value="referido">Recomendación</option><option value="prospeccion">Prospección</option><option value="web">Web (sin dato)</option><option value="otro">Otro</option></select></label>
       <label>Instagram<input id="f-instagram" placeholder="@usuario"></label>
       <label>LinkedIn<input id="f-linkedin" placeholder="https://www.linkedin.com/in/…"></label>
       <label>Web<input id="f-web"></label>
@@ -184,7 +185,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
   const ETAPAS = ["Nuevo", "Contactado", "Ideas enviadas", "Llamada", "Propuesta", "Ganado", "Perdido"];
   const ABIERTAS = ETAPAS.slice(0, 5);
   const CANAL_TXT = { instagram: "Instagram", linkedin: "LinkedIn", mail: "Mail", whatsapp: "WhatsApp", web: "Web", otro: "Otro" };
-  const ORIGEN_TXT = { pauta: "Pauta", prospeccion: "Prospección", web: "Web", referido: "Referido", ia: "IA (ChatGPT, Gemini…)", otro: "Otro" };
+  const ORIGEN_TXT = { pauta: "Pauta Meta", instagram: "Instagram orgánico", google: "Google", ia: "ChatGPT / IA", referido: "Recomendación", prospeccion: "Prospección", web: "Web (sin dato)", otro: "Otro" };
   const $ = (s) => document.querySelector(s);
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const hoy = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10); // fecha de Argentina
@@ -366,7 +367,7 @@ label input,label select,label textarea{background:var(--night);border:1px solid
 
   function metaHtml(c) {
     const canal = canalDe(c), dias = ultimoContacto(c), vence = c.proximo_fecha && c.proximo_fecha < hoy() && ABIERTAS.includes(c.etapa);
-    return `<span class="meta">${canal ? `<span class="tag c-${canal}">${CANAL_TXT[canal]}</span>` : ""}<span class="tag">${esc(c.etapa)}</span>${calificadoDe(c) ? `<span class="tag ${calificadoDe(c) === "si" ? "cal-si" : "cal-no"}">${calificadoDe(c) === "si" ? "Califica" : "No califica"}</span>` : ""}${R && R.paso(c) ? `<span class="tag">Paso ${esc(c.paso)}/${R.PASOS[c.recorrido].length}</span>` : ""}
+    return `<span class="meta">${c.origen && ORIGEN_TXT[c.origen] ? `<span class="tag o-${c.origen}">${ORIGEN_TXT[c.origen]}</span>` : ""}${canal ? `<span class="tag c-${canal}">${CANAL_TXT[canal]}</span>` : ""}<span class="tag">${esc(c.etapa)}</span>${calificadoDe(c) ? `<span class="tag ${calificadoDe(c) === "si" ? "cal-si" : "cal-no"}">${calificadoDe(c) === "si" ? "Califica" : "No califica"}</span>` : ""}${R && R.paso(c) ? `<span class="tag">Paso ${esc(c.paso)}/${R.PASOS[c.recorrido].length}</span>` : ""}
       ${c.proximo_fecha ? `<span class="tag ${vence ? "vence" : ""}">${vence ? "venció " : ""}${esc(c.proximo_fecha.split("-").reverse().slice(0, 2).join("/"))}</span>` : ""}
       ${dias != null ? `<span>hace ${dias} ${dias === 1 ? "día" : "días"}</span>` : ""}${tamano(c) ? `<span>${tamano(c)} anuncios</span>` : ""}</span>`;
   }
