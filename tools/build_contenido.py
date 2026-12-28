@@ -827,6 +827,10 @@ def main():
     (RAIZ / "guias" / "index.html").write_text(doc, encoding="utf-8")
     urls.append((url, max([m["fecha"] for m in guias], default="2026-10-30")))
 
+    # Nunca una fecha de modificación en el futuro (guías con fecha adelantada, como la semanal): se usa hoy (hora de Argentina).
+    from datetime import datetime, timedelta, timezone
+    hoy_ar = (datetime.now(timezone.utc) - timedelta(hours=3)).strftime("%Y-%m-%d")
+    urls = [(u, min(str(f), hoy_ar)) for u, f in urls]
     items = "\n".join(f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{f}</lastmod>\n  </url>" for u, f in urls)
     (RAIZ / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>\n', encoding="utf-8")
