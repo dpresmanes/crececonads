@@ -2,6 +2,25 @@
   "_como_se_usa": "Una entrada por cambio confirmado en una fuente oficial de Meta (✅ en el documento del Vigía). Lo que está 'en observación' no entra. Las más nuevas arriba. Después de editar: python3 tools/build_contenido.py.",
   "novedades": [
     {
+      "fecha": "2026-12-28",
+      "titulo": "Anuncios de catálogo: Meta va a sacar los marcos de las fotos de productos a principios de 2027",
+      "que_cambio": "El marco es el borde, logo o gráfico que se agrega arriba de las fotos del catálogo desde el Administrador de anuncios (herramientas de contenido, opción para agregar un marco). Meta avisa en su centro de ayuda que a principios de 2027 los marcos dejan de estar disponibles y los reemplazan las plantillas de imágenes, que se arman en el administrador de ventas (Commerce Manager). Con una plantilla podés combinar la foto del producto con tu logo, textos, el fondo y datos del catálogo, como el nombre o el precio, y hacer que un elemento aparezca solo en los productos que cumplen una condición. Se puede adaptar a formato cuadrado, 4:5 y 9:16.",
+      "que_hacer": "Fijate si tus anuncios de catálogo usan un marco. Si lo usan, armá ahora la plantilla en Commerce Manager › tu catálogo › Plantillas de imágenes: empezá por el formato cuadrado y adaptalo a 4:5 (feed) y 9:16 (historias y reels). Después elegila en el anuncio y revisá la vista previa con varios productos. En Advantage+ creative, Meta indica desactivar la generación de fondos para que no reemplace tu diseño y dejar activados los retoques de imagen para que los formatos 4:5 y 9:16 salgan en todas las ubicaciones posibles. Si no usás marcos, no tenés que hacer nada.",
+      "nota": "Meta no publicó el día exacto ni explica qué pasa con los anuncios activos que tengan un marco cuando se retire.",
+      "fuentes": [
+        [
+          "Centro de ayuda de Meta: agregar un marco a las imágenes de productos (con el aviso)",
+          "https://www.facebook.com/business/help/517601898571657"
+        ],
+        [
+          "Centro de ayuda de Meta: cómo crear plantillas de imágenes",
+          "https://www.facebook.com/business/help/947145298422088"
+        ]
+      ],
+      "guia": "anuncios-catalogo-meta-ads-tienda-online",
+      "slug": "anuncios-de-catalogo-meta-va-a-sacar-los-marcos-de-las-fotos-de"
+    },
+    {
       "fecha": "2026-12-21",
       "titulo": "Eventos automáticos del píxel: Meta puede activarlos en tu píxel si no decís que no",
       "que_cambio": "Los eventos automáticos usan IA para detectar, en lo que tu píxel ya registra de tu web, acciones que se parecen a eventos estándar (por ejemplo, iniciar el pago o comprar) y sumarlas sin tocar código. En algunos píxeles que ya existen (los que usaban la opción anterior de seguimiento automático sin código o los que Meta elige para una prueba), Meta manda un aviso y los activa 30 días después, salvo que elijas no participar antes de la fecha del aviso. Después, cada evento automático nuevo te llega por mail y, si no lo revisás en 7 días, se publica solo. Ojo: las compras que suma este sistema no traen valor ni moneda, y los eventos que ya configuraste no se tocan.",
