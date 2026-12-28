@@ -2,6 +2,28 @@
   "_como_se_usa": "Una entrada por novedad de IA para pymes confirmada en una fuente oficial (✅ en ceo/VIGIA-IA.md del repo crececonads-sistema). Temas: automatizaciones, agentes que responden solos e IA generativa. Lo que está 'en observación' no entra. Después de editar: python3 tools/build_contenido.py.",
   "novedades": [
     {
+      "fecha": "2026-12-28",
+      "titulo": "Make: revisá tus escenarios con Buffer (hasta el 1 de febrero) y con Microsoft Email (hasta el 31 de diciembre) para que no se corten",
+      "que_cambio": "Make publicó el 28 de diciembre dos cambios que pueden frenar automatizaciones que ya tenés andando. Buffer (la app para programar publicaciones en redes): Buffer retira su conexión vieja, así que los módulos y las conexiones anteriores de Buffer en Make dejan de correr después del 1 de febrero de 2027. Hasta esa fecha los escenarios que ya tenés siguen funcionando, pero no podés crear nuevos con los módulos viejos. Microsoft Email (el correo de Microsoft 365): desde el 31 de diciembre de 2026 Microsoft bloquea que una app cambie el asunto, el cuerpo, los destinatarios o la etiqueta de confidencialidad de un mail ya enviado o recibido, salvo que tenga un permiso especial aprobado por el administrador de Microsoft 365. Los escenarios que hagan eso sin el permiso van a fallar. El módulo \"Update an Email\" que ya usabas ahora se llama \"Update a Draft Email\" y sigue sirviendo para borradores y para marcar como leído, poner categorías o cambiar la importancia. Para editar mails enviados o recibidos hay un módulo nuevo, que se quedó con el nombre \"Update an Email\". Además, Make recuerda que los escenarios que siguen con los modelos GPT-5 y o3 que OpenAI apagó el 11 de diciembre ya no corren y dan error 404.",
+      "que_hacer": "Si publicás en redes con Make y Buffer, creá una conexión nueva (\"Buffer\" o \"Buffer (API Key)\"), reemplazá los módulos viejos (\"Create a status\" pasa a \"Create a post\", \"Update a status\" a \"Update a post\" y \"Delete a status\" a \"Delete a post\"), completá los campos y probá el escenario antes del 1 de febrero. Si usás Microsoft Email, buscá los escenarios con \"Update a Draft Email\": si solo tocan borradores, marcan como leído o ponen categorías, no tenés que hacer nada. Si cambian el asunto, el texto o los destinatarios de mails enviados o recibidos, pasalos al módulo nuevo \"Update an Email\" y volvé a autorizar la conexión con el administrador de tu Microsoft 365 antes del 31 de diciembre. Si te lo armó otra persona o una agencia, pasale este aviso hoy.",
+      "fuentes": [
+        [
+          "Make: Microsoft Email and Xero action required, Buffer GraphQL migration, GPT-6.3 Astra, and other app updates and fixes (28/12/2026)",
+          "https://help.make.com/microsoft-email-and-xero-action-required-buffer-graphql-migration-gpt-63-astra-and-other-app-updates-and-fixes"
+        ],
+        [
+          "Microsoft: Graph API Updates to Sensitive Email Properties",
+          "https://devblogs.microsoft.com/microsoft365dev/graph-api-updates-to-sensitive-email-properties/"
+        ],
+        [
+          "Buffer: REST API Migration",
+          "https://developers.buffer.com/guides/rest-migration.html"
+        ]
+      ],
+      "guia": "herramientas-automatizar-procesos-ia",
+      "slug": "make-revisa-tus-escenarios-con-buffer-hasta-el-1-de-febrero-y-con"
+    },
+    {
       "fecha": "2026-12-23",
       "titulo": "ChatGPT ahora genera música instrumental, voz en off y efectos de sonido para tus videos (planes pagos)",
       "que_cambio": "OpenAI avisó el 23 de diciembre que ChatGPT ya puede crear sonido a partir de lo que le escribís: efectos, sonido ambiente, música instrumental y voz (diálogos o narración con voces sintéticas), y sumarlo a un proyecto, como un video o una animación. Describís qué querés escuchar y en qué momento, y después lo ajustás con palabras (por ejemplo, más bajo o dos segundos más tarde). Según la ayuda de OpenAI, está disponible en todo el mundo, en todos los planes pagos de ChatGPT, en la web y en la app de computadora, y viene activado; las notas de versión dicen que se está habilitando de a poco. Hay que usarlo con un razonamiento alto, lo que OpenAI llama Work (en Instant no funciona), y tiene límites de uso. Lo que no hace: canciones sueltas, letras ni voces cantadas, música al estilo de un artista puntual, clonar una voz, ni editar o limpiar un audio que subas. La ayuda no informa cuántos sonidos incluye cada plan ni aclara las condiciones para usarlos en publicidad.",
