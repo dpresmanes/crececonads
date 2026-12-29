@@ -82,6 +82,8 @@ fila 30/11 en "Publicada"; IndexNow y Bing avisados).
 
 **27/11, arreglo (OK de Damián, detectado por la sesión 3):** en /radiografia, "Siguiente" mandaba cta_click y disparaba un Contact falso en Meta y el evento clave de GA4; ahora manda su propio evento radiografia_paso2 (sin etiqueta en GTM).
 
+**29/12, guía semanal publicada (OK de Damián):** /guias/publicidad-instagram-alquiler-temporario-febrero (Cómo alquilar febrero: alquiler temporario y publicidad en Instagram para inmobiliarias; calculadora de noches que cubren la inversión + decisión de adónde llevar el anuncio). Fecha 2027-01-11 (semana del Calendario, fila 12 = Publicada). IndexNow y Bing enviados. 29 guías.
+
 **29/12, guía corta publicada (OK de Damián):** /guias/conectar-meta-ads-con-claude-mcp (cómo conectar Meta Ads con Claude con el MCP oficial de Meta y cómo limitar lo que puede tocar, con chequeo + simulador de reglas). Preguntas de Google filas 39, 63 y 187 = Usada; Ideas fila 41 = Publicada. IndexNow y Bing enviados. 28 guías.
 
 **28/12, sitemap sin fechas futuras (OK de Damián):** `tools/build_contenido.py` limita cada lastmod a hoy (hora de Argentina); antes la guía de enero (fecha 4/1) ponía 2027-01-04 en su URL, /guias y /guias/tema/meta-ads. Sitemap reenviado. Parte SEO del 28/12: Google en 0 impresiones por día desde el 18/12, 8 de 33 páginas indexadas.
