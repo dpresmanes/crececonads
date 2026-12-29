@@ -2,6 +2,24 @@
   "_como_se_usa": "Una entrada por novedad de IA para pymes confirmada en una fuente oficial (✅ en ceo/VIGIA-IA.md del repo crececonads-sistema). Temas: automatizaciones, agentes que responden solos e IA generativa. Lo que está 'en observación' no entra. Después de editar: python3 tools/build_contenido.py.",
   "novedades": [
     {
+      "fecha": "2026-12-29",
+      "titulo": "Claude en la compu: Anthropic sacó una prueba que juntaba datos de algunos equipos; actualizá la app (planes personales)",
+      "que_cambio": "Anthropic, la empresa que hace Claude, informó en su página de ayuda que retiró de Claude Desktop (la app para la computadora) una prueba antifraude que juntaba datos de los equipos. Corrió del 15 al 27 de diciembre en menos del 10% de las cuentas Free, Pro, Max y Ultra que usan la app. No corrió en cuentas Team, Enterprise ni de API. Según Anthropic, los datos variaban según el equipo e incluían: identificadores de la computadora (convertidos en un código antes de guardarse), procesador, memoria, placa de video y disco, versión del sistema, estado del antivirus y del cifrado del disco, tipo de conexión (también si había VPN o proxy), zona horaria, idioma y país, si el equipo se manejaba a distancia o lo administraba una empresa, y si había ciertas herramientas instaladas. Dice que no leyó chats, documentos ni nada de lo que escribiste. También reconoce que el código era más amplio de lo que la prueba necesitaba y que podría haber permitido acceder a datos que no juntó. La prueba está apagada para todos y Anthropic está borrando los datos, salvo lo que la ley la obligue a conservar. Las apps de iPhone y Android tenían código de una prueba parecida: también está apagada, y ese código se va a sacar en una próxima actualización.",
+      "que_hacer": "Si vos o alguien de tu equipo usa Claude Desktop, actualizalo para sacar el código que quedó inactivo: en el canal normal (\"stable\") tiene que ser la versión 20.3155.2 o una posterior. En Windows y Mac se actualiza solo, salvo que las actualizaciones las maneje tu empresa; si no, bajalo de claude.ai/download. En el celular, instalá la próxima actualización cuando aparezca. Fijate también si alguien usa su cuenta personal de Claude en una computadora del negocio, porque esas cuentas pudieron entrar en la prueba. Para que borren los datos no tenés que pedir nada. Si encontrás un archivo llamado \"Umber Finch\", Anthropic aclara que eso solo no significa que hayan juntado datos de tu equipo.",
+      "nota": "Según The Verge (29/12), la prueba no se había informado: la descubrió un desarrollador, y Anthropic la retiró después de las críticas.",
+      "fuentes": [
+        [
+          "Ayuda de Anthropic: Removing a fraud prevention test from Claude (consultada el 29/12/2026)",
+          "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        ],
+        [
+          "The Verge: Anthropic removes Claude feature that silently scanned your devices (29/12/2026)",
+          "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        ]
+      ],
+      "slug": "claude-en-la-compu-anthropic-saco-una-prueba-que-juntaba-datos-de"
+    },
+    {
       "fecha": "2026-12-28",
       "titulo": "Make: revisá tus escenarios con Buffer (hasta el 1 de febrero) y con Microsoft Email (hasta el 31 de diciembre) para que no se corten",
       "que_cambio": "Make publicó el 28 de diciembre dos cambios que pueden frenar automatizaciones que ya tenés andando. Buffer (la app para programar publicaciones en redes): Buffer retira su conexión vieja, así que los módulos y las conexiones anteriores de Buffer en Make dejan de correr después del 1 de febrero de 2027. Hasta esa fecha los escenarios que ya tenés siguen funcionando, pero no podés crear nuevos con los módulos viejos. Microsoft Email (el correo de Microsoft 365): desde el 31 de diciembre de 2026 Microsoft bloquea que una app cambie el asunto, el cuerpo, los destinatarios o la etiqueta de confidencialidad de un mail ya enviado o recibido, salvo que tenga un permiso especial aprobado por el administrador de Microsoft 365. Los escenarios que hagan eso sin el permiso van a fallar. El módulo \"Update an Email\" que ya usabas ahora se llama \"Update a Draft Email\" y sigue sirviendo para borradores y para marcar como leído, poner categorías o cambiar la importancia. Para editar mails enviados o recibidos hay un módulo nuevo, que se quedó con el nombre \"Update an Email\". Además, Make recuerda que los escenarios que siguen con los modelos GPT-5 y o3 que OpenAI apagó el 11 de diciembre ya no corren y dan error 404.",
