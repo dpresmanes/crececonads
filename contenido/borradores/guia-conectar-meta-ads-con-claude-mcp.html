@@ -1,0 +1,142 @@
+<!--{
+"tipo": "guia",
+"slug": "conectar-meta-ads-con-claude-mcp",
+"titulo": "Cómo conectar Meta Ads con Claude (el MCP de Meta Ads): paso a paso y cómo limitar lo que puede tocar",
+"titulo_seo": "Conectar Meta Ads con Claude (MCP): paso a paso | CreceConAds",
+"descripcion": "Cómo conectar tu cuenta publicitaria de Meta a Claude con el servidor MCP oficial de Meta Ads, qué plan necesitás, cómo comprobar que funciona, cómo bloquear presupuestos o campañas nuevas y cómo desconectarlo.",
+"respuesta": "Sí, se puede conectar Meta Ads con Claude sin crear una app de Meta: en Claude agregás un conector personalizado con la dirección https://mcp.facebook.com/ads, tocás conectar, entrás con el perfil de Facebook que tiene acceso a tus cuentas publicitarias y aceptás los permisos. Necesitás acceso a al menos una cuenta publicitaria y un plan de Claude que permita conectores personalizados (el gratis admite uno). Si tenés control total del portafolio comercial, en Meta Business Suite podés bloquear acciones como crear campañas o subir presupuestos por encima de un tope.",
+"fecha": "2026-12-29",
+"actualizado": "2026-12-29",
+"tag": "Meta Ads · IA",
+"temas": ["Meta Ads", "Claude", "MCP", "Inteligencia artificial", "Tienda online"],
+"faq": [
+  ["¿Se puede conectar Meta Ads con Claude?", "Sí. Meta tiene un servidor MCP oficial (Meta Ads AI connectors) que se agrega en Claude como conector personalizado con la dirección https://mcp.facebook.com/ads. No hace falta crear una app de Meta: te logueás con Facebook y elegís a qué cuentas le das acceso."],
+  ["¿Qué es el MCP de Meta Ads?", "MCP es un protocolo que funciona como puente entre un agente de IA y un sistema externo. El servidor MCP de Meta Ads le permite a Claude (o a ChatGPT y Perplexity) leer reportes de tu cuenta, crear y editar campañas, conjuntos y anuncios, manejar públicos personalizados y catálogos, revisar el estado del píxel y buscar artículos del Centro de ayuda, siempre con tu autorización."],
+  ["¿Me pueden bloquear la cuenta publicitaria por usar Claude?", "Meta dice que es poco probable que una cuenta se inhabilite solo por usar el servidor MCP: las inhabilitaciones suelen venir de incumplir las normas de publicidad, como publicar anuncios que no cumplen o crear cuentas nuevas para esquivar una restricción. Lo que publiques igual tiene que respetar esas normas."],
+  ["¿Necesito pagar Claude para conectar Meta Ads?", "No necesariamente. Según el soporte de Claude, los conectores personalizados están disponibles en todos los planes, incluido el gratis, que tiene un límite de un conector personalizado. En los planes Team y Enterprise lo tiene que agregar un Owner de la organización."],
+  ["¿Por qué Claude no ve todas mis cuentas publicitarias?", "Lo primero es revisar con qué perfil de Facebook te logueaste: si no es el que tiene acceso, desconectá y volvé a conectar con el correcto. Elegir otros portafolios comerciales al loguearte no cambia las cuentas que aparecen. Y Meta aclara que algunas cuentas no están disponibles por un tiempo porque forman parte de un grupo de control de medición: aparecen como no habilitadas y reconectar no las habilita."]
+],
+"cta_titulo": "¿Querés que revisemos qué puede tocar la IA en tu cuenta publicitaria?"
+}-->
+<p><strong>Sí, se puede conectar Meta Ads con Claude</strong>, y sin crear una app de Meta. En Claude agregás un <strong>conector personalizado</strong> con la dirección <code>https://mcp.facebook.com/ads</code>, tocás conectar, entrás con el perfil de Facebook que tiene acceso a tus cuentas publicitarias y aceptás los permisos. Necesitás acceso a al menos una cuenta publicitaria y un plan de Claude que permita conectores personalizados (el gratis admite uno). Y antes de pedirle nada, conviene hacer lo que casi nadie hace: decidir en Meta qué puede tocar y qué no.</p>
+
+<h2 id="que-es">1. Qué es el MCP de Meta Ads y qué puede hacer</h2>
+<p>MCP es un protocolo que hace de puente entre un agente de IA y un sistema externo. Meta tiene su propio servidor MCP (lo llama <em>Meta Ads AI connectors</em>) y, según su Centro de ayuda, con él la IA puede:</p>
+<ul>
+  <li><strong>Sacar reportes</strong> del rendimiento de tus campañas.</li>
+  <li><strong>Crear y editar</strong> campañas, conjuntos y anuncios, subir imágenes o videos y armar variaciones de imagen. Tiene un <strong>modo borrador</strong> que guarda las campañas nuevas para que las revises antes de publicar.</li>
+  <li>Manejar <strong>públicos personalizados</strong>, <strong>catálogos</strong> y conjuntos de productos.</li>
+  <li>Revisar la <strong>calidad de la señal</strong> (píxel y datos), crear <strong>pruebas A/B</strong>, ver el <strong>historial de cambios</strong> de la cuenta y buscar artículos del Centro de ayuda.</li>
+</ul>
+<p>Meta aclara que cualquier acción en tu nombre requiere tu autorización desde el chat, y que puede que todavía no tengas todas las funciones.</p>
+
+<h2 id="paso-a-paso">2. Paso a paso para conectarlo en Claude</h2>
+<ol>
+  <li><strong>Revisá los requisitos:</strong> acceso a al menos una cuenta publicitaria y un plan de Claude con conectores personalizados. En Team y Enterprise, el conector lo agrega un Owner de la organización y después cada persona se conecta.</li>
+  <li>En Claude, entrá a la página de <em>Conectores</em>, tocá <em>+ Agregar</em> y después <em>Agregar conector personalizado</em> (verificalo en tu cuenta: los nombres en español pueden variar).</li>
+  <li>Pegá <code>https://mcp.facebook.com/ads</code> como dirección del servidor y ponele un nombre, por ejemplo "Meta Ads". Meta pide dejar en blanco la configuración avanzada y de autenticación: no cargues claves.</li>
+  <li>Tocá <em>Conectar</em>. Se abre el login de Facebook: entrá con el perfil que tiene acceso a tus cuentas publicitarias.</li>
+  <li>Elegí las páginas, portafolios comerciales y perfiles de Instagram a los que le das acceso, revisá los permisos y guardá.</li>
+  <li>En un chat nuevo, activá el conector desde el botón <em>+</em> y <em>Conectores</em>, y preguntale: <em>"¿A qué cuentas publicitarias tengo acceso?"</em>. Si ves las que esperabas, está funcionando.</li>
+</ol>
+<p>Del lado de Facebook, en <em>Integraciones comerciales</em>, Claude aparece como <em>Ads MCP server</em> entre las activas (verificalo en tu cuenta).</p>
+
+<h2 id="reglas">3. Poné reglas antes de pedirle cambios</h2>
+<p>Si tenés <strong>control total del portafolio comercial</strong>, podés decidir qué pueden hacer los agentes de IA en cada cuenta publicitaria o catálogo, y el servidor MCP hace cumplir esas reglas. Según Meta: entrás a la configuración de Meta Business Suite, en <em>Integraciones</em> elegís <em>Ads MCP server</em>, seleccionás la cuenta y permitís o bloqueás acciones (los nombres en español pueden variar: verificalo en tu cuenta). Si no ves esa opción, todavía no tenés acceso a la función.</p>
+<p>Las dos reglas que da Meta como ejemplo:</p>
+<ul>
+  <li><strong>Crear campañas: bloqueado.</strong> Si alguien le pide a un agente que cree una campaña en esa cuenta, el pedido se rechaza.</li>
+  <li><strong>Editar o fijar presupuesto:</strong> podés bloquear todos los cambios, o permitirlos con un <strong>tope</strong>: cargás un monto máximo y cualquier pedido para poner un presupuesto por encima se bloquea.</li>
+</ul>
+<p>Si le diste acceso a una agencia, ellos también pueden poner reglas, pero solo se aplican a la gente de su empresa. Probá cómo quedarían las tuyas:</p>
+
+<figure class="viz" id="viz-mcp">
+  <span class="viz-k">Chequeo + simulador de reglas</span>
+  <h3>¿Podés conectar Meta Ads con Claude y qué va a poder tocar?</h3>
+  <p class="sub">Respondé y probá un pedido de presupuesto contra tu tope. Usa solo las reglas de Meta y Claude citadas abajo. Nada se guarda ni se envía.</p>
+  <div class="viz-campo"><label>¿Tenés acceso a al menos una cuenta publicitaria?</label>
+    <div class="viz-opciones" data-p="cuenta"><button type="button" data-v="si">Sí</button><button type="button" data-v="no">No</button></div></div>
+  <div class="viz-campo" style="margin-top:16px"><label>¿Qué plan de Claude usás?</label>
+    <div class="viz-opciones" data-p="plan"><button type="button" data-v="free">Gratis</button><button type="button" data-v="pro">Pro o Max</button><button type="button" data-v="owner">Team o Enterprise (soy Owner)</button><button type="button" data-v="miembro">Team o Enterprise (soy miembro)</button></div></div>
+  <div class="viz-campo" style="margin-top:16px"><label>¿Tenés control total del portafolio comercial en Meta?</label>
+    <div class="viz-opciones" data-p="control"><button type="button" data-v="si">Sí</button><button type="button" data-v="no">No</button><button type="button" data-v="nose">No sé</button></div></div>
+  <div class="viz-campo" style="margin-top:16px"><label>Regla para crear campañas</label>
+    <div class="viz-opciones" data-p="crear"><button type="button" data-v="permitido">Permitido</button><button type="button" data-v="bloqueado">Bloqueado</button></div></div>
+  <div class="viz-campo" style="margin-top:16px"><label>Regla para editar o fijar presupuesto</label>
+    <div class="viz-opciones" data-p="presu"><button type="button" data-v="permitido">Permitido</button><button type="button" data-v="bloqueado">Bloqueado</button><button type="button" data-v="tope">Permitido con tope</button></div></div>
+  <div class="viz-grid" style="margin-top:18px">
+    <div class="viz-campo"><label for="mc-tope">Tope de presupuesto (moneda de tu cuenta)</label><input id="mc-tope" type="number" inputmode="numeric" min="1" placeholder="ej. 50000"></div>
+    <div class="viz-campo"><label for="mc-pedido">Presupuesto que le pedís a Claude</label><input id="mc-pedido" type="number" inputmode="numeric" min="1" placeholder="ej. 80000"></div>
+  </div>
+  <div class="viz-res">
+    <div><b id="mc-con">—</b><span>¿podés conectarlo?</span></div>
+    <div><b id="mc-cre">—</b><span>pedido "creá una campaña"</span></div>
+    <div><b id="mc-pre">—</b><span>pedido de presupuesto</span></div>
+  </div>
+  <div class="viz-veredicto" id="mc-res" aria-live="polite"><b>Respondé las preguntas</b><span>y acá aparece qué hacer.</span></div>
+  <p class="viz-nota">Reglas: requisitos y reglas del Ads MCP server (Meta: pedidos por encima del tope se bloquean; las reglas las pone quien tiene control total); conectores personalizados en todos los planes, el gratis con límite de 1, y en Team/Enterprise los agrega un Owner (Claude).</p>
+</figure>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id), r = {};
+  const num = (id) => { const v = parseFloat($(id).value); return isFinite(v) && v > 0 ? v : 0; };
+  const f = (n) => Math.round(n).toLocaleString("es-AR");
+  const marcar = (g, b) => g.querySelectorAll("button").forEach(x => x.style.cssText = x === b ? "background:var(--blue);border-color:var(--blue);color:#fff" : "");
+  const pon = (id, t, c) => { $(id).textContent = t; $(id).className = c || ""; };
+  function calcular() {
+    const box = $("mc-res"), tope = num("mc-tope"), pedido = num("mc-pedido"), d = [];
+    let con = "—";
+    if (r.cuenta === "no") { pon("mc-con", "Todavía no", "rojo"); d.push("Primero necesitás acceso a una cuenta publicitaria: Meta lo pide como requisito."); }
+    else if (r.cuenta === "si" && r.plan) {
+      if (r.plan === "miembro") { pon("mc-con", "Con un Owner", "azul"); d.push("En Team y Enterprise el conector lo agrega un Owner de la organización; después vos te conectás con tu Facebook."); }
+      else if (r.plan === "free") { pon("mc-con", "Sí (1 conector)"); d.push("El plan gratis admite un solo conector personalizado: si ya usás otro, ese es el límite."); }
+      else { pon("mc-con", "Sí"); d.push("Podés agregarlo vos con la dirección https://mcp.facebook.com/ads."); }
+    } else pon("mc-con", "—");
+    if (r.control === "si") d.push("Como tenés control total, las reglas las ponés vos en Meta Business Suite › Integraciones › Ads MCP server (verificalo en tu cuenta).");
+    else if (r.control) d.push("Las reglas las pone quien tiene control total del portafolio: pedíselo antes de que Claude haga cambios.");
+    if (r.crear) pon("mc-cre", r.crear === "bloqueado" ? "Rechazado" : "Te pide OK", r.crear === "bloqueado" ? "rojo" : "azul");
+    if (r.presu === "bloqueado") pon("mc-pre", "Rechazado", "rojo");
+    else if (r.presu === "permitido") pon("mc-pre", "Te pide OK", "azul");
+    else if (r.presu === "tope") {
+      if (!tope || !pedido) { pon("mc-pre", "Cargá montos"); d.push("Cargá el tope y un presupuesto de prueba para ver qué pasa."); }
+      else if (pedido > tope) { pon("mc-pre", "Rechazado", "rojo"); d.push("Pedir $" + f(pedido) + " supera el tope de $" + f(tope) + ": Meta bloquea ese pedido."); }
+      else { pon("mc-pre", "Te pide OK", "azul"); d.push("$" + f(pedido) + " no supera el tope de $" + f(tope) + ": el pedido pasa, con tu autorización en el chat."); }
+    } else pon("mc-pre", "—");
+    if (!d.length) { box.innerHTML = "<b>Respondé las preguntas</b><span>y acá aparece qué hacer.</span>"; return; }
+    const t = r.cuenta === "no" ? "Todavía no podés conectarlo" : (r.presu === "permitido" && r.crear === "permitido" ? "Conectado sin límites: pensalo dos veces" : "Esto es lo que va a pasar");
+    if (r.presu === "permitido" && r.crear === "permitido") d.push("Sin reglas, solo te protege aprobar cada acción en el chat. Para empezar, bloquear crear campañas o poner un tope de presupuesto hace que Meta rechace esos pedidos aunque alguien los apruebe en el chat.");
+    box.innerHTML = "<b>" + t + "</b><span>" + d.join(" ") + "</span>";
+    (window.dataLayer = window.dataLayer || []).push({ event: "viz_resultado", viz: "mcp_meta_ads", resultado: t });
+  }
+  ["mc-tope", "mc-pedido"].forEach(id => $(id).addEventListener("input", calcular));
+  document.querySelectorAll("#viz-mcp .viz-opciones").forEach(g => g.addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return; r[g.dataset.p] = b.dataset.v; marcar(g, b); calcular();
+  }));
+})();
+</script>
+
+<h2 id="ejemplo">4. Un ejemplo de tienda online</h2>
+<p>Una tienda de ropa quiere que Claude le arme el resumen de los lunes: qué campañas gastaron más, cuáles vendieron y qué anuncios conviene revisar. No quiere que nadie cree campañas ni toque presupuestos desde el chat. Antes de conectar, la dueña, que tiene control total del portafolio, entra a <em>Ads MCP server</em> en Meta Business Suite y bloquea <em>crear campañas</em> y <em>editar o fijar presupuesto</em>. Después agrega el conector en Claude, comprueba que ve su cuenta y le pide el reporte. Si un día quiere que Claude le arme una campaña, la deja permitida y usa el modo borrador para revisarla antes de publicar.</p>
+
+<h2 id="desconectar">5. Cómo desconectarlo</h2>
+<ol>
+  <li>En la configuración de Claude, desconectá o eliminá el conector de Meta Ads.</li>
+  <li>En Facebook, entrá a <em>Integraciones comerciales</em> y eliminá el <em>Ads MCP server</em> de Claude.</li>
+</ol>
+<p>Las dos cosas: sacarlo solo de Claude no le quita el permiso del lado de Meta.</p>
+
+<h2 id="que-hacer">Qué hacer en tu negocio</h2>
+<ul>
+  <li><strong>Empezá por leer, no por cambiar.</strong> Pedile reportes y comparalos con lo que ves en el Administrador de anuncios. Para saber qué mirar, usá <a href="/recursos/metricas-meta-ads-en-10-minutos">las métricas de Meta Ads en 10 minutos</a>.</li>
+  <li><strong>Poné reglas antes del primer cambio:</strong> tope de presupuesto o campañas bloqueadas, según cuánto confíes.</li>
+  <li><strong>Leé cada acción antes de aprobarla.</strong> Si Claude te propone mover presupuesto, entendé antes <a href="/guias/cbo-abo-meta-ads-presupuesto-campana-o-conjunto">si va en la campaña o en el conjunto</a>.</li>
+  <li><strong>Si recién empezás con anuncios,</strong> primero entendé <a href="/guias/que-es-meta-ads-como-funciona">qué es Meta Ads y cómo funciona</a>: la IA ayuda más cuando sabés qué pedirle.</li>
+  <li><strong>Para otras tareas con IA,</strong> mirá <a href="/guias/herramientas-automatizar-procesos-ia">qué herramientas usar para automatizar procesos</a>.</li>
+</ul>
+
+<h2 id="fuentes">Fuentes</h2>
+<ul>
+  <li>Meta: <a href="https://www.facebook.com/business/help/1456422242197840" rel="noopener" target="_blank">Manage ads from an AI agent with Meta Ads AI connectors</a> (requisitos, conexión, reglas del Ads MCP server, desconexión y riesgo de la cuenta).</li>
+  <li>Claude: <a href="https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp" rel="noopener" target="_blank">Getting started with custom connectors using remote MCP</a> (planes, pasos y quién los agrega en Team y Enterprise).</li>
+</ul>
+<p>Meta y Claude cambian nombres y opciones seguido, y las fuentes están en inglés: los menús en español de esta guía son traducción nuestra, verificalo en tu cuenta.</p>
