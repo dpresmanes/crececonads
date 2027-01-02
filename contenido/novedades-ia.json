@@ -2,6 +2,24 @@
   "_como_se_usa": "Una entrada por novedad de IA para pymes confirmada en una fuente oficial (✅ en ceo/VIGIA-IA.md del repo crececonads-sistema). Temas: automatizaciones, agentes que responden solos e IA generativa. Lo que está 'en observación' no entra. Después de editar: python3 tools/build_contenido.py.",
   "novedades": [
     {
+      "fecha": "2027-01-01",
+      "titulo": "Claude: Anthropic compartió por error títulos de chats con otra empresa; actualizá la app y reiniciala (todos los planes)",
+      "que_cambio": "Anthropic, la empresa que hace Claude, informó en su página de ayuda que mandó sin querer los títulos de chats, proyectos y artefactos a Sift, un proveedor que usa para detectar cuentas falsas y fraude. Afecta a Claude en la web y a Claude Desktop (la app para la computadora), en todos los planes, de junio de 2024 a diciembre de 2026. También a Claude Duet (septiembre a diciembre de 2026) y a Claude Code en la web (enero a mayo de 2026) y en Claude Desktop (enero a diciembre de 2026). Las conversaciones completas no se compartieron, pero el título puede repetir palabra por palabra lo que escribiste. Hay dos casos más. Si abriste Claude desde un link con el pedido ya escrito, la dirección de la página pudo incluir ese texto. Y si le diste permiso de ubicación a la app del celular, Sift pudo haber tomado la ubicación de tu equipo en versiones publicadas entre septiembre de 2025 y julio de 2026. Los títulos no se compartieron desde la API de Claude ni desde Claude Code en la terminal. Anthropic reconoce que no tendría que haber mandado esos datos, dice que lo está corrigiendo para todos los usuarios y que trabaja con Sift para borrarlos. Según Anthropic, Sift le aseguró que no usa los títulos para entrenar sus modelos. La investigación sigue abierta.",
+      "que_hacer": "En el celular (iPhone o Android), fijate que la app de Claude sea la versión 1.260709 o una posterior. En la computadora, recargá las pestañas de Claude que tengas abiertas y reiniciá Claude Desktop. Avisale a todo el que use Claude en tu negocio, también si tienen un plan pago de equipo. Como consejo nuestro: revisá los títulos de tus chats y proyectos para saber si alguno tenía nombres de clientes, teléfonos o datos de ventas, y de acá en más no pongas datos personales de clientes en los títulos ni en los pedidos si no hace falta. Si no necesitás que Claude sepa dónde estás, sacale el permiso de ubicación en los ajustes del celular.",
+      "nota": "Según The Verge (1/1), Anthropic lo reconoció poco después de que usuarios descubrieran que la app de Claude le mandaba información a Sift. Es un caso distinto de la prueba antifraude de Claude Desktop que contamos el 29/12.",
+      "fuentes": [
+        [
+          "Ayuda de Anthropic: Chat titles and location data erroneously shared with our fraud prevention provider (consultada el 02/01/2027)",
+          "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        ],
+        [
+          "The Verge: Anthropic says it ‘unintentionally’ sent chat and location data to a third party (01/01/2027)",
+          "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        ]
+      ],
+      "slug": "claude-anthropic-compartio-por-error-titulos-de-chats-con-otra"
+    },
+    {
       "fecha": "2026-12-29",
       "titulo": "Claude en la compu: Anthropic sacó una prueba que juntaba datos de algunos equipos; actualizá la app (planes personales)",
       "que_cambio": "Anthropic, la empresa que hace Claude, informó en su página de ayuda que retiró de Claude Desktop (la app para la computadora) una prueba antifraude que juntaba datos de los equipos. Corrió del 15 al 27 de diciembre en menos del 10% de las cuentas Free, Pro, Max y Ultra que usan la app. No corrió en cuentas Team, Enterprise ni de API. Según Anthropic, los datos variaban según el equipo e incluían: identificadores de la computadora (convertidos en un código antes de guardarse), procesador, memoria, placa de video y disco, versión del sistema, estado del antivirus y del cifrado del disco, tipo de conexión (también si había VPN o proxy), zona horaria, idioma y país, si el equipo se manejaba a distancia o lo administraba una empresa, y si había ciertas herramientas instaladas. Dice que no leyó chats, documentos ni nada de lo que escribiste. También reconoce que el código era más amplio de lo que la prueba necesitaba y que podría haber permitido acceder a datos que no juntó. La prueba está apagada para todos y Anthropic está borrando los datos, salvo lo que la ley la obligue a conservar. Las apps de iPhone y Android tenían código de una prueba parecida: también está apagada, y ese código se va a sacar en una próxima actualización.",
